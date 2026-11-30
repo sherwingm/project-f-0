@@ -14,9 +14,30 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 84.4,
    "upstox_minus_kotak_quote_time_s_median": -16.5
+  },
+  {
+   "at": "09:25:05",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.972,
+   "same_best_bid_pct": 40.6,
+   "same_best_ask_pct": 28.1,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 90.6,
+   "upstox_minus_kotak_quote_time_s_median": -12.0
   }
  ],
  "top_gaps": [
+  {
+   "contract": "PIIND26DEC1600CE",
+   "gap_pct": 0.972,
+   "kotak": 72.0,
+   "upstox": 71.3,
+   "at": "09:25"
+  },
   {
    "contract": "ENRIN26DEC3500CE",
    "gap_pct": 0.865,
@@ -30,6 +51,41 @@
    "kotak": 76.65,
    "upstox": 77.05,
    "at": "09:20"
+  },
+  {
+   "contract": "POWERINDIA26DECFUT",
+   "gap_pct": 0.094,
+   "kotak": 31845.0,
+   "upstox": 31815.0,
+   "at": "09:25"
+  },
+  {
+   "contract": "POLYCAB26DEC7500CE",
+   "gap_pct": 0.089,
+   "kotak": 280.65,
+   "upstox": 280.9,
+   "at": "09:25"
+  },
+  {
+   "contract": "PREMIERENE26DECFUT",
+   "gap_pct": 0.073,
+   "kotak": 816.4,
+   "upstox": 815.8,
+   "at": "09:25"
+  },
+  {
+   "contract": "POLYCAB26DECFUT",
+   "gap_pct": 0.066,
+   "kotak": 7575.0,
+   "upstox": 7570.0,
+   "at": "09:25"
+  },
+  {
+   "contract": "PIIND26DECFUT",
+   "gap_pct": 0.012,
+   "kotak": 1617.3,
+   "upstox": 1617.1,
+   "at": "09:25"
   },
   {
    "contract": "ONGC26DEC224.5CE",
@@ -114,58 +170,16 @@
    "kotak": 1763.9,
    "upstox": 1763.9,
    "at": "09:20"
-  },
-  {
-   "contract": "PERSISTENT26DEC6200CE",
-   "gap_pct": 0.0,
-   "kotak": 240.1,
-   "upstox": 240.1,
-   "at": "09:20"
-  },
-  {
-   "contract": "PERSISTENT26DEC6200PE",
-   "gap_pct": 0.0,
-   "kotak": 210.65,
-   "upstox": 210.65,
-   "at": "09:20"
-  },
-  {
-   "contract": "PERSISTENT26DECFUT",
-   "gap_pct": 0.0,
-   "kotak": 6230.0,
-   "upstox": 6230.0,
-   "at": "09:20"
-  },
-  {
-   "contract": "PETRONET26DEC327.5CE",
-   "gap_pct": 0.0,
-   "kotak": 10.45,
-   "upstox": 10.45,
-   "at": "09:20"
-  },
-  {
-   "contract": "PETRONET26DEC327.5PE",
-   "gap_pct": 0.0,
-   "kotak": 10.1,
-   "upstox": 10.1,
-   "at": "09:20"
-  },
-  {
-   "contract": "PETRONET26DECFUT",
-   "gap_pct": 0.0,
-   "kotak": 328.15,
-   "upstox": 328.15,
-   "at": "09:20"
   }
  ],
  "day": {
-  "rounds": 1,
-  "contract_quotes": 32,
+  "rounds": 2,
+  "contract_quotes": 64,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 28.1,
+  "same_best_bid_pct": 34.35,
   "same_best_ask_pct": 28.1,
   "volume_ratio_median": 1.0,
-  "oi_same_pct": 84.4,
-  "upstox_minus_kotak_quote_time_s_median": -16.5
+  "oi_same_pct": 87.5,
+  "upstox_minus_kotak_quote_time_s_median": -14.25
  }
 }
