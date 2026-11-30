@@ -424,6 +424,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -121.5
+  },
+  {
+   "at": "11:50:10",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.743,
+   "same_best_bid_pct": 53.1,
+   "same_best_ask_pct": 50.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -38.5
   }
  ],
  "top_gaps": [
@@ -475,6 +489,13 @@
    "kotak": 119.1,
    "upstox": 120.0,
    "at": "09:30"
+  },
+  {
+   "contract": "BAJAJ-AUTO26DEC10300PE",
+   "gap_pct": 0.743,
+   "kotak": 302.75,
+   "upstox": 305.0,
+   "at": "11:50"
   },
   {
    "contract": "HEROMOTOCO26DEC5600PE",
@@ -559,23 +580,16 @@
    "kotak": 165.28,
    "upstox": 165.15,
    "at": "11:00"
-  },
-  {
-   "contract": "ALKEM26DECFUT",
-   "gap_pct": 0.077,
-   "kotak": 5166.5,
-   "upstox": 5170.5,
-   "at": "09:55"
   }
  ],
  "day": {
-  "rounds": 30,
-  "contract_quotes": 958,
+  "rounds": 31,
+  "contract_quotes": 990,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 53.1,
   "same_best_ask_pct": 50.0,
   "volume_ratio_median": 1.0,
-  "oi_same_pct": 98.45,
-  "upstox_minus_kotak_quote_time_s_median": -26.75
+  "oi_same_pct": 100.0,
+  "upstox_minus_kotak_quote_time_s_median": -27.0
  }
 }
