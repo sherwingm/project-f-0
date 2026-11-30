@@ -508,6 +508,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -22.5
+  },
+  {
+   "at": "12:20:11",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.463,
+   "same_best_bid_pct": 71.9,
+   "same_best_ask_pct": 59.4,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.9,
+   "upstox_minus_kotak_quote_time_s_median": -30.0
   }
  ],
  "top_gaps": [
@@ -596,6 +610,13 @@
    "at": "09:20"
   },
   {
+   "contract": "HAL26DEC5300CE",
+   "gap_pct": 0.463,
+   "kotak": 183.65,
+   "upstox": 182.8,
+   "at": "12:20"
+  },
+  {
    "contract": "DMART26DEC3600CE",
    "gap_pct": 0.392,
    "kotak": 102.0,
@@ -643,23 +664,16 @@
    "kotak": 280.65,
    "upstox": 280.9,
    "at": "09:25"
-  },
-  {
-   "contract": "MOTHERSON26DECFUT",
-   "gap_pct": 0.079,
-   "kotak": 165.28,
-   "upstox": 165.15,
-   "at": "11:00"
   }
  ],
  "day": {
-  "rounds": 36,
-  "contract_quotes": 1150,
+  "rounds": 37,
+  "contract_quotes": 1182,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 53.1,
   "same_best_ask_pct": 50.0,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -26.75
+  "upstox_minus_kotak_quote_time_s_median": -27.0
  }
 }
