@@ -42,9 +42,30 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.9,
    "upstox_minus_kotak_quote_time_s_median": -13.5
+  },
+  {
+   "at": "09:35:05",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.351,
+   "same_best_bid_pct": 40.6,
+   "same_best_ask_pct": 34.4,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 93.8,
+   "upstox_minus_kotak_quote_time_s_median": -7.0
   }
  ],
  "top_gaps": [
+  {
+   "contract": "SRF26DEC2580CE",
+   "gap_pct": 1.351,
+   "kotak": 74.0,
+   "upstox": 75.0,
+   "at": "09:35"
+  },
   {
    "contract": "PIIND26DEC1600CE",
    "gap_pct": 0.972,
@@ -86,6 +107,13 @@
    "kotak": 76.65,
    "upstox": 77.05,
    "at": "09:20"
+  },
+  {
+   "contract": "ENRIN26DEC3500CE",
+   "gap_pct": 0.257,
+   "kotak": 97.35,
+   "upstox": 97.1,
+   "at": "09:35"
   },
   {
    "contract": "RVNL26DECFUT",
@@ -170,30 +198,16 @@
    "kotak": 31095.0,
    "upstox": 31095.0,
    "at": "09:20"
-  },
-  {
-   "contract": "PATANJALI26DEC405CE",
-   "gap_pct": 0.0,
-   "kotak": 16.35,
-   "upstox": 16.35,
-   "at": "09:20"
-  },
-  {
-   "contract": "PATANJALI26DEC405PE",
-   "gap_pct": 0.0,
-   "kotak": 17.75,
-   "upstox": 17.75,
-   "at": "09:20"
   }
  ],
  "day": {
-  "rounds": 3,
-  "contract_quotes": 96,
+  "rounds": 4,
+  "contract_quotes": 128,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 40.6,
-  "same_best_ask_pct": 28.1,
+  "same_best_ask_pct": 31.25,
   "volume_ratio_median": 1.0,
-  "oi_same_pct": 90.6,
-  "upstox_minus_kotak_quote_time_s_median": -13.5
+  "oi_same_pct": 92.2,
+  "upstox_minus_kotak_quote_time_s_median": -12.75
  }
 }
