@@ -212,6 +212,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -26.5
+  },
+  {
+   "at": "10:35:07",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.617,
+   "same_best_bid_pct": 43.8,
+   "same_best_ask_pct": 59.4,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.9,
+   "upstox_minus_kotak_quote_time_s_median": -23.5
   }
  ],
  "top_gaps": [
@@ -263,6 +277,13 @@
    "kotak": 119.1,
    "upstox": 120.0,
    "at": "09:30"
+  },
+  {
+   "contract": "HEROMOTOCO26DEC5600PE",
+   "gap_pct": 0.617,
+   "kotak": 170.3,
+   "upstox": 171.35,
+   "at": "10:35"
   },
   {
    "contract": "RVNL26DEC190CE",
@@ -347,23 +368,16 @@
    "kotak": 7575.0,
    "upstox": 7570.0,
    "at": "09:25"
-  },
-  {
-   "contract": "PIIND26DECFUT",
-   "gap_pct": 0.012,
-   "kotak": 1617.3,
-   "upstox": 1617.1,
-   "at": "09:25"
   }
  ],
  "day": {
-  "rounds": 15,
-  "contract_quotes": 479,
+  "rounds": 16,
+  "contract_quotes": 511,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 40.6,
-  "same_best_ask_pct": 37.5,
+  "same_best_bid_pct": 42.2,
+  "same_best_ask_pct": 40.65,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.9,
-  "upstox_minus_kotak_quote_time_s_median": -17.5
+  "upstox_minus_kotak_quote_time_s_median": -18.0
  }
 }
