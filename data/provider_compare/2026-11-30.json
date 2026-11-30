@@ -944,6 +944,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -28.5
+  },
+  {
+   "at": "15:00:16",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.814,
+   "same_best_bid_pct": 40.6,
+   "same_best_ask_pct": 21.9,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.9,
+   "upstox_minus_kotak_quote_time_s_median": -10.5
   }
  ],
  "top_gaps": [
@@ -981,6 +995,13 @@
    "kotak": 104.1,
    "upstox": 105.0,
    "at": "09:20"
+  },
+  {
+   "contract": "SUNPHARMA26DEC1920PE",
+   "gap_pct": 0.814,
+   "kotak": 36.85,
+   "upstox": 36.55,
+   "at": "15:00"
   },
   {
    "contract": "RVNL26DEC190PE",
@@ -1079,23 +1100,16 @@
    "kotak": 569.2,
    "upstox": 570.35,
    "at": "14:50"
-  },
-  {
-   "contract": "OFSS26DEC9500CE",
-   "gap_pct": 0.174,
-   "kotak": 374.2,
-   "upstox": 373.55,
-   "at": "11:05"
   }
  ],
  "day": {
-  "rounds": 67,
-  "contract_quotes": 2141,
+  "rounds": 68,
+  "contract_quotes": 2173,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 53.1,
   "same_best_ask_pct": 50.0,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -30.0
+  "upstox_minus_kotak_quote_time_s_median": -29.75
  }
 }
