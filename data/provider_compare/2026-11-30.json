@@ -100,6 +100,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -27.0
+  },
+  {
+   "at": "09:55:06",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.077,
+   "same_best_bid_pct": 58.1,
+   "same_best_ask_pct": 37.5,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -39.5
   }
  ],
  "top_gaps": [
@@ -188,6 +202,13 @@
    "at": "09:25"
   },
   {
+   "contract": "ALKEM26DECFUT",
+   "gap_pct": 0.077,
+   "kotak": 5166.5,
+   "upstox": 5170.5,
+   "at": "09:55"
+  },
+  {
    "contract": "PREMIERENE26DECFUT",
    "gap_pct": 0.073,
    "kotak": 816.4,
@@ -235,23 +256,16 @@
    "kotak": 999.5,
    "upstox": 999.5,
    "at": "09:20"
-  },
-  {
-   "contract": "PAGEIND26DEC31000PE",
-   "gap_pct": 0.0,
-   "kotak": 900.0,
-   "upstox": 900.0,
-   "at": "09:20"
   }
  ],
  "day": {
-  "rounds": 7,
-  "contract_quotes": 223,
+  "rounds": 8,
+  "contract_quotes": 255,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 40.6,
-  "same_best_ask_pct": 34.4,
+  "same_best_ask_pct": 35.95,
   "volume_ratio_median": 1.0,
-  "oi_same_pct": 96.8,
-  "upstox_minus_kotak_quote_time_s_median": -13.5
+  "oi_same_pct": 96.85,
+  "upstox_minus_kotak_quote_time_s_median": -15.0
  }
 }
