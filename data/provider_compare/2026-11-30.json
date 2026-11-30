@@ -198,6 +198,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.9,
    "upstox_minus_kotak_quote_time_s_median": -26.0
+  },
+  {
+   "at": "10:30:07",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.568,
+   "same_best_bid_pct": 43.8,
+   "same_best_ask_pct": 50.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -26.5
   }
  ],
  "top_gaps": [
@@ -256,6 +270,13 @@
    "kotak": 9.86,
    "upstox": 9.8,
    "at": "09:30"
+  },
+  {
+   "contract": "HAL26DEC5200CE",
+   "gap_pct": 0.568,
+   "kotak": 167.4,
+   "upstox": 168.35,
+   "at": "10:30"
   },
   {
    "contract": "ENRIN26DEC3600CE",
@@ -333,23 +354,16 @@
    "kotak": 1617.3,
    "upstox": 1617.1,
    "at": "09:25"
-  },
-  {
-   "contract": "BRITANNIA26DECFUT",
-   "gap_pct": 0.002,
-   "kotak": 5094.9,
-   "upstox": 5094.8,
-   "at": "10:10"
   }
  ],
  "day": {
-  "rounds": 14,
-  "contract_quotes": 447,
+  "rounds": 15,
+  "contract_quotes": 479,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 40.6,
   "same_best_ask_pct": 37.5,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.9,
-  "upstox_minus_kotak_quote_time_s_median": -17.25
+  "upstox_minus_kotak_quote_time_s_median": -17.5
  }
 }
