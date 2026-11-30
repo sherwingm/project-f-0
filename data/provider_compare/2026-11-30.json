@@ -748,6 +748,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -20.5
+  },
+  {
+   "at": "13:50:13",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.148,
+   "same_best_bid_pct": 65.6,
+   "same_best_ask_pct": 71.9,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.9,
+   "upstox_minus_kotak_quote_time_s_median": -32.0
   }
  ],
  "top_gaps": [
@@ -885,21 +899,21 @@
    "at": "09:30"
   },
   {
-   "contract": "POWERINDIA26DECFUT",
-   "gap_pct": 0.094,
-   "kotak": 31845.0,
-   "upstox": 31815.0,
-   "at": "09:25"
+   "contract": "BRITANNIA26DEC5100CE",
+   "gap_pct": 0.148,
+   "kotak": 134.8,
+   "upstox": 134.6,
+   "at": "13:50"
   }
  ],
  "day": {
-  "rounds": 53,
-  "contract_quotes": 1693,
+  "rounds": 54,
+  "contract_quotes": 1725,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 53.1,
-  "same_best_ask_pct": 50.0,
+  "same_best_ask_pct": 51.55,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -30.0
+  "upstox_minus_kotak_quote_time_s_median": -31.0
  }
 }
