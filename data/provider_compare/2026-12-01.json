@@ -976,6 +976,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -32.5
+  },
+  {
+   "at": "15:05:13",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.897,
+   "same_best_bid_pct": 43.8,
+   "same_best_ask_pct": 50.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -15.0
   }
  ],
  "top_gaps": [
@@ -1071,6 +1085,13 @@
    "at": "13:55"
   },
   {
+   "contract": "CIPLA26DEC1460CE",
+   "gap_pct": 0.897,
+   "kotak": 39.0,
+   "upstox": 38.65,
+   "at": "15:05"
+  },
+  {
    "contract": "ADANIPORTS26DEC1860PE",
    "gap_pct": 0.716,
    "kotak": 48.9,
@@ -1111,23 +1132,16 @@
    "kotak": 11.35,
    "upstox": 11.4,
    "at": "10:10"
-  },
-  {
-   "contract": "NESTLEIND26DEC1320CE",
-   "gap_pct": 0.413,
-   "kotak": 36.35,
-   "upstox": 36.5,
-   "at": "10:25"
   }
  ],
  "day": {
-  "rounds": 69,
-  "contract_quotes": 2203,
+  "rounds": 70,
+  "contract_quotes": 2235,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 46.9,
   "same_best_ask_pct": 46.9,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -41.5
+  "upstox_minus_kotak_quote_time_s_median": -41.0
  }
 }
