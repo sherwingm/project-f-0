@@ -450,9 +450,30 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -90.0
+  },
+  {
+   "at": "12:00:07",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 3.06,
+   "same_best_bid_pct": 46.9,
+   "same_best_ask_pct": 40.6,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.9,
+   "upstox_minus_kotak_quote_time_s_median": -34.5
   }
  ],
  "top_gaps": [
+  {
+   "contract": "KAYNES26DEC2750CE",
+   "gap_pct": 3.06,
+   "kotak": 116.0,
+   "upstox": 119.55,
+   "at": "12:00"
+  },
   {
    "contract": "MOTHERSON26DEC167.5PE",
    "gap_pct": 2.264,
@@ -585,23 +606,16 @@
    "kotak": 157.45,
    "upstox": 157.35,
    "at": "09:35"
-  },
-  {
-   "contract": "KOTAKBANK26DECFUT",
-   "gap_pct": 0.039,
-   "kotak": 517.85,
-   "upstox": 517.65,
-   "at": "10:10"
   }
  ],
  "day": {
-  "rounds": 32,
-  "contract_quotes": 1023,
+  "rounds": 33,
+  "contract_quotes": 1055,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 43.8,
   "same_best_ask_pct": 43.8,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.9,
-  "upstox_minus_kotak_quote_time_s_median": -30.5
+  "upstox_minus_kotak_quote_time_s_median": -32.5
  }
 }
