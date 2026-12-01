@@ -28,15 +28,50 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -8.5
+  },
+  {
+   "at": "09:30:02",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 2.146,
+   "same_best_bid_pct": 21.9,
+   "same_best_ask_pct": 18.8,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.9,
+   "upstox_minus_kotak_quote_time_s_median": -7.0
   }
  ],
  "top_gaps": [
+  {
+   "contract": "BRITANNIA26DEC4950PE",
+   "gap_pct": 2.146,
+   "kotak": 118.8,
+   "upstox": 116.25,
+   "at": "09:30"
+  },
   {
    "contract": "BAJAJ-AUTO26DEC10400CE",
    "gap_pct": 1.804,
    "kotak": 304.9,
    "upstox": 310.4,
    "at": "09:25"
+  },
+  {
+   "contract": "ENRIN26DEC3500CE",
+   "gap_pct": 1.668,
+   "kotak": 101.9,
+   "upstox": 103.6,
+   "at": "09:30"
+  },
+  {
+   "contract": "ENRIN26DEC3600CE",
+   "gap_pct": 0.676,
+   "kotak": 73.95,
+   "upstox": 74.45,
+   "at": "09:30"
   },
   {
    "contract": "ASHOKLEY26DECFUT",
@@ -149,37 +184,16 @@
    "kotak": 77.0,
    "upstox": 77.0,
    "at": "09:20"
-  },
-  {
-   "contract": "APLAPOLLO26DECFUT",
-   "gap_pct": 0.0,
-   "kotak": 1597.9,
-   "upstox": 1597.9,
-   "at": "09:20"
-  },
-  {
-   "contract": "APOLLOHOSP26DEC9200CE",
-   "gap_pct": 0.0,
-   "kotak": 264.0,
-   "upstox": 264.0,
-   "at": "09:20"
-  },
-  {
-   "contract": "APOLLOHOSP26DEC9200PE",
-   "gap_pct": 0.0,
-   "kotak": 245.7,
-   "upstox": 245.7,
-   "at": "09:20"
   }
  ],
  "day": {
-  "rounds": 2,
-  "contract_quotes": 64,
+  "rounds": 3,
+  "contract_quotes": 96,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 25.0,
-  "same_best_ask_pct": 25.25,
+  "same_best_bid_pct": 21.9,
+  "same_best_ask_pct": 18.8,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.9,
-  "upstox_minus_kotak_quote_time_s_median": -13.25
+  "upstox_minus_kotak_quote_time_s_median": -8.5
  }
 }
