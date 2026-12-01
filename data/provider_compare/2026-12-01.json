@@ -140,6 +140,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -34.0
+  },
+  {
+   "at": "10:10:03",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.091,
+   "same_best_bid_pct": 46.9,
+   "same_best_ask_pct": 40.6,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.9,
+   "upstox_minus_kotak_quote_time_s_median": -33.0
   }
  ],
  "top_gaps": [
@@ -172,6 +186,13 @@
    "at": "09:30"
   },
   {
+   "contract": "KOTAKBANK26DEC515CE",
+   "gap_pct": 1.091,
+   "kotak": 13.75,
+   "upstox": 13.6,
+   "at": "10:10"
+  },
+  {
    "contract": "DIXON26DEC13500CE",
    "gap_pct": 0.992,
    "kotak": 494.0,
@@ -193,6 +214,13 @@
    "at": "09:30"
   },
   {
+   "contract": "KOTAKBANK26DEC515PE",
+   "gap_pct": 0.441,
+   "kotak": 11.35,
+   "upstox": 11.4,
+   "at": "10:10"
+  },
+  {
    "contract": "INDHOTEL26DECFUT",
    "gap_pct": 0.185,
    "kotak": 919.6,
@@ -212,6 +240,13 @@
    "kotak": 157.45,
    "upstox": 157.35,
    "at": "09:35"
+  },
+  {
+   "contract": "KOTAKBANK26DECFUT",
+   "gap_pct": 0.039,
+   "kotak": 517.85,
+   "upstox": 517.65,
+   "at": "10:10"
   },
   {
    "contract": "CDSL26DECFUT",
@@ -261,37 +296,16 @@
    "kotak": 247.15,
    "upstox": 247.15,
    "at": "09:20"
-  },
-  {
-   "contract": "AMBER26DECFUT",
-   "gap_pct": 0.0,
-   "kotak": 6840.0,
-   "upstox": 6840.0,
-   "at": "09:20"
-  },
-  {
-   "contract": "AMBUJACEM26DEC390CE",
-   "gap_pct": 0.0,
-   "kotak": 13.9,
-   "upstox": 13.9,
-   "at": "09:20"
-  },
-  {
-   "contract": "AMBUJACEM26DEC390PE",
-   "gap_pct": 0.0,
-   "kotak": 10.3,
-   "upstox": 10.3,
-   "at": "09:20"
   }
  ],
  "day": {
-  "rounds": 10,
-  "contract_quotes": 320,
+  "rounds": 11,
+  "contract_quotes": 352,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 32.8,
+  "same_best_bid_pct": 34.4,
   "same_best_ask_pct": 37.5,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.9,
-  "upstox_minus_kotak_quote_time_s_median": -16.5
+  "upstox_minus_kotak_quote_time_s_median": -17.0
  }
 }
