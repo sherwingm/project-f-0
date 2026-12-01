@@ -892,6 +892,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.8,
    "upstox_minus_kotak_quote_time_s_median": -17.0
+  },
+  {
+   "at": "14:35:12",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.996,
+   "same_best_bid_pct": 37.5,
+   "same_best_ask_pct": 40.6,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -53.5
   }
  ],
  "top_gaps": [
@@ -929,6 +943,13 @@
    "kotak": 118.8,
    "upstox": 116.25,
    "at": "09:30"
+  },
+  {
+   "contract": "UPL26DEC575CE",
+   "gap_pct": 1.996,
+   "kotak": 25.05,
+   "upstox": 25.55,
+   "at": "14:35"
   },
   {
    "contract": "ENRIN26DEC3600CE",
@@ -1027,23 +1048,16 @@
    "kotak": 233.45,
    "upstox": 234.0,
    "at": "11:35"
-  },
-  {
-   "contract": "INDHOTEL26DECFUT",
-   "gap_pct": 0.185,
-   "kotak": 919.6,
-   "upstox": 921.3,
-   "at": "10:00"
   }
  ],
  "day": {
-  "rounds": 63,
-  "contract_quotes": 2011,
+  "rounds": 64,
+  "contract_quotes": 2043,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 46.9,
   "same_best_ask_pct": 46.9,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -39.5
+  "upstox_minus_kotak_quote_time_s_median": -40.5
  }
 }
