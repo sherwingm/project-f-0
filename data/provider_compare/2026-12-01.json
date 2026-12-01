@@ -56,6 +56,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.9,
    "upstox_minus_kotak_quote_time_s_median": -17.0
+  },
+  {
+   "at": "09:40:02",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.066,
+   "same_best_bid_pct": 25.0,
+   "same_best_ask_pct": 37.5,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 90.6,
+   "upstox_minus_kotak_quote_time_s_median": -12.0
   }
  ],
  "top_gaps": [
@@ -88,6 +102,13 @@
    "at": "09:30"
   },
   {
+   "contract": "DIVISLAB26DECFUT",
+   "gap_pct": 0.066,
+   "kotak": 12078.0,
+   "upstox": 12070.0,
+   "at": "09:40"
+  },
+  {
    "contract": "BSE26DEC4150PE",
    "gap_pct": 0.064,
    "kotak": 157.45,
@@ -100,6 +121,13 @@
    "kotak": 1498.8,
    "upstox": 1499.2,
    "at": "09:35"
+  },
+  {
+   "contract": "DATAPATTNS26DECFUT",
+   "gap_pct": 0.022,
+   "kotak": 4480.0,
+   "upstox": 4479.0,
+   "at": "09:40"
   },
   {
    "contract": "ASHOKLEY26DECFUT",
@@ -184,30 +212,16 @@
    "kotak": 390.45,
    "upstox": 390.45,
    "at": "09:20"
-  },
-  {
-   "contract": "APARINDS26DEC14250CE",
-   "gap_pct": 0.0,
-   "kotak": 784.0,
-   "upstox": 784.0,
-   "at": "09:20"
-  },
-  {
-   "contract": "APARINDS26DECFUT",
-   "gap_pct": 0.0,
-   "kotak": 14325.0,
-   "upstox": 14325.0,
-   "at": "09:20"
   }
  ],
  "day": {
-  "rounds": 4,
-  "contract_quotes": 128,
+  "rounds": 5,
+  "contract_quotes": 160,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 28.15,
-  "same_best_ask_pct": 26.6,
+  "same_best_bid_pct": 25.0,
+  "same_best_ask_pct": 34.4,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.9,
-  "upstox_minus_kotak_quote_time_s_median": -12.75
+  "upstox_minus_kotak_quote_time_s_median": -12.0
  }
 }
