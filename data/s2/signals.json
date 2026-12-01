@@ -1,59 +1,85 @@
 {
  "rule": "short build-up: price -3 % or more, combined futures OI +10 % or more, volume 1.5x its 20-day average (expiry day and the day after skipped); S2 step 2 decides whether a put is traded",
- "session": "2026-11-27",
- "generated": "2026-11-28T04:39+05:30",
+ "session": "2026-11-30",
+ "generated": "2026-12-01T10:51+05:30",
  "signals": [
   {
-   "symbol": "HYUNDAI",
-   "close": 2006.0,
-   "price_pct": -4.67,
-   "oi_pct": 15.8,
-   "vol_ratio": 2.41,
-   "put": {
-    "expiry": "2026-12-29",
-    "strike": 1860.0,
-    "premium": 28.87,
-    "lot": 275,
-    "lot_cost": 7939,
-    "below_spot_pct": 7.28,
-    "contracts": 476.0
-   }
-  },
-  {
-   "symbol": "SHRIRAMFIN",
-   "close": 923.5,
-   "price_pct": -3.99,
-   "oi_pct": 18.75,
-   "vol_ratio": 3.48,
+   "symbol": "TECHM",
+   "close": 950.5,
+   "price_pct": -47.6,
+   "oi_pct": 95.67,
+   "vol_ratio": 2.45,
    "put": {
     "expiry": "2026-12-29",
     "strike": 840.0,
-    "premium": 8.49,
-    "lot": 825,
-    "lot_cost": 7004,
-    "below_spot_pct": 9.04,
-    "contracts": 2302.0
+    "premium": 5.87,
+    "lot": 1200,
+    "lot_cost": 7044,
+    "below_spot_pct": 11.63,
+    "contracts": 126.0
    }
   },
   {
-   "symbol": "SBICARD",
-   "close": 565.8,
-   "price_pct": -3.46,
-   "oi_pct": 15.57,
-   "vol_ratio": 2.81,
+   "symbol": "NAM-INDIA",
+   "close": 990.15,
+   "price_pct": -5.43,
+   "oi_pct": 13.56,
+   "vol_ratio": 2.27,
    "put": {
     "expiry": "2026-12-29",
-    "strike": 540.0,
-    "premium": 8.11,
-    "lot": 800,
-    "lot_cost": 6488,
-    "below_spot_pct": 4.56,
-    "contracts": 550.0
+    "strike": 920.0,
+    "premium": 9.19,
+    "lot": 625,
+    "lot_cost": 5744,
+    "below_spot_pct": 7.08,
+    "contracts": 219.0
+   }
+  },
+  {
+   "symbol": "KARURVYSYA",
+   "close": 351.5,
+   "price_pct": -5.28,
+   "oi_pct": 29.87,
+   "vol_ratio": 2.92,
+   "put": {
+    "expiry": "2026-12-29",
+    "strike": 330.0,
+    "premium": 3.97,
+    "lot": 1550,
+    "lot_cost": 6154,
+    "below_spot_pct": 6.12,
+    "contracts": 275.0
+   }
+  },
+  {
+   "symbol": "ADANIGREEN",
+   "close": 1274.8,
+   "price_pct": -3.98,
+   "oi_pct": 14.3,
+   "vol_ratio": 13.9,
+   "put": {
+    "expiry": "2026-12-29",
+    "strike": 1160.0,
+    "premium": 10.65,
+    "lot": 600,
+    "lot_cost": 6390,
+    "below_spot_pct": 9.01,
+    "contracts": 286.0
    }
   }
  ],
  "note": null,
  "history": [
+  {
+   "session": "2026-11-30",
+   "symbols": [
+    "TECHM",
+    "NAM-INDIA",
+    "KARURVYSYA",
+    "ADANIGREEN"
+   ],
+   "note": null
+  },
   {
    "session": "2026-11-27",
    "symbols": [
@@ -178,13 +204,6 @@
    "session": "2026-10-30",
    "symbols": [
     "SAGILITY"
-   ],
-   "note": null
-  },
-  {
-   "session": "2026-10-29",
-   "symbols": [
-    "HEROMOTOCO"
    ],
    "note": null
   }

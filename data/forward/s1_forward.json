@@ -1,7 +1,7 @@
 {
  "rules": "S1 v7 rules without near-expiry trades: results beat (day-0 move >= 2 % above its sector, < 10 % raw) -> next session buy 1 call lot, current monthly expiry if >= 2 sessions remain (10 until 2026-10-17) else next monthly, first strike from at-the-money upward with >= 50 contracts and Rs 600-8,000 a lot, at the day's average price + 1 tick. Exit at the close: 50 % stop, 5 sessions without a new closing high, or T-1. From 2026-10-14 a quiet results day is skipped (the stock's high-low range under 3 % of the previous close). Failed the 2021-24 backtest gate (DECISIONS.md); paper only.",
  "first_session": "2026-10-13",
- "last_session": "2026-11-27",
+ "last_session": "2026-11-30",
  "sessions": [
   {
    "session": "2026-10-13",
@@ -610,6 +610,19 @@
     "exited": [],
     "signals": []
    }
+  },
+  {
+   "session": "2026-11-30",
+   "A": {
+    "filled": [],
+    "exited": [],
+    "signals": []
+   },
+   "B": {
+    "filled": [],
+    "exited": [],
+    "signals": []
+   }
   }
  ],
  "arms": {
@@ -635,14 +648,18 @@
      "entry_source": "vwap",
      "cost": 7805.0,
      "category": "large",
-     "best": 44.6,
-     "stall": 1,
+     "best": 90.5,
+     "stall": 0,
      "fut0": 3129.8,
      "stock0": 3102.0,
      "path": [
       [
        "2026-11-27",
        44.35
+      ],
+      [
+       "2026-11-30",
+       90.5
       ]
      ],
      "exit_date": null,
@@ -653,8 +670,8 @@
      "excluded": "",
      "tracking": true,
      "stats": {
-      "h_peak": 0.0,
-      "h_peak_date": null,
+      "h_peak": 102.91,
+      "h_peak_date": "2026-11-30",
       "h_dip": -0.56,
       "h_dip_date": "2026-11-27",
       "a_peak": null,
@@ -662,9 +679,9 @@
       "a_dip": null,
       "a_dip_date": null,
       "above_exit": null,
-      "last_date": "2026-11-27",
-      "last_close": 44.35,
-      "mark_pct": -0.56
+      "last_date": "2026-11-30",
+      "last_close": 90.5,
+      "mark_pct": 102.91
      }
     }
    ],
