@@ -112,6 +112,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.9,
    "upstox_minus_kotak_quote_time_s_median": -15.0
+  },
+  {
+   "at": "10:00:03",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.185,
+   "same_best_bid_pct": 28.1,
+   "same_best_ask_pct": 31.2,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.9,
+   "upstox_minus_kotak_quote_time_s_median": -17.5
   }
  ],
  "top_gaps": [
@@ -163,6 +177,13 @@
    "kotak": 73.95,
    "upstox": 74.45,
    "at": "09:30"
+  },
+  {
+   "contract": "INDHOTEL26DECFUT",
+   "gap_pct": 0.185,
+   "kotak": 919.6,
+   "upstox": 921.3,
+   "at": "10:00"
   },
   {
    "contract": "DIVISLAB26DECFUT",
@@ -247,23 +268,16 @@
    "kotak": 10.3,
    "upstox": 10.3,
    "at": "09:20"
-  },
-  {
-   "contract": "AMBUJACEM26DECFUT",
-   "gap_pct": 0.0,
-   "kotak": 393.5,
-   "upstox": 393.5,
-   "at": "09:20"
   }
  ],
  "day": {
-  "rounds": 8,
-  "contract_quotes": 256,
+  "rounds": 9,
+  "contract_quotes": 288,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 32.8,
+  "same_best_bid_pct": 31.2,
   "same_best_ask_pct": 37.5,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.9,
-  "upstox_minus_kotak_quote_time_s_median": -15.5
+  "upstox_minus_kotak_quote_time_s_median": -16.0
  }
 }
