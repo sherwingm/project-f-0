@@ -296,6 +296,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -92.5
+  },
+  {
+   "at": "11:05:05",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.716,
+   "same_best_bid_pct": 40.6,
+   "same_best_ask_pct": 25.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -16.0
   }
  ],
  "top_gaps": [
@@ -347,6 +361,13 @@
    "kotak": 494.0,
    "upstox": 498.9,
    "at": "09:45"
+  },
+  {
+   "contract": "ADANIPORTS26DEC1860PE",
+   "gap_pct": 0.716,
+   "kotak": 48.9,
+   "upstox": 48.55,
+   "at": "11:05"
   },
   {
    "contract": "EICHERMOT26DEC8200CE",
@@ -431,23 +452,16 @@
    "kotak": 1498.8,
    "upstox": 1499.2,
    "at": "09:35"
-  },
-  {
-   "contract": "DATAPATTNS26DECFUT",
-   "gap_pct": 0.022,
-   "kotak": 4480.0,
-   "upstox": 4479.0,
-   "at": "09:40"
   }
  ],
  "day": {
-  "rounds": 21,
-  "contract_quotes": 671,
+  "rounds": 22,
+  "contract_quotes": 703,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 43.8,
   "same_best_ask_pct": 40.6,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.9,
-  "upstox_minus_kotak_quote_time_s_median": -24.0
+  "upstox_minus_kotak_quote_time_s_median": -22.25
  }
 }
