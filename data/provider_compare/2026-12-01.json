@@ -934,6 +934,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 93.8,
    "upstox_minus_kotak_quote_time_s_median": -83.5
+  },
+  {
+   "at": "14:50:12",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.701,
+   "same_best_bid_pct": 53.1,
+   "same_best_ask_pct": 56.2,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -40.5
   }
  ],
  "top_gaps": [
@@ -1036,6 +1050,13 @@
    "at": "11:05"
   },
   {
+   "contract": "BAJAJ-AUTO26DEC10200CE",
+   "gap_pct": 0.701,
+   "kotak": 335.0,
+   "upstox": 337.35,
+   "at": "14:50"
+  },
+  {
    "contract": "EICHERMOT26DEC8200CE",
    "gap_pct": 0.7,
    "kotak": 242.95,
@@ -1069,23 +1090,16 @@
    "kotak": 36.35,
    "upstox": 36.5,
    "at": "10:25"
-  },
-  {
-   "contract": "EICHERMOT26DEC8200CE",
-   "gap_pct": 0.236,
-   "kotak": 233.45,
-   "upstox": 234.0,
-   "at": "11:35"
   }
  ],
  "day": {
-  "rounds": 66,
-  "contract_quotes": 2107,
+  "rounds": 67,
+  "contract_quotes": 2139,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 46.9,
   "same_best_ask_pct": 46.9,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -41.75
+  "upstox_minus_kotak_quote_time_s_median": -41.5
  }
 }
