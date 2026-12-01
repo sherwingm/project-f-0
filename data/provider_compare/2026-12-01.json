@@ -168,9 +168,30 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 93.8,
    "upstox_minus_kotak_quote_time_s_median": -39.5
+  },
+  {
+   "at": "10:20:04",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 2.264,
+   "same_best_bid_pct": 46.9,
+   "same_best_ask_pct": 40.6,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.9,
+   "upstox_minus_kotak_quote_time_s_median": -19.0
   }
  ],
  "top_gaps": [
+  {
+   "contract": "MOTHERSON26DEC167.5PE",
+   "gap_pct": 2.264,
+   "kotak": 5.3,
+   "upstox": 5.42,
+   "at": "10:20"
+  },
   {
    "contract": "BRITANNIA26DEC4950PE",
    "gap_pct": 2.146,
@@ -298,28 +319,21 @@
    "at": "09:45"
   },
   {
-   "contract": "HDFCBANK26DECFUT",
-   "gap_pct": 0.006,
-   "kotak": 865.85,
-   "upstox": 865.8,
-   "at": "09:55"
-  },
-  {
-   "contract": "AMBER26DEC6800CE",
-   "gap_pct": 0.0,
-   "kotak": 286.85,
-   "upstox": 286.85,
-   "at": "09:20"
+   "contract": "MOTHERSON26DECFUT",
+   "gap_pct": 0.018,
+   "kotak": 168.6,
+   "upstox": 168.63,
+   "at": "10:20"
   }
  ],
  "day": {
-  "rounds": 12,
-  "contract_quotes": 384,
+  "rounds": 13,
+  "contract_quotes": 416,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 39.1,
-  "same_best_ask_pct": 39.05,
+  "same_best_bid_pct": 43.8,
+  "same_best_ask_pct": 40.6,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.9,
-  "upstox_minus_kotak_quote_time_s_median": -17.25
+  "upstox_minus_kotak_quote_time_s_median": -17.5
  }
 }
