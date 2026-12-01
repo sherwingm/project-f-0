@@ -380,6 +380,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.9,
    "upstox_minus_kotak_quote_time_s_median": -79.0
+  },
+  {
+   "at": "11:35:06",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.236,
+   "same_best_bid_pct": 46.9,
+   "same_best_ask_pct": 43.8,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.9,
+   "upstox_minus_kotak_quote_time_s_median": -38.0
   }
  ],
  "top_gaps": [
@@ -475,6 +489,13 @@
    "at": "10:25"
   },
   {
+   "contract": "EICHERMOT26DEC8200CE",
+   "gap_pct": 0.236,
+   "kotak": 233.45,
+   "upstox": 234.0,
+   "at": "11:35"
+  },
+  {
    "contract": "INDHOTEL26DECFUT",
    "gap_pct": 0.185,
    "kotak": 919.6,
@@ -515,23 +536,16 @@
    "kotak": 517.85,
    "upstox": 517.65,
    "at": "10:10"
-  },
-  {
-   "contract": "CDSL26DECFUT",
-   "gap_pct": 0.027,
-   "kotak": 1498.8,
-   "upstox": 1499.2,
-   "at": "09:35"
   }
  ],
  "day": {
-  "rounds": 27,
-  "contract_quotes": 863,
+  "rounds": 28,
+  "contract_quotes": 895,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 43.8,
   "same_best_ask_pct": 43.8,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.9,
-  "upstox_minus_kotak_quote_time_s_median": -27.0
+  "upstox_minus_kotak_quote_time_s_median": -27.75
  }
 }
