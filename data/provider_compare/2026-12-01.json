@@ -534,6 +534,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -64.0
+  },
+  {
+   "at": "12:30:08",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.153,
+   "same_best_bid_pct": 34.4,
+   "same_best_ask_pct": 31.2,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -41.5
   }
  ],
  "top_gaps": [
@@ -650,6 +664,13 @@
    "at": "10:00"
   },
   {
+   "contract": "SAIL26DECFUT",
+   "gap_pct": 0.153,
+   "kotak": 163.25,
+   "upstox": 163.0,
+   "at": "12:30"
+  },
+  {
    "contract": "LTM26DECFUT",
    "gap_pct": 0.084,
    "kotak": 4390.2,
@@ -669,23 +690,16 @@
    "kotak": 12078.0,
    "upstox": 12070.0,
    "at": "09:40"
-  },
-  {
-   "contract": "BSE26DEC4150PE",
-   "gap_pct": 0.064,
-   "kotak": 157.45,
-   "upstox": 157.35,
-   "at": "09:35"
   }
  ],
  "day": {
-  "rounds": 38,
-  "contract_quotes": 1215,
+  "rounds": 39,
+  "contract_quotes": 1247,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 43.8,
   "same_best_ask_pct": 43.8,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.9,
-  "upstox_minus_kotak_quote_time_s_median": -34.25
+  "upstox_minus_kotak_quote_time_s_median": -34.5
  }
 }
