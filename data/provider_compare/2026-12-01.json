@@ -860,6 +860,22 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -38.0
+  },
+  {
+   "at": "14:25:12",
+   "contracts": 32,
+   "on_both": 31,
+   "missing_kotak": [],
+   "missing_upstox": [
+    "SYRMA26DEC1620PE"
+   ],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.029,
+   "same_best_bid_pct": 54.8,
+   "same_best_ask_pct": 51.6,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -51.0
   }
  ],
  "top_gaps": [
@@ -925,6 +941,13 @@
    "kotak": 13.75,
    "upstox": 13.6,
    "at": "10:10"
+  },
+  {
+   "contract": "SRF26DEC2580PE",
+   "gap_pct": 1.029,
+   "kotak": 63.15,
+   "upstox": 62.5,
+   "at": "14:25"
   },
   {
    "contract": "DIXON26DEC13500CE",
@@ -995,23 +1018,16 @@
    "kotak": 919.6,
    "upstox": 921.3,
    "at": "10:00"
-  },
-  {
-   "contract": "SAIL26DECFUT",
-   "gap_pct": 0.153,
-   "kotak": 163.25,
-   "upstox": 163.0,
-   "at": "12:30"
   }
  ],
  "day": {
-  "rounds": 61,
-  "contract_quotes": 1949,
+  "rounds": 62,
+  "contract_quotes": 1980,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 46.9,
   "same_best_ask_pct": 46.9,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -39.5
+  "upstox_minus_kotak_quote_time_s_median": -40.5
  }
 }
