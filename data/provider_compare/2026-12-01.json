@@ -154,6 +154,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.9,
    "upstox_minus_kotak_quote_time_s_median": -33.0
+  },
+  {
+   "at": "10:15:04",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.084,
+   "same_best_bid_pct": 43.8,
+   "same_best_ask_pct": 46.9,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 93.8,
+   "upstox_minus_kotak_quote_time_s_median": -39.5
   }
  ],
  "top_gaps": [
@@ -228,6 +242,13 @@
    "at": "10:00"
   },
   {
+   "contract": "LTM26DECFUT",
+   "gap_pct": 0.084,
+   "kotak": 4390.2,
+   "upstox": 4386.5,
+   "at": "10:15"
+  },
+  {
    "contract": "DIVISLAB26DECFUT",
    "gap_pct": 0.066,
    "kotak": 12078.0,
@@ -289,23 +310,16 @@
    "kotak": 286.85,
    "upstox": 286.85,
    "at": "09:20"
-  },
-  {
-   "contract": "AMBER26DEC6800PE",
-   "gap_pct": 0.0,
-   "kotak": 247.15,
-   "upstox": 247.15,
-   "at": "09:20"
   }
  ],
  "day": {
-  "rounds": 11,
-  "contract_quotes": 352,
+  "rounds": 12,
+  "contract_quotes": 384,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 34.4,
-  "same_best_ask_pct": 37.5,
+  "same_best_bid_pct": 39.1,
+  "same_best_ask_pct": 39.05,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.9,
-  "upstox_minus_kotak_quote_time_s_median": -17.0
+  "upstox_minus_kotak_quote_time_s_median": -17.25
  }
 }
