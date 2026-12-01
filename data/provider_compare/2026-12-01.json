@@ -282,6 +282,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -71.5
+  },
+  {
+   "at": "11:00:05",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.072,
+   "same_best_bid_pct": 62.5,
+   "same_best_ask_pct": 46.9,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -92.5
   }
  ],
  "top_gaps": [
@@ -384,6 +398,13 @@
    "at": "10:15"
   },
   {
+   "contract": "WIPRO26DECFUT",
+   "gap_pct": 0.072,
+   "kotak": 194.06,
+   "upstox": 194.2,
+   "at": "11:00"
+  },
+  {
    "contract": "DIVISLAB26DECFUT",
    "gap_pct": 0.066,
    "kotak": 12078.0,
@@ -417,23 +438,16 @@
    "kotak": 4480.0,
    "upstox": 4479.0,
    "at": "09:40"
-  },
-  {
-   "contract": "ASHOKLEY26DECFUT",
-   "gap_pct": 0.02,
-   "kotak": 152.81,
-   "upstox": 152.78,
-   "at": "09:20"
   }
  ],
  "day": {
-  "rounds": 20,
-  "contract_quotes": 639,
+  "rounds": 21,
+  "contract_quotes": 671,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 43.8,
   "same_best_ask_pct": 40.6,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.9,
-  "upstox_minus_kotak_quote_time_s_median": -22.25
+  "upstox_minus_kotak_quote_time_s_median": -24.0
  }
 }
