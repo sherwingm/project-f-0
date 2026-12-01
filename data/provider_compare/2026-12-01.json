@@ -832,6 +832,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -63.0
+  },
+  {
+   "at": "14:15:11",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 2.367,
+   "same_best_bid_pct": 50.0,
+   "same_best_ask_pct": 53.1,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.9,
+   "upstox_minus_kotak_quote_time_s_median": -94.5
   }
  ],
  "top_gaps": [
@@ -843,11 +857,25 @@
    "at": "12:00"
   },
   {
+   "contract": "RADICO26DEC4600PE",
+   "gap_pct": 2.367,
+   "kotak": 169.0,
+   "upstox": 165.0,
+   "at": "14:15"
+  },
+  {
    "contract": "MOTHERSON26DEC167.5PE",
    "gap_pct": 2.264,
    "kotak": 5.3,
    "upstox": 5.42,
    "at": "10:20"
+  },
+  {
+   "contract": "POWERINDIA26DEC33500CE",
+   "gap_pct": 2.233,
+   "kotak": 1370.6,
+   "upstox": 1340.0,
+   "at": "14:15"
   },
   {
    "contract": "BRITANNIA26DEC4950PE",
@@ -960,30 +988,16 @@
    "kotak": 163.25,
    "upstox": 163.0,
    "at": "12:30"
-  },
-  {
-   "contract": "KALYANKJIL26DEC700CE",
-   "gap_pct": 0.135,
-   "kotak": 37.15,
-   "upstox": 37.1,
-   "at": "13:45"
-  },
-  {
-   "contract": "LTM26DECFUT",
-   "gap_pct": 0.084,
-   "kotak": 4390.2,
-   "upstox": 4386.5,
-   "at": "10:15"
   }
  ],
  "day": {
-  "rounds": 59,
-  "contract_quotes": 1885,
+  "rounds": 60,
+  "contract_quotes": 1917,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 46.9,
   "same_best_ask_pct": 46.9,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -39.5
+  "upstox_minus_kotak_quote_time_s_median": -40.5
  }
 }
