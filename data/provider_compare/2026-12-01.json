@@ -776,6 +776,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.9,
    "upstox_minus_kotak_quote_time_s_median": -65.5
+  },
+  {
+   "at": "13:55:10",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.901,
+   "same_best_bid_pct": 59.4,
+   "same_best_ask_pct": 65.6,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 90.6,
+   "upstox_minus_kotak_quote_time_s_median": -62.5
   }
  ],
  "top_gaps": [
@@ -834,6 +848,13 @@
    "kotak": 494.0,
    "upstox": 498.9,
    "at": "09:45"
+  },
+  {
+   "contract": "MAXHEALTH26DEC1040PE",
+   "gap_pct": 0.901,
+   "kotak": 33.3,
+   "upstox": 33.0,
+   "at": "13:55"
   },
   {
    "contract": "ADANIPORTS26DEC1860PE",
@@ -911,23 +932,16 @@
    "kotak": 4390.2,
    "upstox": 4386.5,
    "at": "10:15"
-  },
-  {
-   "contract": "DIXON26DECFUT",
-   "gap_pct": 0.082,
-   "kotak": 13341.0,
-   "upstox": 13352.0,
-   "at": "13:20"
   }
  ],
  "day": {
-  "rounds": 55,
-  "contract_quotes": 1757,
+  "rounds": 56,
+  "contract_quotes": 1789,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 46.9,
-  "same_best_ask_pct": 43.8,
+  "same_best_ask_pct": 45.35,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -37.5
+  "upstox_minus_kotak_quote_time_s_median": -37.75
  }
 }
