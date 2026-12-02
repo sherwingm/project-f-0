@@ -70,6 +70,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 93.8,
    "upstox_minus_kotak_quote_time_s_median": -11.5
+  },
+  {
+   "at": "09:45:05",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.35,
+   "same_best_bid_pct": 37.5,
+   "same_best_ask_pct": 37.5,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.9,
+   "upstox_minus_kotak_quote_time_s_median": -17.5
   }
  ],
  "top_gaps": [
@@ -100,6 +114,20 @@
    "kotak": 100.05,
    "upstox": 101.7,
    "at": "09:25"
+  },
+  {
+   "contract": "ENRIN26DEC3500CE",
+   "gap_pct": 1.35,
+   "kotak": 81.5,
+   "upstox": 82.6,
+   "at": "09:45"
+  },
+  {
+   "contract": "CONCOR26DEC420PE",
+   "gap_pct": 0.877,
+   "kotak": 11.4,
+   "upstox": 11.5,
+   "at": "09:45"
   },
   {
    "contract": "BHEL26DEC450CE",
@@ -198,30 +226,16 @@
    "kotak": 222.1,
    "upstox": 222.1,
    "at": "09:20"
-  },
-  {
-   "contract": "ACUTAAS26DEC4100PE",
-   "gap_pct": 0.0,
-   "kotak": 238.0,
-   "upstox": 238.0,
-   "at": "09:20"
-  },
-  {
-   "contract": "ACUTAAS26DECFUT",
-   "gap_pct": 0.0,
-   "kotak": 4071.9,
-   "upstox": 4071.9,
-   "at": "09:20"
   }
  ],
  "day": {
-  "rounds": 5,
-  "contract_quotes": 160,
+  "rounds": 6,
+  "contract_quotes": 192,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 31.2,
-  "same_best_ask_pct": 28.1,
+  "same_best_bid_pct": 32.8,
+  "same_best_ask_pct": 32.8,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.9,
-  "upstox_minus_kotak_quote_time_s_median": -8.0
+  "upstox_minus_kotak_quote_time_s_median": -9.0
  }
 }
