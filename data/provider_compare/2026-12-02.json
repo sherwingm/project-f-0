@@ -322,6 +322,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -64.0
+  },
+  {
+   "at": "11:15:08",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.312,
+   "same_best_bid_pct": 37.5,
+   "same_best_ask_pct": 31.2,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -28.0
   }
  ],
  "top_gaps": [
@@ -403,6 +417,13 @@
    "at": "10:15"
   },
   {
+   "contract": "ASIANPAINT26DEC2540CE",
+   "gap_pct": 0.312,
+   "kotak": 80.25,
+   "upstox": 80.0,
+   "at": "11:15"
+  },
+  {
    "contract": "PAYTM26DEC1760PE",
    "gap_pct": 0.264,
    "kotak": 75.65,
@@ -422,6 +443,13 @@
    "kotak": 165.76,
    "upstox": 165.6,
    "at": "09:30"
+  },
+  {
+   "contract": "ASHOKLEY26DECFUT",
+   "gap_pct": 0.073,
+   "kotak": 150.89,
+   "upstox": 151.0,
+   "at": "11:15"
   },
   {
    "contract": "SBIN26DECFUT",
@@ -450,30 +478,16 @@
    "kotak": 1211.0,
    "upstox": 1210.4,
    "at": "10:30"
-  },
-  {
-   "contract": "CAMS26DECFUT",
-   "gap_pct": 0.048,
-   "kotak": 726.65,
-   "upstox": 727.0,
-   "at": "09:40"
-  },
-  {
-   "contract": "JSWSTEEL26DECFUT",
-   "gap_pct": 0.045,
-   "kotak": 1326.3,
-   "upstox": 1325.7,
-   "at": "10:10"
   }
  ],
  "day": {
-  "rounds": 23,
-  "contract_quotes": 736,
+  "rounds": 24,
+  "contract_quotes": 768,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 43.8,
   "same_best_ask_pct": 40.6,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.9,
-  "upstox_minus_kotak_quote_time_s_median": -17.5
+  "upstox_minus_kotak_quote_time_s_median": -17.75
  }
 }
