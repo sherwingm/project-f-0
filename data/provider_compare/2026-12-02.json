@@ -504,6 +504,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.9,
    "upstox_minus_kotak_quote_time_s_median": -22.5
+  },
+  {
+   "at": "12:20:12",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 2.19,
+   "same_best_bid_pct": 56.2,
+   "same_best_ask_pct": 53.1,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 81.2,
+   "upstox_minus_kotak_quote_time_s_median": -136.5
   }
  ],
  "top_gaps": [
@@ -513,6 +527,13 @@
    "kotak": 5.95,
    "upstox": 6.09,
    "at": "09:30"
+  },
+  {
+   "contract": "NTPC26DEC327.5PE",
+   "gap_pct": 2.19,
+   "kotak": 6.85,
+   "upstox": 7.0,
+   "at": "12:20"
   },
   {
    "contract": "JINDALSTEL26DEC1140CE",
@@ -639,23 +660,16 @@
    "kotak": 45.5,
    "upstox": 45.6,
    "at": "09:35"
-  },
-  {
-   "contract": "BANDHANBNK26DECFUT",
-   "gap_pct": 0.097,
-   "kotak": 165.76,
-   "upstox": 165.6,
-   "at": "09:30"
   }
  ],
  "day": {
-  "rounds": 36,
-  "contract_quotes": 1152,
+  "rounds": 37,
+  "contract_quotes": 1184,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 50.0,
   "same_best_ask_pct": 43.8,
   "volume_ratio_median": 1.0,
-  "oi_same_pct": 98.45,
+  "oi_same_pct": 96.9,
   "upstox_minus_kotak_quote_time_s_median": -28.0
  }
 }
