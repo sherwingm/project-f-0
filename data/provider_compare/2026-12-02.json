@@ -476,6 +476,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -49.5
+  },
+  {
+   "at": "12:10:11",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.264,
+   "same_best_bid_pct": 62.5,
+   "same_best_ask_pct": 62.5,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.9,
+   "upstox_minus_kotak_quote_time_s_median": -78.0
   }
  ],
  "top_gaps": [
@@ -599,6 +613,13 @@
    "at": "10:35"
   },
   {
+   "contract": "MARUTI26DEC13500CE",
+   "gap_pct": 0.264,
+   "kotak": 436.15,
+   "upstox": 435.0,
+   "at": "12:10"
+  },
+  {
    "contract": "BDL26DEC1140CE",
    "gap_pct": 0.22,
    "kotak": 45.5,
@@ -611,18 +632,11 @@
    "kotak": 165.76,
    "upstox": 165.6,
    "at": "09:30"
-  },
-  {
-   "contract": "ASHOKLEY26DECFUT",
-   "gap_pct": 0.073,
-   "kotak": 150.89,
-   "upstox": 151.0,
-   "at": "11:15"
   }
  ],
  "day": {
-  "rounds": 34,
-  "contract_quotes": 1088,
+  "rounds": 35,
+  "contract_quotes": 1120,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 50.0,
   "same_best_ask_pct": 43.8,
