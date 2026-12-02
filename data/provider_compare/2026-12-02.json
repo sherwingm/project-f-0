@@ -210,6 +210,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -80.0
+  },
+  {
+   "at": "10:35:07",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.264,
+   "same_best_bid_pct": 56.2,
+   "same_best_ask_pct": 40.6,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -47.5
   }
  ],
  "top_gaps": [
@@ -284,6 +298,13 @@
    "at": "10:15"
   },
   {
+   "contract": "PAYTM26DEC1760PE",
+   "gap_pct": 0.264,
+   "kotak": 75.65,
+   "upstox": 75.45,
+   "at": "10:35"
+  },
+  {
    "contract": "BDL26DEC1140CE",
    "gap_pct": 0.22,
    "kotak": 45.5,
@@ -345,23 +366,16 @@
    "kotak": 858.5,
    "upstox": 858.2,
    "at": "10:00"
-  },
-  {
-   "contract": "KFINTECH26DECFUT",
-   "gap_pct": 0.031,
-   "kotak": 966.3,
-   "upstox": 966.6,
-   "at": "10:15"
   }
  ],
  "day": {
-  "rounds": 15,
-  "contract_quotes": 480,
+  "rounds": 16,
+  "contract_quotes": 512,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 40.6,
+  "same_best_bid_pct": 42.2,
   "same_best_ask_pct": 40.6,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.9,
-  "upstox_minus_kotak_quote_time_s_median": -14.0
+  "upstox_minus_kotak_quote_time_s_median": -15.0
  }
 }
