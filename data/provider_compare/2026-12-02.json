@@ -294,6 +294,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 93.8,
    "upstox_minus_kotak_quote_time_s_median": -53.5
+  },
+  {
+   "at": "11:05:08",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.25,
+   "same_best_bid_pct": 46.9,
+   "same_best_ask_pct": 43.8,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.9,
+   "upstox_minus_kotak_quote_time_s_median": -49.0
   }
  ],
  "top_gaps": [
@@ -338,6 +352,13 @@
    "kotak": 81.5,
    "upstox": 82.6,
    "at": "09:45"
+  },
+  {
+   "contract": "VMM26DEC95CE",
+   "gap_pct": 1.25,
+   "kotak": 3.2,
+   "upstox": 3.16,
+   "at": "11:05"
   },
   {
    "contract": "GVT&D26DEC4400CE",
@@ -429,18 +450,11 @@
    "kotak": 1326.3,
    "upstox": 1325.7,
    "at": "10:10"
-  },
-  {
-   "contract": "HAL26DECFUT",
-   "gap_pct": 0.037,
-   "kotak": 5430.0,
-   "upstox": 5428.0,
-   "at": "09:55"
   }
  ],
  "day": {
-  "rounds": 21,
-  "contract_quotes": 672,
+  "rounds": 22,
+  "contract_quotes": 704,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 43.8,
   "same_best_ask_pct": 40.6,
