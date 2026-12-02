@@ -45,17 +45,17 @@
    "t2_date": "2026-12-24",
    "stop_triggered_at": null,
    "mark": {
-    "price": 52.15,
-    "bid": 52.15,
+    "price": 52.05,
+    "bid": 52.05,
     "ask": 52.9,
     "ltp": 52.2,
-    "at": "2026-12-02T10:29:35+05:30",
+    "at": "2026-12-02T10:29:50+05:30",
     "stale": false
    },
-   "unrealised_gross": 3333.75,
-   "exit_charges_est": 41.13,
-   "unrealised": 3266.41,
-   "liquidation_value": 9085.12,
+   "unrealised_gross": 3316.25,
+   "exit_charges_est": 41.09,
+   "unrealised": 3248.95,
+   "liquidation_value": 9067.66,
    "rule": {
     "entry_mode": "open",
     "arms": [
@@ -129,11 +129,11 @@
      "qty": 175
     },
     "last": {
-     "price": 52.15,
-     "at": "2026-12-02T10:29:35+05:30",
-     "qty": 175
+     "price": 52.05,
+     "at": "2026-12-02T10:29:50+05:30",
+     "qty": 525
     },
-    "n": 6811,
+    "n": 6813,
     "missing": 0,
     "sources": [
      "live best bid (feed poll)"
@@ -185,9 +185,9 @@
    "mark": {
     "price": 75.0,
     "bid": 75.0,
-    "ask": 76.0,
+    "ask": 75.95,
     "ltp": 76.05,
-    "at": "2026-12-02T10:29:35+05:30",
+    "at": "2026-12-02T10:29:50+05:30",
     "stale": false
    },
    "unrealised_gross": 5258.75,
@@ -268,10 +268,10 @@
     },
     "last": {
      "price": 75.0,
-     "at": "2026-12-02T10:29:35+05:30",
+     "at": "2026-12-02T10:29:50+05:30",
      "qty": 175
     },
-    "n": 5458,
+    "n": 5460,
     "missing": 0,
     "sources": [
      "live best bid (feed poll)"
@@ -35847,7 +35847,7 @@
     },
     "last": {
      "price": 10.0,
-     "at": "2026-12-02T10:29:35+05:30"
+     "at": "2026-12-02T10:29:50+05:30"
     },
     "peak_bid": {
      "price": 37.25,
@@ -36155,7 +36155,7 @@
   },
   "2026-12-02": {
    "start_equity": 1375506.02,
-   "end_equity": 1371611.01,
+   "end_equity": 1371593.55,
    "realised": 0.0
   }
  },
@@ -36350,7 +36350,7 @@
    "closed": []
   }
  ],
- "saved_at": "2026-12-02T10:29:35+05:30",
+ "saved_at": "2026-12-02T10:29:50+05:30",
  "rules": {
   "open": {
    "2026-10-14:HCLTECH": "refused",
