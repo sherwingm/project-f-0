@@ -56,6 +56,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.9,
    "upstox_minus_kotak_quote_time_s_median": -6.5
+  },
+  {
+   "at": "09:40:05",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.86,
+   "same_best_bid_pct": 37.5,
+   "same_best_ask_pct": 50.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 93.8,
+   "upstox_minus_kotak_quote_time_s_median": -11.5
   }
  ],
  "top_gaps": [
@@ -72,6 +86,13 @@
    "kotak": 69.4,
    "upstox": 70.8,
    "at": "09:20"
+  },
+  {
+   "contract": "ENRIN26DEC3500CE",
+   "gap_pct": 1.86,
+   "kotak": 86.0,
+   "upstox": 84.4,
+   "at": "09:40"
   },
   {
    "contract": "ENRIN26DEC3500CE",
@@ -100,6 +121,13 @@
    "kotak": 165.76,
    "upstox": 165.6,
    "at": "09:30"
+  },
+  {
+   "contract": "CAMS26DECFUT",
+   "gap_pct": 0.048,
+   "kotak": 726.65,
+   "upstox": 727.0,
+   "at": "09:40"
   },
   {
    "contract": "360ONE26DEC1220CE",
@@ -184,30 +212,16 @@
    "kotak": 4071.9,
    "upstox": 4071.9,
    "at": "09:20"
-  },
-  {
-   "contract": "ADANIENSOL26DEC1360CE",
-   "gap_pct": 0.0,
-   "kotak": 58.2,
-   "upstox": 58.2,
-   "at": "09:20"
-  },
-  {
-   "contract": "ADANIENSOL26DEC1360PE",
-   "gap_pct": 0.0,
-   "kotak": 60.9,
-   "upstox": 60.9,
-   "at": "09:20"
   }
  ],
  "day": {
-  "rounds": 4,
-  "contract_quotes": 128,
+  "rounds": 5,
+  "contract_quotes": 160,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 28.1,
+  "same_best_bid_pct": 31.2,
   "same_best_ask_pct": 28.1,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.9,
-  "upstox_minus_kotak_quote_time_s_median": -7.25
+  "upstox_minus_kotak_quote_time_s_median": -8.0
  }
 }
