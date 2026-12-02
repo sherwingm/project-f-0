@@ -42,6 +42,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.9,
    "upstox_minus_kotak_quote_time_s_median": -6.0
+  },
+  {
+   "at": "09:35:03",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.602,
+   "same_best_bid_pct": 34.4,
+   "same_best_ask_pct": 37.5,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.9,
+   "upstox_minus_kotak_quote_time_s_median": -6.5
   }
  ],
  "top_gaps": [
@@ -65,6 +79,20 @@
    "kotak": 100.05,
    "upstox": 101.7,
    "at": "09:25"
+  },
+  {
+   "contract": "BHEL26DEC450CE",
+   "gap_pct": 0.602,
+   "kotak": 16.6,
+   "upstox": 16.5,
+   "at": "09:35"
+  },
+  {
+   "contract": "BDL26DEC1140CE",
+   "gap_pct": 0.22,
+   "kotak": 45.5,
+   "upstox": 45.6,
+   "at": "09:35"
   },
   {
    "contract": "BANDHANBNK26DECFUT",
@@ -170,30 +198,16 @@
    "kotak": 60.9,
    "upstox": 60.9,
    "at": "09:20"
-  },
-  {
-   "contract": "ADANIENSOL26DECFUT",
-   "gap_pct": 0.0,
-   "kotak": 1364.0,
-   "upstox": 1364.0,
-   "at": "09:20"
-  },
-  {
-   "contract": "ADANIENT26DEC2600CE",
-   "gap_pct": 0.0,
-   "kotak": 114.5,
-   "upstox": 114.5,
-   "at": "09:20"
   }
  ],
  "day": {
-  "rounds": 3,
-  "contract_quotes": 96,
+  "rounds": 4,
+  "contract_quotes": 128,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 25.0,
+  "same_best_bid_pct": 28.1,
   "same_best_ask_pct": 28.1,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.9,
-  "upstox_minus_kotak_quote_time_s_median": -8.0
+  "upstox_minus_kotak_quote_time_s_median": -7.25
  }
 }
