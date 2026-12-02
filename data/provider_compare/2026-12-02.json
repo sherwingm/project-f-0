@@ -434,6 +434,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.9,
    "upstox_minus_kotak_quote_time_s_median": -27.0
+  },
+  {
+   "at": "11:55:11",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.146,
+   "same_best_bid_pct": 75.0,
+   "same_best_ask_pct": 62.5,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -71.5
   }
  ],
  "top_gaps": [
@@ -499,6 +513,13 @@
    "kotak": 3.2,
    "upstox": 3.16,
    "at": "11:05"
+  },
+  {
+   "contract": "INFY26DEC1154CE",
+   "gap_pct": 1.146,
+   "kotak": 39.25,
+   "upstox": 38.8,
+   "at": "11:55"
   },
   {
    "contract": "GVT&D26DEC4400CE",
@@ -569,23 +590,16 @@
    "kotak": 150.89,
    "upstox": 151.0,
    "at": "11:15"
-  },
-  {
-   "contract": "SBIN26DECFUT",
-   "gap_pct": 0.071,
-   "kotak": 1129.2,
-   "upstox": 1128.4,
-   "at": "10:50"
   }
  ],
  "day": {
-  "rounds": 31,
-  "contract_quotes": 992,
+  "rounds": 32,
+  "contract_quotes": 1024,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 46.9,
+  "same_best_bid_pct": 48.45,
   "same_best_ask_pct": 43.8,
   "volume_ratio_median": 1.0,
-  "oi_same_pct": 96.9,
-  "upstox_minus_kotak_quote_time_s_median": -27.0
+  "oi_same_pct": 98.45,
+  "upstox_minus_kotak_quote_time_s_median": -27.5
  }
 }
