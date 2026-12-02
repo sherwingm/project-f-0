@@ -1,40 +1,40 @@
 {
  "recorder": {
-  "run_at": "2026-12-01T10:02:50+05:30",
-  "session": "2026-12-01",
+  "run_at": "2026-12-02T17:50:46+05:30",
+  "session": "2026-12-02",
   "expiry_check": {
    "bse_fo": {
     "checked": 4479,
     "mismatch": 0
    },
    "nse_fo": {
-    "checked": 9930,
+    "checked": 9788,
     "mismatch": 0
    }
   },
   "underlyings": {
    "NIFTY": {
-    "spot": 25975.95,
+    "spot": 25670.0,
     "contracts": 208,
-    "rows": 20105,
+    "rows": 193080,
     "expiries": [
-     "2026-12-01",
-     "2026-12-08"
+     "2026-12-08",
+     "2026-12-15"
     ]
    },
    "SENSEX": {
-    "spot": 84563.63,
+    "spot": 83630.69,
     "contracts": 336,
-    "rows": 27162,
+    "rows": 129573,
     "expiries": [
      "2026-12-03",
      "2026-12-10"
     ]
    },
    "BANKNIFTY": {
-    "spot": 64291.85,
-    "contracts": 260,
-    "rows": 19431,
+    "spot": 63785.55,
+    "contracts": 256,
+    "rows": 98560,
     "expiries": [
      "2026-12-29",
      "2027-01-25"
@@ -42,20 +42,12 @@
    }
   },
   "failures": [],
-  "chain_eod_rows": 804,
-  "calls": 858,
-  "runtime_s": 1514.6,
-  "contracts": 804
+  "chain_eod_rows": 800,
+  "calls": 821,
+  "runtime_s": 1437.6,
+  "contracts": 800
  },
  "recent_runs": [
-  {
-   "run_at": "2026-10-20T23:56:29+05:30",
-   "session": "2026-10-20",
-   "contracts": 0,
-   "calls": 3,
-   "runtime_s": 20.1,
-   "failures": 0
-  },
   {
    "run_at": "2026-10-22T00:00:54+05:30",
    "session": "2026-10-21",
@@ -287,6 +279,14 @@
    "calls": 858,
    "runtime_s": 1514.6,
    "failures": 0
+  },
+  {
+   "run_at": "2026-12-02T17:50:46+05:30",
+   "session": "2026-12-02",
+   "contracts": 800,
+   "calls": 821,
+   "runtime_s": 1437.6,
+   "failures": 0
   }
  ],
  "spot_backfill": {
@@ -405,19 +405,19 @@
  "daily_extras": {
   "spot_vix_1m": {
    "NIFTY50": {
-    "rows_added": 74,
+    "rows_added": 375,
     "runtime_s": 1
    },
    "NIFTYBANK": {
-    "rows_added": 74,
+    "rows_added": 375,
     "runtime_s": 2
    },
    "SENSEX": {
-    "rows_added": 74,
+    "rows_added": 375,
     "runtime_s": 2
    },
    "INDIAVIX": {
-    "rows_added": 74,
+    "rows_added": 375,
     "runtime_s": 2,
     "vix_fix": {
      "rows_corrected": 0
@@ -425,38 +425,209 @@
    }
   },
   "spot_upstox_repair": {
-   "NIFTY50": {
-    "bar_0915_replaced": 18,
-    "bar_0915_changed": 0,
-    "minutes_added": 0,
-    "days_added": 1,
-    "days_dropped": 0,
-    "days_kept_no_upstox": 1
-   },
-   "NIFTYBANK": {
-    "bar_0915_replaced": 18,
-    "bar_0915_changed": 0,
-    "minutes_added": 0,
-    "days_added": 1,
-    "days_dropped": 0,
-    "days_kept_no_upstox": 1
-   },
-   "SENSEX": {
-    "bar_0915_replaced": 18,
-    "bar_0915_changed": 0,
-    "minutes_added": 0,
-    "days_added": 1,
-    "days_dropped": 0,
-    "days_kept_no_upstox": 1
-   },
-   "INDIAVIX": {
-    "bar_0915_replaced": 18,
-    "bar_0915_changed": 0,
-    "minutes_added": 0,
-    "days_added": 1,
-    "days_dropped": 0,
-    "days_kept_no_upstox": 1
-   }
+   "skipped": "Upstox and the stored rows disagree",
+   "check": [
+    {
+     "series": "NIFTY50",
+     "day": "2026-12-01",
+     "upstox_rows": 375,
+     "stored_rows": 73,
+     "matched": 73,
+     "median_rel_diff_pct": 0.0,
+     "p99_rel_diff_pct": 0.0163,
+     "ok": true
+    },
+    {
+     "series": "NIFTY50",
+     "day": "2026-11-30",
+     "upstox_rows": 375,
+     "stored_rows": 374,
+     "matched": 374,
+     "median_rel_diff_pct": 0.0,
+     "p99_rel_diff_pct": 0.0,
+     "ok": true
+    },
+    {
+     "series": "NIFTY50",
+     "day": "2026-11-29",
+     "upstox_rows": 0,
+     "stored_rows": 0,
+     "matched": 0,
+     "median_rel_diff_pct": null,
+     "p99_rel_diff_pct": null,
+     "ok": false
+    },
+    {
+     "series": "NIFTY50",
+     "day": "2026-11-28",
+     "upstox_rows": 0,
+     "stored_rows": 0,
+     "matched": 0,
+     "median_rel_diff_pct": null,
+     "p99_rel_diff_pct": null,
+     "ok": false
+    },
+    {
+     "series": "NIFTY50",
+     "day": "2026-11-27",
+     "upstox_rows": 375,
+     "stored_rows": 374,
+     "matched": 374,
+     "median_rel_diff_pct": 0.0,
+     "p99_rel_diff_pct": 0.0,
+     "ok": true
+    },
+    {
+     "series": "NIFTYBANK",
+     "day": "2026-12-01",
+     "upstox_rows": 375,
+     "stored_rows": 73,
+     "matched": 73,
+     "median_rel_diff_pct": 0.0,
+     "p99_rel_diff_pct": 0.0219,
+     "ok": true
+    },
+    {
+     "series": "NIFTYBANK",
+     "day": "2026-11-30",
+     "upstox_rows": 375,
+     "stored_rows": 374,
+     "matched": 374,
+     "median_rel_diff_pct": 0.0,
+     "p99_rel_diff_pct": 0.0,
+     "ok": true
+    },
+    {
+     "series": "NIFTYBANK",
+     "day": "2026-11-29",
+     "upstox_rows": 0,
+     "stored_rows": 0,
+     "matched": 0,
+     "median_rel_diff_pct": null,
+     "p99_rel_diff_pct": null,
+     "ok": false
+    },
+    {
+     "series": "NIFTYBANK",
+     "day": "2026-11-28",
+     "upstox_rows": 0,
+     "stored_rows": 0,
+     "matched": 0,
+     "median_rel_diff_pct": null,
+     "p99_rel_diff_pct": null,
+     "ok": false
+    },
+    {
+     "series": "NIFTYBANK",
+     "day": "2026-11-27",
+     "upstox_rows": 375,
+     "stored_rows": 374,
+     "matched": 374,
+     "median_rel_diff_pct": 0.003,
+     "p99_rel_diff_pct": 0.0114,
+     "ok": true
+    },
+    {
+     "series": "SENSEX",
+     "day": "2026-12-01",
+     "upstox_rows": 375,
+     "stored_rows": 73,
+     "matched": 73,
+     "median_rel_diff_pct": 0.0,
+     "p99_rel_diff_pct": 0.0107,
+     "ok": true
+    },
+    {
+     "series": "SENSEX",
+     "day": "2026-11-30",
+     "upstox_rows": 375,
+     "stored_rows": 374,
+     "matched": 374,
+     "median_rel_diff_pct": 0.0,
+     "p99_rel_diff_pct": 0.0,
+     "ok": true
+    },
+    {
+     "series": "SENSEX",
+     "day": "2026-11-29",
+     "upstox_rows": 0,
+     "stored_rows": 0,
+     "matched": 0,
+     "median_rel_diff_pct": null,
+     "p99_rel_diff_pct": null,
+     "ok": false
+    },
+    {
+     "series": "SENSEX",
+     "day": "2026-11-28",
+     "upstox_rows": 0,
+     "stored_rows": 0,
+     "matched": 0,
+     "median_rel_diff_pct": null,
+     "p99_rel_diff_pct": null,
+     "ok": false
+    },
+    {
+     "series": "SENSEX",
+     "day": "2026-11-27",
+     "upstox_rows": 375,
+     "stored_rows": 374,
+     "matched": 374,
+     "median_rel_diff_pct": 0.0,
+     "p99_rel_diff_pct": 0.0,
+     "ok": true
+    },
+    {
+     "series": "INDIAVIX",
+     "day": "2026-12-01",
+     "upstox_rows": 375,
+     "stored_rows": 73,
+     "matched": 73,
+     "median_rel_diff_pct": Infinity,
+     "p99_rel_diff_pct": NaN,
+     "ok": false
+    },
+    {
+     "series": "INDIAVIX",
+     "day": "2026-11-30",
+     "upstox_rows": 375,
+     "stored_rows": 374,
+     "matched": 374,
+     "median_rel_diff_pct": 0.0,
+     "p99_rel_diff_pct": 0.0,
+     "ok": true
+    },
+    {
+     "series": "INDIAVIX",
+     "day": "2026-11-29",
+     "upstox_rows": 0,
+     "stored_rows": 0,
+     "matched": 0,
+     "median_rel_diff_pct": null,
+     "p99_rel_diff_pct": null,
+     "ok": false
+    },
+    {
+     "series": "INDIAVIX",
+     "day": "2026-11-28",
+     "upstox_rows": 0,
+     "stored_rows": 0,
+     "matched": 0,
+     "median_rel_diff_pct": null,
+     "p99_rel_diff_pct": null,
+     "ok": false
+    },
+    {
+     "series": "INDIAVIX",
+     "day": "2026-11-27",
+     "upstox_rows": 375,
+     "stored_rows": 374,
+     "matched": 374,
+     "median_rel_diff_pct": 0.0,
+     "p99_rel_diff_pct": 0.0,
+     "ok": true
+    }
+   ]
   },
   "options_daily": {
    "sessions": 0,
@@ -466,17 +637,12 @@
    "errors": [],
    "runtime_s": 1
   },
-  "day": "2026-12-01",
-  "runtime_s": 25
+  "day": "2026-12-02",
+  "runtime_s": 19
  },
  "s1_trades_1m": {
-  "run_on": "2026-12-01",
+  "run_on": "2026-12-02",
   "days": {
-   "2026-11-24": {
-    "positions": 0,
-    "stock_rows": 0,
-    "option_rows": 0
-   },
    "2026-11-25": {
     "positions": 0,
     "stock_rows": 0,
@@ -499,11 +665,16 @@
    },
    "2026-12-01": {
     "positions": 2,
-    "stock_rows": 74,
-    "option_rows": 148
+    "stock_rows": 361,
+    "option_rows": 368
+   },
+   "2026-12-02": {
+    "positions": 2,
+    "stock_rows": 360,
+    "option_rows": 770
    }
   },
   "missing_tokens": [],
-  "calls": 11
+  "calls": 14
  }
 }
