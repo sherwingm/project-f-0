@@ -756,6 +756,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -62.5
+  },
+  {
+   "at": "13:50:15",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.042,
+   "same_best_bid_pct": 43.8,
+   "same_best_ask_pct": 40.6,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -43.5
   }
  ],
  "top_gaps": [
@@ -837,6 +851,13 @@
    "at": "11:55"
   },
   {
+   "contract": "JIOFIN26DEC220PE",
+   "gap_pct": 1.042,
+   "kotak": 6.72,
+   "upstox": 6.65,
+   "at": "13:50"
+  },
+  {
    "contract": "GVT&D26DEC4400CE",
    "gap_pct": 0.895,
    "kotak": 190.0,
@@ -891,23 +912,16 @@
    "kotak": 75.65,
    "upstox": 75.45,
    "at": "10:35"
-  },
-  {
-   "contract": "MARUTI26DEC13500CE",
-   "gap_pct": 0.264,
-   "kotak": 436.15,
-   "upstox": 435.0,
-   "at": "12:10"
   }
  ],
  "day": {
-  "rounds": 54,
-  "contract_quotes": 1728,
+  "rounds": 55,
+  "contract_quotes": 1760,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 50.0,
   "same_best_ask_pct": 46.9,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -34.75
+  "upstox_minus_kotak_quote_time_s_median": -36.0
  }
 }
