@@ -364,6 +364,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -37.5
+  },
+  {
+   "at": "11:30:09",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.993,
+   "same_best_bid_pct": 46.9,
+   "same_best_ask_pct": 53.1,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -31.5
   }
  ],
  "top_gaps": [
@@ -387,6 +401,13 @@
    "kotak": 69.4,
    "upstox": 70.8,
    "at": "09:20"
+  },
+  {
+   "contract": "CDSL26DEC1440PE",
+   "gap_pct": 1.993,
+   "kotak": 45.15,
+   "upstox": 44.25,
+   "at": "11:30"
   },
   {
    "contract": "ENRIN26DEC3500CE",
@@ -494,28 +515,21 @@
    "at": "10:10"
   },
   {
-   "contract": "HAL26DEC5400CE",
-   "gap_pct": 0.057,
-   "kotak": 175.05,
-   "upstox": 174.95,
-   "at": "09:55"
-  },
-  {
-   "contract": "NAUKRI26DECFUT",
-   "gap_pct": 0.05,
-   "kotak": 1211.0,
-   "upstox": 1210.4,
-   "at": "10:30"
+   "contract": "COFORGE26DECFUT",
+   "gap_pct": 0.058,
+   "kotak": 2063.0,
+   "upstox": 2061.8,
+   "at": "11:30"
   }
  ],
  "day": {
-  "rounds": 26,
-  "contract_quotes": 832,
+  "rounds": 27,
+  "contract_quotes": 864,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 45.35,
-  "same_best_ask_pct": 42.2,
+  "same_best_bid_pct": 46.9,
+  "same_best_ask_pct": 43.8,
   "volume_ratio_median": 1.0,
-  "oi_same_pct": 98.45,
-  "upstox_minus_kotak_quote_time_s_median": -18.5
+  "oi_same_pct": 100.0,
+  "upstox_minus_kotak_quote_time_s_median": -19.0
  }
 }
