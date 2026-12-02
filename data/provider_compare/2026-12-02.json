@@ -196,6 +196,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.9,
    "upstox_minus_kotak_quote_time_s_median": -23.5
+  },
+  {
+   "at": "10:30:07",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.05,
+   "same_best_bid_pct": 62.5,
+   "same_best_ask_pct": 43.8,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -80.0
   }
  ],
  "top_gaps": [
@@ -298,6 +312,13 @@
    "at": "09:55"
   },
   {
+   "contract": "NAUKRI26DECFUT",
+   "gap_pct": 0.05,
+   "kotak": 1211.0,
+   "upstox": 1210.4,
+   "at": "10:30"
+  },
+  {
    "contract": "CAMS26DECFUT",
    "gap_pct": 0.048,
    "kotak": 726.65,
@@ -331,23 +352,16 @@
    "kotak": 966.3,
    "upstox": 966.6,
    "at": "10:15"
-  },
-  {
-   "contract": "HINDPETRO26DECFUT",
-   "gap_pct": 0.027,
-   "kotak": 373.9,
-   "upstox": 374.0,
-   "at": "10:00"
   }
  ],
  "day": {
-  "rounds": 14,
-  "contract_quotes": 448,
+  "rounds": 15,
+  "contract_quotes": 480,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 39.05,
-  "same_best_ask_pct": 39.05,
+  "same_best_bid_pct": 40.6,
+  "same_best_ask_pct": 40.6,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.9,
-  "upstox_minus_kotak_quote_time_s_median": -13.25
+  "upstox_minus_kotak_quote_time_s_median": -14.0
  }
 }
