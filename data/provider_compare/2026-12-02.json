@@ -140,6 +140,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -18.0
+  },
+  {
+   "at": "10:10:06",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 2.121,
+   "same_best_bid_pct": 56.2,
+   "same_best_ask_pct": 56.2,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 87.5,
+   "upstox_minus_kotak_quote_time_s_median": -16.0
   }
  ],
  "top_gaps": [
@@ -149,6 +163,13 @@
    "kotak": 5.95,
    "upstox": 6.09,
    "at": "09:30"
+  },
+  {
+   "contract": "JINDALSTEL26DEC1140CE",
+   "gap_pct": 2.121,
+   "kotak": 30.65,
+   "upstox": 30.0,
+   "at": "10:10"
   },
   {
    "contract": "ENRIN26DEC3600CE",
@@ -214,6 +235,13 @@
    "at": "09:30"
   },
   {
+   "contract": "JINDALSTEL26DECFUT",
+   "gap_pct": 0.062,
+   "kotak": 1136.7,
+   "upstox": 1136.0,
+   "at": "10:10"
+  },
+  {
    "contract": "HAL26DEC5400CE",
    "gap_pct": 0.057,
    "kotak": 175.05,
@@ -226,6 +254,13 @@
    "kotak": 726.65,
    "upstox": 727.0,
    "at": "09:40"
+  },
+  {
+   "contract": "JSWSTEEL26DECFUT",
+   "gap_pct": 0.045,
+   "kotak": 1326.3,
+   "upstox": 1325.7,
+   "at": "10:10"
   },
   {
    "contract": "HAL26DECFUT",
@@ -249,49 +284,28 @@
    "at": "10:00"
   },
   {
-   "contract": "360ONE26DEC1220CE",
-   "gap_pct": 0.0,
-   "kotak": 44.2,
-   "upstox": 44.2,
-   "at": "09:20"
+   "contract": "IRFC26DECFUT",
+   "gap_pct": 0.025,
+   "kotak": 80.67,
+   "upstox": 80.65,
+   "at": "10:10"
   },
   {
-   "contract": "360ONE26DEC1220PE",
-   "gap_pct": 0.0,
-   "kotak": 36.25,
-   "upstox": 36.25,
-   "at": "09:20"
-  },
-  {
-   "contract": "360ONE26DECFUT",
-   "gap_pct": 0.0,
-   "kotak": 1225.8,
-   "upstox": 1225.8,
-   "at": "09:20"
-  },
-  {
-   "contract": "ABB26DEC7400CE",
-   "gap_pct": 0.0,
-   "kotak": 292.2,
-   "upstox": 292.2,
-   "at": "09:20"
-  },
-  {
-   "contract": "ABB26DEC7400PE",
-   "gap_pct": 0.0,
-   "kotak": 212.0,
-   "upstox": 212.0,
-   "at": "09:20"
+   "contract": "JIOFIN26DECFUT",
+   "gap_pct": 0.005,
+   "kotak": 221.31,
+   "upstox": 221.3,
+   "at": "10:10"
   }
  ],
  "day": {
-  "rounds": 10,
-  "contract_quotes": 320,
+  "rounds": 11,
+  "contract_quotes": 352,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 37.5,
   "same_best_ask_pct": 37.5,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.9,
-  "upstox_minus_kotak_quote_time_s_median": -10.75
+  "upstox_minus_kotak_quote_time_s_median": -11.5
  }
 }
