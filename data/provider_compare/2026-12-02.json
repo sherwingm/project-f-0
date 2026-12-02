@@ -952,6 +952,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -36.5
+  },
+  {
+   "at": "15:00:17",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 2.222,
+   "same_best_bid_pct": 46.9,
+   "same_best_ask_pct": 37.5,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -10.5
   }
  ],
  "top_gaps": [
@@ -961,6 +975,13 @@
    "kotak": 5.95,
    "upstox": 6.09,
    "at": "09:30"
+  },
+  {
+   "contract": "BHARATFORG26DEC1780CE",
+   "gap_pct": 2.222,
+   "kotak": 69.75,
+   "upstox": 68.2,
+   "at": "15:00"
   },
   {
    "contract": "NTPC26DEC327.5PE",
@@ -1087,23 +1108,16 @@
    "kotak": 84.7,
    "upstox": 84.2,
    "at": "10:15"
-  },
-  {
-   "contract": "SBICARD26DEC580CE",
-   "gap_pct": 0.48,
-   "kotak": 20.85,
-   "upstox": 20.95,
-   "at": "14:25"
   }
  ],
  "day": {
-  "rounds": 68,
-  "contract_quotes": 2176,
+  "rounds": 69,
+  "contract_quotes": 2208,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 54.65,
+  "same_best_bid_pct": 53.1,
   "same_best_ask_pct": 50.0,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -42.5
+  "upstox_minus_kotak_quote_time_s_median": -41.5
  }
 }
