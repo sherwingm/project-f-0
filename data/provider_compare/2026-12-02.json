@@ -154,6 +154,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 87.5,
    "upstox_minus_kotak_quote_time_s_median": -16.0
+  },
+  {
+   "at": "10:15:06",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.59,
+   "same_best_bid_pct": 56.2,
+   "same_best_ask_pct": 56.2,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.9,
+   "upstox_minus_kotak_quote_time_s_median": -19.0
   }
  ],
  "top_gaps": [
@@ -221,6 +235,13 @@
    "at": "09:35"
   },
   {
+   "contract": "LAURUSLABS26DEC2520CE",
+   "gap_pct": 0.59,
+   "kotak": 84.7,
+   "upstox": 84.2,
+   "at": "10:15"
+  },
+  {
    "contract": "BDL26DEC1140CE",
    "gap_pct": 0.22,
    "kotak": 45.5,
@@ -277,35 +298,28 @@
    "at": "10:00"
   },
   {
+   "contract": "KFINTECH26DECFUT",
+   "gap_pct": 0.031,
+   "kotak": 966.3,
+   "upstox": 966.6,
+   "at": "10:15"
+  },
+  {
    "contract": "HINDPETRO26DECFUT",
    "gap_pct": 0.027,
    "kotak": 373.9,
    "upstox": 374.0,
    "at": "10:00"
-  },
-  {
-   "contract": "IRFC26DECFUT",
-   "gap_pct": 0.025,
-   "kotak": 80.67,
-   "upstox": 80.65,
-   "at": "10:10"
-  },
-  {
-   "contract": "JIOFIN26DECFUT",
-   "gap_pct": 0.005,
-   "kotak": 221.31,
-   "upstox": 221.3,
-   "at": "10:10"
   }
  ],
  "day": {
-  "rounds": 11,
-  "contract_quotes": 352,
+  "rounds": 12,
+  "contract_quotes": 384,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 37.5,
-  "same_best_ask_pct": 37.5,
+  "same_best_bid_pct": 39.05,
+  "same_best_ask_pct": 39.05,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.9,
-  "upstox_minus_kotak_quote_time_s_median": -11.5
+  "upstox_minus_kotak_quote_time_s_median": -12.0
  }
 }
