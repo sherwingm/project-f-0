@@ -630,6 +630,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.9,
    "upstox_minus_kotak_quote_time_s_median": -118.5
+  },
+  {
+   "at": "13:05:13",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.047,
+   "same_best_bid_pct": 46.9,
+   "same_best_ask_pct": 46.9,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.9,
+   "upstox_minus_kotak_quote_time_s_median": -31.5
   }
  ],
  "top_gaps": [
@@ -681,6 +695,13 @@
    "kotak": 25.2,
    "upstox": 25.5,
    "at": "11:55"
+  },
+  {
+   "contract": "ASIANPAINT26DEC2560CE",
+   "gap_pct": 1.047,
+   "kotak": 76.4,
+   "upstox": 77.2,
+   "at": "13:05"
   },
   {
    "contract": "TATAELXSI26DEC3800PE",
@@ -765,23 +786,16 @@
    "kotak": 159.05,
    "upstox": 159.55,
    "at": "11:25"
-  },
-  {
-   "contract": "ENRIN26DEC3600CE",
-   "gap_pct": 0.311,
-   "kotak": 112.55,
-   "upstox": 112.2,
-   "at": "09:40"
   }
  ],
  "day": {
-  "rounds": 45,
-  "contract_quotes": 1440,
+  "rounds": 46,
+  "contract_quotes": 1472,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 46.9,
   "same_best_ask_pct": 46.9,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.9,
-  "upstox_minus_kotak_quote_time_s_median": -30.5
+  "upstox_minus_kotak_quote_time_s_median": -31.0
  }
 }
