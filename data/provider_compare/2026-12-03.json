@@ -350,6 +350,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.9,
    "upstox_minus_kotak_quote_time_s_median": -46.0
+  },
+  {
+   "at": "11:25:10",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.314,
+   "same_best_bid_pct": 37.5,
+   "same_best_ask_pct": 37.5,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -23.5
   }
  ],
  "top_gaps": [
@@ -438,6 +452,13 @@
    "at": "10:25"
   },
   {
+   "contract": "BSE26DEC4100CE",
+   "gap_pct": 0.314,
+   "kotak": 159.05,
+   "upstox": 159.55,
+   "at": "11:25"
+  },
+  {
    "contract": "ENRIN26DEC3600CE",
    "gap_pct": 0.311,
    "kotak": 112.55,
@@ -485,23 +506,16 @@
    "kotak": 7508.0,
    "upstox": 7515.5,
    "at": "09:20"
-  },
-  {
-   "contract": "BAJAJ-AUTO26DEC10200CE",
-   "gap_pct": 0.099,
-   "kotak": 302.3,
-   "upstox": 302.0,
-   "at": "11:20"
   }
  ],
  "day": {
-  "rounds": 25,
-  "contract_quotes": 800,
+  "rounds": 26,
+  "contract_quotes": 832,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 46.9,
   "same_best_ask_pct": 43.8,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.9,
-  "upstox_minus_kotak_quote_time_s_median": -21.0
+  "upstox_minus_kotak_quote_time_s_median": -21.25
  }
 }
