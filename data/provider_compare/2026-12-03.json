@@ -574,6 +574,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -61.0
+  },
+  {
+   "at": "12:45:13",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.629,
+   "same_best_bid_pct": 53.1,
+   "same_best_ask_pct": 50.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.9,
+   "upstox_minus_kotak_quote_time_s_median": -11.5
   }
  ],
  "top_gaps": [
@@ -662,6 +676,13 @@
    "at": "10:10"
   },
   {
+   "contract": "TATAPOWER26DEC325PE",
+   "gap_pct": 0.629,
+   "kotak": 7.95,
+   "upstox": 8.0,
+   "at": "12:45"
+  },
+  {
    "contract": "ASHOKLEY26DEC152.5CE",
    "gap_pct": 0.506,
    "kotak": 5.93,
@@ -709,23 +730,16 @@
    "kotak": 112.55,
    "upstox": 112.2,
    "at": "09:40"
-  },
-  {
-   "contract": "MCX26DEC4050CE",
-   "gap_pct": 0.259,
-   "kotak": 173.65,
-   "upstox": 173.2,
-   "at": "10:25"
   }
  ],
  "day": {
-  "rounds": 41,
-  "contract_quotes": 1312,
+  "rounds": 42,
+  "contract_quotes": 1344,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 46.9,
   "same_best_ask_pct": 46.9,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.9,
-  "upstox_minus_kotak_quote_time_s_median": -29.5
+  "upstox_minus_kotak_quote_time_s_median": -27.25
  }
 }
