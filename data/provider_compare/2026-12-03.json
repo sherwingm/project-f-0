@@ -336,6 +336,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.9,
    "upstox_minus_kotak_quote_time_s_median": -16.5
+  },
+  {
+   "at": "11:20:10",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.099,
+   "same_best_bid_pct": 53.1,
+   "same_best_ask_pct": 50.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.9,
+   "upstox_minus_kotak_quote_time_s_median": -46.0
   }
  ],
  "top_gaps": [
@@ -473,21 +487,21 @@
    "at": "09:20"
   },
   {
-   "contract": "BANDHANBNK26DECFUT",
-   "gap_pct": 0.067,
-   "kotak": 164.79,
-   "upstox": 164.9,
-   "at": "09:30"
+   "contract": "BAJAJ-AUTO26DEC10200CE",
+   "gap_pct": 0.099,
+   "kotak": 302.3,
+   "upstox": 302.0,
+   "at": "11:20"
   }
  ],
  "day": {
-  "rounds": 24,
-  "contract_quotes": 768,
+  "rounds": 25,
+  "contract_quotes": 800,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 46.9,
   "same_best_ask_pct": 43.8,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.9,
-  "upstox_minus_kotak_quote_time_s_median": -20.5
+  "upstox_minus_kotak_quote_time_s_median": -21.0
  }
 }
