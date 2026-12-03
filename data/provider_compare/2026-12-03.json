@@ -28,6 +28,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 84.4,
    "upstox_minus_kotak_quote_time_s_median": -24.5
+  },
+  {
+   "at": "09:30:04",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.067,
+   "same_best_bid_pct": 15.6,
+   "same_best_ask_pct": 25.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -4.0
   }
  ],
  "top_gaps": [
@@ -72,6 +86,20 @@
    "kotak": 7508.0,
    "upstox": 7515.5,
    "at": "09:20"
+  },
+  {
+   "contract": "BANDHANBNK26DECFUT",
+   "gap_pct": 0.067,
+   "kotak": 164.79,
+   "upstox": 164.9,
+   "at": "09:30"
+  },
+  {
+   "contract": "BANKBARODA26DECFUT",
+   "gap_pct": 0.036,
+   "kotak": 276.0,
+   "upstox": 275.9,
+   "at": "09:30"
   },
   {
    "contract": "ASHOKLEY26DECFUT",
@@ -156,30 +184,16 @@
    "kotak": 58.2,
    "upstox": 58.2,
    "at": "09:20"
-  },
-  {
-   "contract": "ADANIENSOL26DEC1340PE",
-   "gap_pct": 0.0,
-   "kotak": 47.75,
-   "upstox": 47.75,
-   "at": "09:20"
-  },
-  {
-   "contract": "ADANIENSOL26DECFUT",
-   "gap_pct": 0.0,
-   "kotak": 1351.9,
-   "upstox": 1351.9,
-   "at": "09:20"
   }
  ],
  "day": {
-  "rounds": 2,
-  "contract_quotes": 64,
+  "rounds": 3,
+  "contract_quotes": 96,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 21.9,
-  "same_best_ask_pct": 32.0,
+  "same_best_bid_pct": 18.8,
+  "same_best_ask_pct": 25.0,
   "volume_ratio_median": 1.0,
-  "oi_same_pct": 89.1,
-  "upstox_minus_kotak_quote_time_s_median": -13.25
+  "oi_same_pct": 93.8,
+  "upstox_minus_kotak_quote_time_s_median": -4.0
  }
 }
