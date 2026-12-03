@@ -126,6 +126,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.9,
    "upstox_minus_kotak_quote_time_s_median": -31.5
+  },
+  {
+   "at": "10:05:06",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.194,
+   "same_best_bid_pct": 46.9,
+   "same_best_ask_pct": 46.9,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 93.8,
+   "upstox_minus_kotak_quote_time_s_median": -21.5
   }
  ],
  "top_gaps": [
@@ -149,6 +163,13 @@
    "kotak": 134.05,
    "upstox": 135.75,
    "at": "09:25"
+  },
+  {
+   "contract": "INDIGO26DEC5450CE",
+   "gap_pct": 1.194,
+   "kotak": 175.9,
+   "upstox": 178.0,
+   "at": "10:05"
   },
   {
    "contract": "BHARATFORG26DEC1860CE",
@@ -261,23 +282,16 @@
    "kotak": 2098.0,
    "upstox": 2097.9,
    "at": "09:40"
-  },
-  {
-   "contract": "360ONE26DEC1220CE",
-   "gap_pct": 0.0,
-   "kotak": 39.2,
-   "upstox": 39.2,
-   "at": "09:20"
   }
  ],
  "day": {
-  "rounds": 9,
-  "contract_quotes": 288,
+  "rounds": 10,
+  "contract_quotes": 320,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 37.5,
   "same_best_ask_pct": 40.6,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.9,
-  "upstox_minus_kotak_quote_time_s_median": -8.0
+  "upstox_minus_kotak_quote_time_s_median": -12.5
  }
 }
