@@ -47,9 +47,9 @@
    "mark": {
     "price": 100.5,
     "bid": 100.5,
-    "ask": 101.15,
-    "ltp": 99.95,
-    "at": "2026-12-03T11:53:09+05:30",
+    "ask": 100.95,
+    "ltp": 100.95,
+    "at": "2026-12-03T11:53:26+05:30",
     "stale": false
    },
    "unrealised_gross": 11795.0,
@@ -130,10 +130,10 @@
     },
     "last": {
      "price": 100.5,
-     "at": "2026-12-03T11:53:09+05:30",
+     "at": "2026-12-03T11:53:26+05:30",
      "qty": 175
     },
-    "n": 11329,
+    "n": 11332,
     "missing": 0,
     "sources": [
      "live best bid (feed poll)"
@@ -183,17 +183,17 @@
    "t2_date": "2026-12-24",
    "stop_triggered_at": null,
    "mark": {
-    "price": 137.15,
-    "bid": 137.15,
-    "ask": 138.0,
+    "price": 137.5,
+    "bid": 137.5,
+    "ask": 138.25,
     "ltp": 137.7,
-    "at": "2026-12-03T11:53:09+05:30",
+    "at": "2026-12-03T11:53:26+05:30",
     "stale": false
    },
-   "unrealised_gross": 16135.0,
-   "exit_charges_est": 69.69,
-   "unrealised": 16038.17,
-   "liquidation_value": 23931.56,
+   "unrealised_gross": 16196.25,
+   "exit_charges_est": 69.8,
+   "unrealised": 16099.31,
+   "liquidation_value": 23992.7,
    "rule": {
     "entry_mode": "close",
     "arms": [
@@ -267,11 +267,11 @@
      "qty": 525
     },
     "last": {
-     "price": 137.15,
-     "at": "2026-12-03T11:53:09+05:30",
-     "qty": 525
+     "price": 137.5,
+     "at": "2026-12-03T11:53:26+05:30",
+     "qty": 350
     },
-    "n": 9976,
+    "n": 9979,
     "missing": 0,
     "sources": [
      "live best bid (feed poll)"
@@ -35847,7 +35847,7 @@
     },
     "last": {
      "price": 6.5,
-     "at": "2026-12-03T11:53:09+05:30"
+     "at": "2026-12-03T11:53:26+05:30"
     },
     "peak_bid": {
      "price": 37.25,
@@ -36160,7 +36160,7 @@
   },
   "2026-12-03": {
    "start_equity": 1375558.41,
-   "end_equity": 1390911.37,
+   "end_equity": 1390972.51,
    "realised": 0.0
   }
  },
@@ -36355,7 +36355,7 @@
    "closed": []
   }
  ],
- "saved_at": "2026-12-03T11:53:09+05:30",
+ "saved_at": "2026-12-03T11:53:26+05:30",
  "rules": {
   "open": {
    "2026-10-14:HCLTECH": "refused",
