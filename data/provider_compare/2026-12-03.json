@@ -266,6 +266,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.9,
    "upstox_minus_kotak_quote_time_s_median": -30.5
+  },
+  {
+   "at": "10:55:09",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.989,
+   "same_best_bid_pct": 50.0,
+   "same_best_ask_pct": 53.1,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.9,
+   "upstox_minus_kotak_quote_time_s_median": -17.0
   }
  ],
  "top_gaps": [
@@ -303,6 +317,13 @@
    "kotak": 175.9,
    "upstox": 178.0,
    "at": "10:05"
+  },
+  {
+   "contract": "TATAELXSI26DEC3800PE",
+   "gap_pct": 0.989,
+   "kotak": 146.55,
+   "upstox": 148.0,
+   "at": "10:55"
   },
   {
    "contract": "BHARATFORG26DEC1860CE",
@@ -382,6 +403,13 @@
    "at": "09:20"
   },
   {
+   "contract": "SWIGGY26DECFUT",
+   "gap_pct": 0.132,
+   "kotak": 189.12,
+   "upstox": 188.87,
+   "at": "10:55"
+  },
+  {
    "contract": "ABB26DECFUT",
    "gap_pct": 0.1,
    "kotak": 7508.0,
@@ -394,30 +422,16 @@
    "kotak": 164.79,
    "upstox": 164.9,
    "at": "09:30"
-  },
-  {
-   "contract": "BHARATFORG26DECFUT",
-   "gap_pct": 0.065,
-   "kotak": 1859.0,
-   "upstox": 1857.8,
-   "at": "09:35"
-  },
-  {
-   "contract": "NAUKRI26DECFUT",
-   "gap_pct": 0.05,
-   "kotak": 1191.9,
-   "upstox": 1191.3,
-   "at": "10:30"
   }
  ],
  "day": {
-  "rounds": 19,
-  "contract_quotes": 608,
+  "rounds": 20,
+  "contract_quotes": 640,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 40.6,
-  "same_best_ask_pct": 40.6,
+  "same_best_bid_pct": 42.2,
+  "same_best_ask_pct": 42.2,
   "volume_ratio_median": 1.0,
-  "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -21.0
+  "oi_same_pct": 98.45,
+  "upstox_minus_kotak_quote_time_s_median": -20.5
  }
 }
