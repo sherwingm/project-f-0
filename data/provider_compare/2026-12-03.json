@@ -532,6 +532,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 90.6,
    "upstox_minus_kotak_quote_time_s_median": -62.0
+  },
+  {
+   "at": "12:30:12",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.43,
+   "same_best_bid_pct": 50.0,
+   "same_best_ask_pct": 56.2,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 93.8,
+   "upstox_minus_kotak_quote_time_s_median": -81.0
   }
  ],
  "top_gaps": [
@@ -548,6 +562,13 @@
    "kotak": 62.0,
    "upstox": 63.0,
    "at": "10:40"
+  },
+  {
+   "contract": "POWERINDIA26DEC32500CE",
+   "gap_pct": 1.43,
+   "kotak": 1444.0,
+   "upstox": 1464.65,
+   "at": "12:30"
   },
   {
    "contract": "HDFCBANK26DEC870CE",
@@ -667,23 +688,16 @@
    "kotak": 173.65,
    "upstox": 173.2,
    "at": "10:25"
-  },
-  {
-   "contract": "CUMMINSIND26DEC4400CE",
-   "gap_pct": 0.234,
-   "kotak": 149.35,
-   "upstox": 149.0,
-   "at": "09:45"
   }
  ],
  "day": {
-  "rounds": 38,
-  "contract_quotes": 1216,
+  "rounds": 39,
+  "contract_quotes": 1248,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 46.9,
   "same_best_ask_pct": 46.9,
   "volume_ratio_median": 1.0,
-  "oi_same_pct": 98.45,
-  "upstox_minus_kotak_quote_time_s_median": -24.75
+  "oi_same_pct": 96.9,
+  "upstox_minus_kotak_quote_time_s_median": -25.0
  }
 }
