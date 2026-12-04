@@ -742,6 +742,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.9,
    "upstox_minus_kotak_quote_time_s_median": -36.5
+  },
+  {
+   "at": "13:45:13",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.809,
+   "same_best_bid_pct": 59.4,
+   "same_best_ask_pct": 75.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -27.0
   }
  ],
  "top_gaps": [
@@ -779,6 +793,13 @@
    "kotak": 4.74,
    "upstox": 4.7,
    "at": "13:30"
+  },
+  {
+   "contract": "INDUSINDBK26DEC920CE",
+   "gap_pct": 0.809,
+   "kotak": 30.9,
+   "upstox": 30.65,
+   "at": "13:45"
   },
   {
    "contract": "POLYCAB26DEC7400PE",
@@ -877,23 +898,16 @@
    "kotak": 50.9,
    "upstox": 51.0,
    "at": "10:00"
-  },
-  {
-   "contract": "JIOFIN26DECFUT",
-   "gap_pct": 0.173,
-   "kotak": 219.2,
-   "upstox": 218.82,
-   "at": "10:10"
   }
  ],
  "day": {
-  "rounds": 53,
-  "contract_quotes": 1696,
+  "rounds": 54,
+  "contract_quotes": 1728,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 43.8,
   "same_best_ask_pct": 43.8,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -37.0
+  "upstox_minus_kotak_quote_time_s_median": -36.75
  }
 }
