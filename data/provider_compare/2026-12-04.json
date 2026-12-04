@@ -70,6 +70,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.9,
    "upstox_minus_kotak_quote_time_s_median": -15.0
+  },
+  {
+   "at": "09:45:01",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.532,
+   "same_best_bid_pct": 53.1,
+   "same_best_ask_pct": 56.2,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.9,
+   "upstox_minus_kotak_quote_time_s_median": -22.0
   }
  ],
  "top_gaps": [
@@ -95,6 +109,13 @@
    "at": "09:20"
   },
   {
+   "contract": "CUMMINSIND26DEC4300PE",
+   "gap_pct": 0.532,
+   "kotak": 131.5,
+   "upstox": 132.2,
+   "at": "09:45"
+  },
+  {
    "contract": "BAJAJ-AUTO26DEC10100PE",
    "gap_pct": 0.442,
    "kotak": 237.35,
@@ -114,6 +135,13 @@
    "kotak": 60.25,
    "upstox": 60.15,
    "at": "09:25"
+  },
+  {
+   "contract": "CUB26DEC215PE",
+   "gap_pct": 0.097,
+   "kotak": 10.29,
+   "upstox": 10.3,
+   "at": "09:45"
   },
   {
    "contract": "APOLLOHOSP26DECFUT",
@@ -198,28 +226,14 @@
    "kotak": 414.2,
    "upstox": 414.2,
    "at": "09:20"
-  },
-  {
-   "contract": "ACUTAAS26DEC4200CE",
-   "gap_pct": 0.0,
-   "kotak": 205.05,
-   "upstox": 205.05,
-   "at": "09:20"
-  },
-  {
-   "contract": "ACUTAAS26DEC4200PE",
-   "gap_pct": 0.0,
-   "kotak": 226.0,
-   "upstox": 226.0,
-   "at": "09:20"
   }
  ],
  "day": {
-  "rounds": 5,
-  "contract_quotes": 160,
+  "rounds": 6,
+  "contract_quotes": 192,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 31.2,
-  "same_best_ask_pct": 28.1,
+  "same_best_bid_pct": 34.35,
+  "same_best_ask_pct": 29.65,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.9,
   "upstox_minus_kotak_quote_time_s_median": -15.0
