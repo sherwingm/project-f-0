@@ -196,6 +196,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.9,
    "upstox_minus_kotak_quote_time_s_median": -13.0
+  },
+  {
+   "at": "10:30:04",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.882,
+   "same_best_bid_pct": 46.9,
+   "same_best_ask_pct": 31.2,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.9,
+   "upstox_minus_kotak_quote_time_s_median": -48.5
   }
  ],
  "top_gaps": [
@@ -219,6 +233,13 @@
    "kotak": 22.6,
    "upstox": 22.85,
    "at": "10:15"
+  },
+  {
+   "contract": "NESTLEIND26DEC1300CE",
+   "gap_pct": 0.882,
+   "kotak": 34.0,
+   "upstox": 33.7,
+   "at": "10:30"
   },
   {
    "contract": "AXISBANK26DEC1410PE",
@@ -331,23 +352,16 @@
    "kotak": 1830.1,
    "upstox": 1832.0,
    "at": "09:55"
-  },
-  {
-   "contract": "CUB26DEC215PE",
-   "gap_pct": 0.097,
-   "kotak": 10.29,
-   "upstox": 10.3,
-   "at": "09:45"
   }
  ],
  "day": {
-  "rounds": 14,
-  "contract_quotes": 448,
+  "rounds": 15,
+  "contract_quotes": 480,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 31.2,
-  "same_best_ask_pct": 29.65,
+  "same_best_ask_pct": 31.2,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.9,
-  "upstox_minus_kotak_quote_time_s_median": -14.0
+  "upstox_minus_kotak_quote_time_s_median": -15.0
  }
 }
