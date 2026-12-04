@@ -98,6 +98,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -20.5
+  },
+  {
+   "at": "09:55:02",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.104,
+   "same_best_bid_pct": 28.1,
+   "same_best_ask_pct": 15.6,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.9,
+   "upstox_minus_kotak_quote_time_s_median": -53.5
   }
  ],
  "top_gaps": [
@@ -158,11 +172,25 @@
    "at": "09:25"
   },
   {
+   "contract": "GODREJPROP26DECFUT",
+   "gap_pct": 0.104,
+   "kotak": 1830.1,
+   "upstox": 1832.0,
+   "at": "09:55"
+  },
+  {
    "contract": "CUB26DEC215PE",
    "gap_pct": 0.097,
    "kotak": 10.29,
    "upstox": 10.3,
    "at": "09:45"
+  },
+  {
+   "contract": "GODREJCP26DECFUT",
+   "gap_pct": 0.091,
+   "kotak": 936.85,
+   "upstox": 936.0,
+   "at": "09:55"
   },
   {
    "contract": "APOLLOHOSP26DECFUT",
@@ -226,30 +254,16 @@
    "kotak": 7385.0,
    "upstox": 7385.0,
    "at": "09:20"
-  },
-  {
-   "contract": "ABCAPITAL26DEC410CE",
-   "gap_pct": 0.0,
-   "kotak": 14.4,
-   "upstox": 14.4,
-   "at": "09:20"
-  },
-  {
-   "contract": "ABCAPITAL26DEC410PE",
-   "gap_pct": 0.0,
-   "kotak": 10.55,
-   "upstox": 10.55,
-   "at": "09:20"
   }
  ],
  "day": {
-  "rounds": 7,
-  "contract_quotes": 224,
+  "rounds": 8,
+  "contract_quotes": 256,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 34.4,
-  "same_best_ask_pct": 31.2,
+  "same_best_bid_pct": 32.8,
+  "same_best_ask_pct": 29.65,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.9,
-  "upstox_minus_kotak_quote_time_s_median": -15.0
+  "upstox_minus_kotak_quote_time_s_median": -17.75
  }
 }
