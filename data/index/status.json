@@ -1,10 +1,10 @@
 {
  "recorder": {
-  "run_at": "2026-12-03T21:53:24+05:30",
-  "session": "2026-12-03",
+  "run_at": "2026-12-05T03:24:13+05:30",
+  "session": "2026-12-04",
   "expiry_check": {
    "bse_fo": {
-    "checked": 4479,
+    "checked": 4241,
     "mismatch": 0
    },
    "nse_fo": {
@@ -14,48 +14,32 @@
   },
   "underlyings": {
    "NIFTY": {
-    "spot": 25613.65,
-    "contracts": 204,
-    "rows": 79058,
-    "expiries": [
-     "2026-12-08",
-     "2026-12-15"
-    ]
+    "spot": null,
+    "contracts": 0,
+    "rows": 0
    },
    "SENSEX": {
-    "spot": 83367.37,
-    "contracts": 336,
-    "rows": 129360,
-    "expiries": [
-     "2026-12-03",
-     "2026-12-10"
-    ]
+    "spot": null,
+    "contracts": 0,
+    "rows": 0
    },
    "BANKNIFTY": {
-    "spot": 63163.95,
-    "contracts": 252,
-    "rows": 97020,
-    "expiries": [
-     "2026-12-29",
-     "2027-01-25"
-    ]
+    "spot": null,
+    "contracts": 0,
+    "rows": 0
    }
   },
-  "failures": [],
-  "chain_eod_rows": 792,
-  "calls": 813,
-  "runtime_s": 1407.4,
-  "contracts": 792
+  "failures": [
+   "NIFTY spot: {'code': 503, 'error': 'Service temporarily unavailable', 'message': 'Circuit breaker is open - too many recent failures'}",
+   "SENSEX spot: {'code': 503, 'error': 'Service temporarily unavailable', 'message': 'Circuit breaker is open - too many recent failures'}",
+   "BANKNIFTY spot: {'code': 503, 'error': 'Service temporarily unavailable', 'message': 'Circuit breaker is open - too many recent failures'}"
+  ],
+  "chain_eod_rows": 0,
+  "calls": 9,
+  "runtime_s": 34.1,
+  "contracts": 0
  },
  "recent_runs": [
-  {
-   "run_at": "2026-10-22T23:56:29+05:30",
-   "session": "2026-10-22",
-   "contracts": 696,
-   "calls": 761,
-   "runtime_s": 1372.9,
-   "failures": 4
-  },
   {
    "run_at": "2026-10-23T23:43:16+05:30",
    "session": "2026-10-23",
@@ -287,6 +271,14 @@
    "calls": 813,
    "runtime_s": 1407.4,
    "failures": 0
+  },
+  {
+   "run_at": "2026-12-05T03:24:13+05:30",
+   "session": "2026-12-04",
+   "contracts": 0,
+   "calls": 9,
+   "runtime_s": 34.1,
+   "failures": 3
   }
  ],
  "spot_backfill": {
@@ -404,29 +396,21 @@
  },
  "daily_extras": {
   "spot_vix_1m": {
-   "NIFTY50": {
-    "rows_added": 375,
-    "runtime_s": 1
-   },
-   "NIFTYBANK": {
-    "rows_added": 375,
-    "runtime_s": 2
-   },
-   "SENSEX": {
-    "rows_added": 375,
-    "runtime_s": 2
-   },
-   "INDIAVIX": {
-    "rows_added": 375,
-    "runtime_s": 2,
-    "vix_fix": {
-     "rows_corrected": 0
-    }
-   }
+   "error": "{'code': 503, 'error': 'Service temporarily unavailable', 'message': 'Circuit breaker is open - too many recent failures'}"
   },
   "spot_upstox_repair": {
    "skipped": "Upstox and the stored rows disagree",
    "check": [
+    {
+     "series": "NIFTY50",
+     "day": "2026-12-03",
+     "upstox_rows": 375,
+     "stored_rows": 374,
+     "matched": 374,
+     "median_rel_diff_pct": 0.0,
+     "p99_rel_diff_pct": 0.0,
+     "ok": true
+    },
     {
      "series": "NIFTY50",
      "day": "2026-12-02",
@@ -468,14 +452,14 @@
      "ok": false
     },
     {
-     "series": "NIFTY50",
-     "day": "2026-11-28",
-     "upstox_rows": 0,
-     "stored_rows": 0,
-     "matched": 0,
-     "median_rel_diff_pct": null,
-     "p99_rel_diff_pct": null,
-     "ok": false
+     "series": "NIFTYBANK",
+     "day": "2026-12-03",
+     "upstox_rows": 375,
+     "stored_rows": 374,
+     "matched": 374,
+     "median_rel_diff_pct": 0.0,
+     "p99_rel_diff_pct": 0.0,
+     "ok": true
     },
     {
      "series": "NIFTYBANK",
@@ -518,14 +502,14 @@
      "ok": false
     },
     {
-     "series": "NIFTYBANK",
-     "day": "2026-11-28",
-     "upstox_rows": 0,
-     "stored_rows": 0,
-     "matched": 0,
-     "median_rel_diff_pct": null,
-     "p99_rel_diff_pct": null,
-     "ok": false
+     "series": "SENSEX",
+     "day": "2026-12-03",
+     "upstox_rows": 375,
+     "stored_rows": 374,
+     "matched": 374,
+     "median_rel_diff_pct": 0.0,
+     "p99_rel_diff_pct": 0.0,
+     "ok": true
     },
     {
      "series": "SENSEX",
@@ -568,13 +552,13 @@
      "ok": false
     },
     {
-     "series": "SENSEX",
-     "day": "2026-11-28",
-     "upstox_rows": 0,
-     "stored_rows": 0,
-     "matched": 0,
-     "median_rel_diff_pct": null,
-     "p99_rel_diff_pct": null,
+     "series": "INDIAVIX",
+     "day": "2026-12-03",
+     "upstox_rows": 375,
+     "stored_rows": 374,
+     "matched": 374,
+     "median_rel_diff_pct": Infinity,
+     "p99_rel_diff_pct": NaN,
      "ok": false
     },
     {
@@ -616,16 +600,6 @@
      "median_rel_diff_pct": null,
      "p99_rel_diff_pct": null,
      "ok": false
-    },
-    {
-     "series": "INDIAVIX",
-     "day": "2026-11-28",
-     "upstox_rows": 0,
-     "stored_rows": 0,
-     "matched": 0,
-     "median_rel_diff_pct": null,
-     "p99_rel_diff_pct": null,
-     "ok": false
     }
    ]
   },
@@ -633,12 +607,61 @@
    "sessions": 1,
    "skipped_existing": 0,
    "unavailable": 0,
-   "rows": 6747,
+   "rows": 6755,
    "errors": [],
    "runtime_s": 1
   },
-  "day": "2026-12-03",
-  "runtime_s": 20
+  "upstox_topup": {
+   "NIFTY": {
+    "underlying": "NIFTY",
+    "expiries": 2,
+    "first": "2026-11-23",
+    "last": "2026-12-01",
+    "estimate_calls": 738,
+    "contracts_done": 254,
+    "contracts_skipped": 238,
+    "rows": 1413850,
+    "stopped": null,
+    "calls": 1020,
+    "runtime_s": 617
+   },
+   "BANKNIFTY": {
+    "underlying": "BANKNIFTY",
+    "expiries": 1,
+    "first": "2026-11-23",
+    "last": "2026-11-23",
+    "estimate_calls": 449,
+    "contracts_done": 0,
+    "contracts_skipped": 332,
+    "rows": 0,
+    "stopped": null,
+    "calls": 3,
+    "runtime_s": 1
+   },
+   "SENSEX": {
+    "underlying": "SENSEX",
+    "expiries": 2,
+    "first": "2026-11-26",
+    "last": "2026-12-03",
+    "estimate_calls": 1186,
+    "contracts_done": 424,
+    "contracts_skipped": 410,
+    "rows": 728457,
+    "stopped": null,
+    "calls": 1705,
+    "runtime_s": 1857
+   }
+  },
+  "vix_daily": {
+   "yf_rows": 4595,
+   "yf_first": "2008-03-03",
+   "yf_last": "2026-12-04",
+   "compared_days": 1209,
+   "mismatch_gt_1pct": 0,
+   "worst": []
+  },
+  "day": "2026-12-04",
+  "runtime_s": 2513
  },
  "s1_trades_1m": {
   "run_on": "2026-12-03",
