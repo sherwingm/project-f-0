@@ -1,59 +1,68 @@
 {
  "rule": "short build-up: price -3 % or more, combined futures OI +10 % or more, volume 1.5x its 20-day average (expiry day and the day after skipped); S2 step 2 decides whether a put is traded",
- "session": "2026-12-03",
- "generated": "2026-12-03T22:34+05:30",
+ "session": "2026-12-04",
+ "generated": "2026-12-05T03:52+05:30",
  "signals": [
   {
-   "symbol": "CROMPTON",
-   "close": 193.57,
-   "price_pct": -8.61,
-   "oi_pct": 11.5,
-   "vol_ratio": 7.37,
+   "symbol": "KAYNES",
+   "close": 2747.0,
+   "price_pct": -6.56,
+   "oi_pct": 18.21,
+   "vol_ratio": 2.15,
    "put": {
     "expiry": "2026-12-29",
-    "strike": 185.0,
-    "premium": 3.24,
-    "lot": 2150,
-    "lot_cost": 6966,
-    "below_spot_pct": 4.43,
-    "contracts": 1707.0
-   }
-  },
-  {
-   "symbol": "KARURVYSYA",
-   "close": 332.0,
-   "price_pct": -5.87,
-   "oi_pct": 14.58,
-   "vol_ratio": 2.64,
-   "put": {
-    "expiry": "2026-12-29",
-    "strike": 300.0,
-    "premium": 2.99,
-    "lot": 1550,
-    "lot_cost": 4634,
-    "below_spot_pct": 9.64,
-    "contracts": 260.0
+    "strike": 2500.0,
+    "premium": 47.64,
+    "lot": 150,
+    "lot_cost": 7146,
+    "below_spot_pct": 8.99,
+    "contracts": 5716.0
    }
   },
   {
    "symbol": "CUB",
-   "close": 225.4,
-   "price_pct": -4.77,
-   "oi_pct": 18.09,
-   "vol_ratio": 2.22,
+   "close": 212.5,
+   "price_pct": -5.72,
+   "oi_pct": 14.64,
+   "vol_ratio": 3.06,
    "put": {
     "expiry": "2026-12-29",
-    "strike": 200.0,
-    "premium": 2.93,
+    "strike": 190.0,
+    "premium": 2.42,
     "lot": 2325,
-    "lot_cost": 6812,
-    "below_spot_pct": 11.27,
-    "contracts": 686.0
+    "lot_cost": 5626,
+    "below_spot_pct": 10.59,
+    "contracts": 851.0
+   }
+  },
+  {
+   "symbol": "DIXON",
+   "close": 12785.0,
+   "price_pct": -3.14,
+   "oi_pct": 14.09,
+   "vol_ratio": 2.21,
+   "put": {
+    "expiry": "2026-12-29",
+    "strike": 11750.0,
+    "premium": 155.31,
+    "lot": 50,
+    "lot_cost": 7766,
+    "below_spot_pct": 8.1,
+    "contracts": 2303.0
    }
   }
  ],
  "note": null,
  "history": [
+  {
+   "session": "2026-12-04",
+   "symbols": [
+    "KAYNES",
+    "CUB",
+    "DIXON"
+   ],
+   "note": null
+  },
   {
    "session": "2026-12-03",
    "symbols": [
@@ -183,14 +192,6 @@
   {
    "session": "2026-11-03",
    "symbols": [],
-   "note": null
-  },
-  {
-   "session": "2026-11-02",
-   "symbols": [
-    "SYRMA",
-    "POLICYBZR"
-   ],
    "note": null
   }
  ]
