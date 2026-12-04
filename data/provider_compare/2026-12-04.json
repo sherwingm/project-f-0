@@ -784,6 +784,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -54.0
+  },
+  {
+   "at": "14:00:14",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.274,
+   "same_best_bid_pct": 56.2,
+   "same_best_ask_pct": 56.2,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.9,
+   "upstox_minus_kotak_quote_time_s_median": -38.5
   }
  ],
  "top_gaps": [
@@ -914,28 +928,28 @@
    "at": "10:25"
   },
   {
-   "contract": "ADANIENT26DEC2650CE",
-   "gap_pct": 0.23,
-   "kotak": 86.8,
-   "upstox": 87.0,
-   "at": "09:20"
+   "contract": "MARUTI26DEC13500PE",
+   "gap_pct": 0.274,
+   "kotak": 292.0,
+   "upstox": 292.8,
+   "at": "14:00"
   },
   {
-   "contract": "HCLTECH26DEC1420CE",
-   "gap_pct": 0.196,
-   "kotak": 50.9,
-   "upstox": 51.0,
-   "at": "10:00"
+   "contract": "MCX26DEC4100CE",
+   "gap_pct": 0.233,
+   "kotak": 171.5,
+   "upstox": 171.1,
+   "at": "14:00"
   }
  ],
  "day": {
-  "rounds": 56,
-  "contract_quotes": 1792,
+  "rounds": 57,
+  "contract_quotes": 1824,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 43.8,
   "same_best_ask_pct": 43.8,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -37.5
+  "upstox_minus_kotak_quote_time_s_median": -38.0
  }
 }
