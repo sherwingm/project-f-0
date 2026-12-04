@@ -45,17 +45,17 @@
    "t2_date": "2026-12-24",
    "stop_triggered_at": null,
    "mark": {
-    "price": 64.05,
-    "bid": 64.05,
-    "ask": 64.55,
-    "ltp": 64.05,
-    "at": "2026-12-04T15:19:58+05:30",
+    "price": 65.5,
+    "bid": 65.5,
+    "ask": 66.0,
+    "ltp": 65.15,
+    "at": "2026-12-04T15:20:11+05:30",
     "stale": false
    },
-   "unrealised_gross": 5416.25,
-   "exit_charges_est": 45.12,
-   "unrealised": 5344.92,
-   "liquidation_value": 11163.63,
+   "unrealised_gross": 5670.0,
+   "exit_charges_est": 45.61,
+   "unrealised": 5598.18,
+   "liquidation_value": 11416.89,
    "rule": {
     "entry_mode": "open",
     "arms": [
@@ -65,9 +65,9 @@
     "beat": 2.56,
     "move": 2.96,
     "best": 89.0,
-    "stall": 0,
-    "checked": "2026-12-03",
-    "last_close": 89.0
+    "stall": 1,
+    "checked": "2026-12-04",
+    "last_close": 64.05
    },
    "entry_quote": {
     "bid": 29.15,
@@ -129,11 +129,11 @@
      "qty": 175
     },
     "last": {
-     "price": 64.05,
-     "at": "2026-12-04T15:19:58+05:30",
+     "price": 65.5,
+     "at": "2026-12-04T15:20:11+05:30",
      "qty": 175
     },
-    "n": 19917,
+    "n": 19921,
     "missing": 0,
     "sources": [
      "live best bid (feed poll)"
@@ -183,17 +183,17 @@
    "t2_date": "2026-12-24",
    "stop_triggered_at": null,
    "mark": {
-    "price": 90.0,
-    "bid": 90.0,
-    "ask": 90.8,
-    "ltp": 90.4,
-    "at": "2026-12-04T15:19:58+05:30",
+    "price": 91.9,
+    "bid": 91.9,
+    "ask": 92.6,
+    "ltp": 92.0,
+    "at": "2026-12-04T15:20:11+05:30",
     "stale": false
    },
-   "unrealised_gross": 7883.75,
-   "exit_charges_est": 53.85,
-   "unrealised": 7802.76,
-   "liquidation_value": 15696.15,
+   "unrealised_gross": 8216.25,
+   "exit_charges_est": 54.48,
+   "unrealised": 8134.63,
+   "liquidation_value": 16028.02,
    "rule": {
     "entry_mode": "close",
     "arms": [
@@ -203,9 +203,9 @@
     "beat": 2.56,
     "move": 2.96,
     "best": 123.0,
-    "stall": 0,
-    "checked": "2026-12-03",
-    "last_close": 123.0
+    "stall": 1,
+    "checked": "2026-12-04",
+    "last_close": 90.4
    },
    "entry_quote": {
     "bid": 44.4,
@@ -267,11 +267,11 @@
      "qty": 525
     },
     "last": {
-     "price": 90.0,
-     "at": "2026-12-04T15:19:58+05:30",
+     "price": 91.9,
+     "at": "2026-12-04T15:20:11+05:30",
      "qty": 350
     },
-    "n": 18564,
+    "n": 18568,
     "missing": 0,
     "sources": [
      "live best bid (feed poll)"
@@ -35847,7 +35847,7 @@
     },
     "last": {
      "price": 7.95,
-     "at": "2026-12-04T15:19:58+05:30"
+     "at": "2026-12-04T15:20:11+05:30"
     },
     "peak_bid": {
      "price": 37.25,
@@ -36165,7 +36165,7 @@
   },
   "2026-12-04": {
    "start_equity": 1387723.75,
-   "end_equity": 1376309.47,
+   "end_equity": 1376894.6,
    "realised": 0.0
   }
  },
@@ -36360,7 +36360,7 @@
    "closed": []
   }
  ],
- "saved_at": "2026-12-04T15:19:58+05:30",
+ "saved_at": "2026-12-04T15:20:11+05:30",
  "rules": {
   "open": {
    "2026-10-14:HCLTECH": "refused",
@@ -36461,7 +36461,7 @@
    "2026-11-16:AMBER": "bought",
    "2026-11-27:ENRIN": "bought"
   },
-  "exits_checked": "2026-12-03",
+  "exits_checked": "2026-12-04",
   "refused": [
    {
     "date": "2026-10-14",
