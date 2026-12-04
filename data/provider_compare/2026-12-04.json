@@ -224,6 +224,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.9,
    "upstox_minus_kotak_quote_time_s_median": -84.5
+  },
+  {
+   "at": "10:40:04",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.759,
+   "same_best_bid_pct": 25.0,
+   "same_best_ask_pct": 28.1,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 93.8,
+   "upstox_minus_kotak_quote_time_s_median": -27.0
   }
  ],
  "top_gaps": [
@@ -254,6 +268,13 @@
    "kotak": 34.0,
    "upstox": 33.7,
    "at": "10:30"
+  },
+  {
+   "contract": "POLYCAB26DEC7400PE",
+   "gap_pct": 0.759,
+   "kotak": 197.5,
+   "upstox": 196.0,
+   "at": "10:40"
   },
   {
    "contract": "AXISBANK26DEC1410PE",
@@ -359,18 +380,11 @@
    "kotak": 904.0,
    "upstox": 905.0,
    "at": "10:05"
-  },
-  {
-   "contract": "GODREJPROP26DECFUT",
-   "gap_pct": 0.104,
-   "kotak": 1830.1,
-   "upstox": 1832.0,
-   "at": "09:55"
   }
  ],
  "day": {
-  "rounds": 16,
-  "contract_quotes": 512,
+  "rounds": 17,
+  "contract_quotes": 544,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 31.2,
   "same_best_ask_pct": 31.2,
