@@ -126,6 +126,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.9,
    "upstox_minus_kotak_quote_time_s_median": -6.5
+  },
+  {
+   "at": "10:05:03",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.111,
+   "same_best_bid_pct": 37.5,
+   "same_best_ask_pct": 34.4,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -8.0
   }
  ],
  "top_gaps": [
@@ -200,6 +214,13 @@
    "at": "09:25"
   },
   {
+   "contract": "INDIANB26DECFUT",
+   "gap_pct": 0.111,
+   "kotak": 904.0,
+   "upstox": 905.0,
+   "at": "10:05"
+  },
+  {
    "contract": "GODREJPROP26DECFUT",
    "gap_pct": 0.104,
    "kotak": 1830.1,
@@ -261,20 +282,13 @@
    "kotak": 45.35,
    "upstox": 45.35,
    "at": "09:20"
-  },
-  {
-   "contract": "360ONE26DEC1200PE",
-   "gap_pct": 0.0,
-   "kotak": 31.15,
-   "upstox": 31.15,
-   "at": "09:20"
   }
  ],
  "day": {
-  "rounds": 9,
-  "contract_quotes": 288,
+  "rounds": 10,
+  "contract_quotes": 320,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 31.2,
+  "same_best_bid_pct": 32.8,
   "same_best_ask_pct": 31.2,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.9,
