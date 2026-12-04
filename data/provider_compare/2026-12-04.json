@@ -266,6 +266,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -46.5
+  },
+  {
+   "at": "10:55:05",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.333,
+   "same_best_bid_pct": 37.5,
+   "same_best_ask_pct": 43.8,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -31.5
   }
  ],
  "top_gaps": [
@@ -361,6 +375,13 @@
    "at": "09:30"
   },
   {
+   "contract": "TECHM26DEC920CE",
+   "gap_pct": 0.333,
+   "kotak": 30.0,
+   "upstox": 30.1,
+   "at": "10:55"
+  },
+  {
    "contract": "MCX26DEC4100CE",
    "gap_pct": 0.285,
    "kotak": 157.85,
@@ -401,23 +422,16 @@
    "kotak": 60.25,
    "upstox": 60.15,
    "at": "09:25"
-  },
-  {
-   "contract": "INDIANB26DECFUT",
-   "gap_pct": 0.111,
-   "kotak": 904.0,
-   "upstox": 905.0,
-   "at": "10:05"
   }
  ],
  "day": {
-  "rounds": 19,
-  "contract_quotes": 608,
+  "rounds": 20,
+  "contract_quotes": 640,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 31.2,
   "same_best_ask_pct": 31.2,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.9,
-  "upstox_minus_kotak_quote_time_s_median": -17.5
+  "upstox_minus_kotak_quote_time_s_median": -19.0
  }
 }
