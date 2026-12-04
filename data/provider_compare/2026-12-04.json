@@ -182,6 +182,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -12.5
+  },
+  {
+   "at": "10:25:04",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.589,
+   "same_best_bid_pct": 31.2,
+   "same_best_ask_pct": 43.8,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.9,
+   "upstox_minus_kotak_quote_time_s_median": -13.0
   }
  ],
  "top_gaps": [
@@ -228,6 +242,13 @@
    "at": "10:10"
   },
   {
+   "contract": "ENRIN26DEC3500CE",
+   "gap_pct": 0.589,
+   "kotak": 93.4,
+   "upstox": 92.85,
+   "at": "10:25"
+  },
+  {
    "contract": "HDFCBANK26DEC850PE",
    "gap_pct": 0.57,
    "kotak": 17.55,
@@ -254,6 +275,13 @@
    "kotak": 237.35,
    "upstox": 238.4,
    "at": "09:30"
+  },
+  {
+   "contract": "MCX26DEC4100CE",
+   "gap_pct": 0.285,
+   "kotak": 157.85,
+   "upstox": 158.3,
+   "at": "10:25"
   },
   {
    "contract": "ADANIENT26DEC2650CE",
@@ -310,30 +338,16 @@
    "kotak": 10.29,
    "upstox": 10.3,
    "at": "09:45"
-  },
-  {
-   "contract": "GODREJCP26DECFUT",
-   "gap_pct": 0.091,
-   "kotak": 936.85,
-   "upstox": 936.0,
-   "at": "09:55"
-  },
-  {
-   "contract": "LICHSGFIN26DECFUT",
-   "gap_pct": 0.089,
-   "kotak": 620.8,
-   "upstox": 621.35,
-   "at": "10:15"
   }
  ],
  "day": {
-  "rounds": 13,
-  "contract_quotes": 416,
+  "rounds": 14,
+  "contract_quotes": 448,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 31.2,
-  "same_best_ask_pct": 28.1,
+  "same_best_ask_pct": 29.65,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.9,
-  "upstox_minus_kotak_quote_time_s_median": -15.0
+  "upstox_minus_kotak_quote_time_s_median": -14.0
  }
 }
