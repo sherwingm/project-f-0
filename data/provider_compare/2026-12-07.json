@@ -84,9 +84,30 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -35.5
+  },
+  {
+   "at": "09:50:03",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 3.017,
+   "same_best_bid_pct": 50.0,
+   "same_best_ask_pct": 56.2,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.9,
+   "upstox_minus_kotak_quote_time_s_median": -121.0
   }
  ],
  "top_gaps": [
+  {
+   "contract": "NESTLEIND26DEC1310CE",
+   "gap_pct": 3.017,
+   "kotak": 33.15,
+   "upstox": 34.15,
+   "at": "09:50"
+  },
   {
    "contract": "HAL26DEC5500PE",
    "gap_pct": 1.323,
@@ -135,6 +156,20 @@
    "kotak": 81.4,
    "upstox": 81.95,
    "at": "09:40"
+  },
+  {
+   "contract": "NAUKRI26DEC1240CE",
+   "gap_pct": 0.534,
+   "kotak": 37.45,
+   "upstox": 37.65,
+   "at": "09:50"
+  },
+  {
+   "contract": "MUTHOOTFIN26DEC2550CE",
+   "gap_pct": 0.485,
+   "kotak": 82.45,
+   "upstox": 82.85,
+   "at": "09:50"
   },
   {
    "contract": "MARUTI26DEC13600PE",
@@ -205,37 +240,16 @@
    "kotak": 1215.4,
    "upstox": 1215.5,
    "at": "09:30"
-  },
-  {
-   "contract": "ENRIN26DEC3600CE",
-   "gap_pct": 0.0,
-   "kotak": 51.0,
-   "upstox": 51.0,
-   "at": "09:20"
-  },
-  {
-   "contract": "GRASIM26DEC3020CE",
-   "gap_pct": 0.0,
-   "kotak": 65.0,
-   "upstox": 65.0,
-   "at": "09:20"
-  },
-  {
-   "contract": "GRASIM26DEC3020PE",
-   "gap_pct": 0.0,
-   "kotak": 48.1,
-   "upstox": 48.1,
-   "at": "09:20"
   }
  ],
  "day": {
-  "rounds": 6,
-  "contract_quotes": 192,
+  "rounds": 7,
+  "contract_quotes": 224,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 28.1,
-  "same_best_ask_pct": 26.55,
+  "same_best_ask_pct": 28.1,
   "volume_ratio_median": 1.0,
-  "oi_same_pct": 98.45,
-  "upstox_minus_kotak_quote_time_s_median": -12.0
+  "oi_same_pct": 96.9,
+  "upstox_minus_kotak_quote_time_s_median": -12.5
  }
 }
