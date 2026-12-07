@@ -37,12 +37,13 @@ def read(name: str):
         try:
             r = requests.get(base + name, timeout=15)
             if r.status_code == 200:
-                val = r.json()
+                val = json.loads(r.content, parse_constant=lambda _: None)
         except (requests.RequestException, ValueError):
             val = None
     if val is None:
         try:
-            val = json.loads((ROOT / "data" / "index" / name).read_text(encoding="utf-8"))
+            val = json.loads((ROOT / "data" / "index" / name).read_text(encoding="utf-8"),
+                             parse_constant=lambda _: None)
         except (OSError, ValueError):
             val = None
     _cache[name] = (time.monotonic(), val)

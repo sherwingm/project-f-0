@@ -62,6 +62,10 @@ class BhavcopyUnavailable(Exception):
     """Raised when the file for a date does not exist (holiday, not yet published, or blocked)."""
 
 
+class BhavcopyNotPublished(BhavcopyUnavailable):
+    """NSE returned HTTP 404 for the requested file."""
+
+
 def download_fo_bhavcopy(day: date, cache_dir: Path | None = None, timeout: int = 60) -> pd.DataFrame:
     """Download (or read from cache) the F&O bhavcopy for ``day`` and return the useful columns."""
     ymd = day.strftime("%Y%m%d")
@@ -88,7 +92,7 @@ def _download_raw(day: date, timeout: int = 60) -> tuple[pd.DataFrame, bool]:
         url = BHAVCOPY_URL.format(ymd=day.strftime("%Y%m%d"))
     r = requests.get(url, headers=NSE_HEADERS, timeout=timeout)
     if r.status_code == 404:
-        raise BhavcopyUnavailable(f"No F&O bhavcopy for {day} (404)")
+        raise BhavcopyNotPublished(f"No F&O bhavcopy for {day} (404)")
     if r.status_code in (401, 403):
         raise BhavcopyUnavailable(f"NSE refused the request for {day} (HTTP {r.status_code}); "
                                   "this usually means the client IP or headers are blocked")

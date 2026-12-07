@@ -28,6 +28,31 @@ jobs:
       - name: Install
         run: pip install -r requirements.txt scikit-learn    # scikit-learn: the scan's model block reads data/model.pkl
 
+      - name: Wait for the NSE derivatives file
+        timeout-minutes: 18
+        run: |
+          python - <<'PY'
+          import time
+          from pathlib import Path
+
+          from index_data.common import session_day
+          from scanner.nse_fo import BhavcopyNotPublished, download_fo_bhavcopy
+          from server.sessions import is_session
+
+          day = session_day()
+          if is_session(day):
+              for attempt in range(1, 5):
+                  try:
+                      download_fo_bhavcopy(day, Path("data/cache"), timeout=30)
+                      print(f"NSE derivatives file ready for {day}", flush=True)
+                      break
+                  except BhavcopyNotPublished:
+                      if attempt == 4:
+                          raise
+                      print(f"NSE derivatives file for {day} returned 404. Retrying in 5 minutes.", flush=True)
+                      time.sleep(300)
+          PY
+
       - name: Restore the event store
         id: events
         uses: actions/cache/restore@v6

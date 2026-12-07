@@ -94,11 +94,17 @@ def compare(store=STORE, days=None) -> list[dict]:
             hm = k["timestamp"].dt.strftime("%H:%M") if len(k) else pd.Series(dtype=str)
             k = k[(hm > "09:15") & (hm <= "15:29")] if len(k) else k
             m = u.merge(k, on="timestamp", suffixes=("_u", "_k")) if len(u) and len(k) else pd.DataFrame()
-            rel = ((m["close_u"] - m["close_k"]).abs() / m["close_k"]) if len(m) else pd.Series(dtype=float)
+            rel = pd.Series(dtype=float)
+            if len(m):
+                valid = m["close_u"].gt(0) & m["close_k"].gt(0)
+                rel = ((m.loc[valid, "close_u"] - m.loc[valid, "close_k"]).abs()
+                       / m.loc[valid, "close_k"])
+                rel = rel.replace([float("inf"), float("-inf")], float("nan")).dropna()
             out.append({"series": name, "day": str(d), "upstox_rows": len(u), "stored_rows": len(k), "matched": len(m),
                         "median_rel_diff_pct": round(float(rel.median()) * 100, 4) if len(rel) else None,
                         "p99_rel_diff_pct": round(float(rel.quantile(0.99)) * 100, 4) if len(rel) else None,
-                        "ok": bool(len(rel) and rel.median() <= MEDIAN_TOL and rel.quantile(0.99) <= P99_TOL
+                        "ok": bool(len(rel) and len(rel) == len(m)
+                                   and rel.median() <= MEDIAN_TOL and rel.quantile(0.99) <= P99_TOL
                                    and len(m) >= MIN_MATCH * len(k))})
     return out
 
