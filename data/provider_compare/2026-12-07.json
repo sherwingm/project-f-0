@@ -98,9 +98,30 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.9,
    "upstox_minus_kotak_quote_time_s_median": -121.0
+  },
+  {
+   "at": "09:55:04",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 9.251,
+   "same_best_bid_pct": 65.6,
+   "same_best_ask_pct": 53.1,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -25.5
   }
  ],
  "top_gaps": [
+  {
+   "contract": "NYKAA26DEC365PE",
+   "gap_pct": 9.251,
+   "kotak": 11.35,
+   "upstox": 10.3,
+   "at": "09:55"
+  },
   {
    "contract": "NESTLEIND26DEC1310CE",
    "gap_pct": 3.017,
@@ -200,6 +221,13 @@
    "at": "09:40"
   },
   {
+   "contract": "PAGEIND26DECFUT",
+   "gap_pct": 0.064,
+   "kotak": 31425.0,
+   "upstox": 31405.0,
+   "at": "09:55"
+  },
+  {
    "contract": "HAL26DEC5500CE",
    "gap_pct": 0.031,
    "kotak": 163.0,
@@ -226,30 +254,16 @@
    "kotak": 13663.0,
    "upstox": 13661.0,
    "at": "09:45"
-  },
-  {
-   "contract": "HEROMOTOCO26DECFUT",
-   "gap_pct": 0.009,
-   "kotak": 5423.0,
-   "upstox": 5422.5,
-   "at": "09:20"
-  },
-  {
-   "contract": "INFY26DECFUT",
-   "gap_pct": 0.008,
-   "kotak": 1215.4,
-   "upstox": 1215.5,
-   "at": "09:30"
   }
  ],
  "day": {
-  "rounds": 7,
-  "contract_quotes": 224,
+  "rounds": 8,
+  "contract_quotes": 256,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 28.1,
-  "same_best_ask_pct": 28.1,
+  "same_best_bid_pct": 31.25,
+  "same_best_ask_pct": 31.25,
   "volume_ratio_median": 1.0,
-  "oi_same_pct": 96.9,
-  "upstox_minus_kotak_quote_time_s_median": -12.5
+  "oi_same_pct": 98.45,
+  "upstox_minus_kotak_quote_time_s_median": -12.75
  }
 }
