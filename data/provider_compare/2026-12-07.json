@@ -238,6 +238,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.9,
    "upstox_minus_kotak_quote_time_s_median": -34.0
+  },
+  {
+   "at": "10:45:05",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.12,
+   "same_best_bid_pct": 59.4,
+   "same_best_ask_pct": 46.9,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -25.5
   }
  ],
  "top_gaps": [
@@ -347,6 +361,13 @@
    "at": "09:20"
   },
   {
+   "contract": "BANKBARODA26DECFUT",
+   "gap_pct": 0.12,
+   "kotak": 290.8,
+   "upstox": 291.15,
+   "at": "10:45"
+  },
+  {
    "contract": "LTM26DECFUT",
    "gap_pct": 0.066,
    "kotak": 4545.0,
@@ -373,23 +394,16 @@
    "kotak": 5526.0,
    "upstox": 5527.5,
    "at": "09:20"
-  },
-  {
-   "contract": "GRASIM26DECFUT",
-   "gap_pct": 0.02,
-   "kotak": 3048.1,
-   "upstox": 3048.7,
-   "at": "09:20"
   }
  ],
  "day": {
-  "rounds": 17,
-  "contract_quotes": 544,
+  "rounds": 18,
+  "contract_quotes": 576,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 43.8,
-  "same_best_ask_pct": 40.6,
+  "same_best_bid_pct": 46.9,
+  "same_best_ask_pct": 42.2,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -28.5
+  "upstox_minus_kotak_quote_time_s_median": -27.0
  }
 }
