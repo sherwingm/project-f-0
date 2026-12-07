@@ -280,6 +280,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.9,
    "upstox_minus_kotak_quote_time_s_median": -30.5
+  },
+  {
+   "at": "11:00:06",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.314,
+   "same_best_bid_pct": 37.5,
+   "same_best_ask_pct": 40.6,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.9,
+   "upstox_minus_kotak_quote_time_s_median": -15.0
   }
  ],
  "top_gaps": [
@@ -382,6 +396,13 @@
    "at": "09:45"
   },
   {
+   "contract": "EICHERMOT26DEC8200CE",
+   "gap_pct": 0.314,
+   "kotak": 222.9,
+   "upstox": 223.6,
+   "at": "11:00"
+  },
+  {
    "contract": "MARUTI26DEC13600CE",
    "gap_pct": 0.269,
    "kotak": 353.0,
@@ -415,23 +436,16 @@
    "kotak": 31425.0,
    "upstox": 31405.0,
    "at": "09:55"
-  },
-  {
-   "contract": "HAL26DEC5500CE",
-   "gap_pct": 0.031,
-   "kotak": 163.0,
-   "upstox": 162.95,
-   "at": "09:20"
   }
  ],
  "day": {
-  "rounds": 20,
-  "contract_quotes": 640,
+  "rounds": 21,
+  "contract_quotes": 672,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 51.55,
-  "same_best_ask_pct": 45.35,
+  "same_best_bid_pct": 50.0,
+  "same_best_ask_pct": 43.8,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -28.75
+  "upstox_minus_kotak_quote_time_s_median": -28.5
  }
 }
