@@ -224,6 +224,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 87.5,
    "upstox_minus_kotak_quote_time_s_median": -84.5
+  },
+  {
+   "at": "10:40:05",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.28,
+   "same_best_bid_pct": 56.2,
+   "same_best_ask_pct": 56.2,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.9,
+   "upstox_minus_kotak_quote_time_s_median": -34.0
   }
  ],
  "top_gaps": [
@@ -254,6 +268,13 @@
    "kotak": 77.0,
    "upstox": 78.0,
    "at": "09:45"
+  },
+  {
+   "contract": "AUBANK26DEC980PE",
+   "gap_pct": 1.28,
+   "kotak": 27.35,
+   "upstox": 27.7,
+   "at": "10:40"
   },
   {
    "contract": "INFY26DEC1214CE",
@@ -359,23 +380,16 @@
    "kotak": 3048.1,
    "upstox": 3048.7,
    "at": "09:20"
-  },
-  {
-   "contract": "MARUTI26DECFUT",
-   "gap_pct": 0.015,
-   "kotak": 13663.0,
-   "upstox": 13661.0,
-   "at": "09:45"
   }
  ],
  "day": {
-  "rounds": 16,
-  "contract_quotes": 512,
+  "rounds": 17,
+  "contract_quotes": 544,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 42.2,
-  "same_best_ask_pct": 39.05,
+  "same_best_bid_pct": 43.8,
+  "same_best_ask_pct": 40.6,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -27.0
+  "upstox_minus_kotak_quote_time_s_median": -28.5
  }
 }
