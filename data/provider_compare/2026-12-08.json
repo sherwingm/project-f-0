@@ -336,6 +336,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.9,
    "upstox_minus_kotak_quote_time_s_median": -35.0
+  },
+  {
+   "at": "11:20:10",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.535,
+   "same_best_bid_pct": 68.8,
+   "same_best_ask_pct": 62.5,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 93.8,
+   "upstox_minus_kotak_quote_time_s_median": -31.0
   }
  ],
  "top_gaps": [
@@ -431,6 +445,13 @@
    "at": "10:00"
   },
   {
+   "contract": "SBICARD26DEC570CE",
+   "gap_pct": 0.535,
+   "kotak": 18.7,
+   "upstox": 18.8,
+   "at": "11:20"
+  },
+  {
    "contract": "TITAN26DEC4750CE",
    "gap_pct": 0.531,
    "kotak": 112.9,
@@ -471,23 +492,16 @@
    "kotak": 1505.3,
    "upstox": 1504.0,
    "at": "10:15"
-  },
-  {
-   "contract": "TATAELXSI26DECFUT",
-   "gap_pct": 0.071,
-   "kotak": 3929.2,
-   "upstox": 3926.4,
-   "at": "09:40"
   }
  ],
  "day": {
-  "rounds": 24,
-  "contract_quotes": 768,
+  "rounds": 25,
+  "contract_quotes": 800,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 45.35,
-  "same_best_ask_pct": 40.65,
+  "same_best_bid_pct": 46.9,
+  "same_best_ask_pct": 43.8,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.9,
-  "upstox_minus_kotak_quote_time_s_median": -21.75
+  "upstox_minus_kotak_quote_time_s_median": -23.5
  }
 }
