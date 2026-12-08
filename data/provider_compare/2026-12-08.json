@@ -322,6 +322,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.9,
    "upstox_minus_kotak_quote_time_s_median": -47.0
+  },
+  {
+   "at": "11:15:10",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.217,
+   "same_best_bid_pct": 43.8,
+   "same_best_ask_pct": 43.8,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.9,
+   "upstox_minus_kotak_quote_time_s_median": -35.0
   }
  ],
  "top_gaps": [
@@ -431,6 +445,13 @@
    "at": "09:45"
   },
   {
+   "contract": "POLYCAB26DEC7400PE",
+   "gap_pct": 0.217,
+   "kotak": 161.65,
+   "upstox": 162.0,
+   "at": "11:15"
+  },
+  {
    "contract": "ATHERENERG26DECFUT",
    "gap_pct": 0.168,
    "kotak": 2022.2,
@@ -457,23 +478,16 @@
    "kotak": 3929.2,
    "upstox": 3926.4,
    "at": "09:40"
-  },
-  {
-   "contract": "SRF26DECFUT",
-   "gap_pct": 0.059,
-   "kotak": 2719.0,
-   "upstox": 2717.4,
-   "at": "09:35"
   }
  ],
  "day": {
-  "rounds": 23,
-  "contract_quotes": 736,
+  "rounds": 24,
+  "contract_quotes": 768,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 46.9,
-  "same_best_ask_pct": 37.5,
+  "same_best_bid_pct": 45.35,
+  "same_best_ask_pct": 40.65,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.9,
-  "upstox_minus_kotak_quote_time_s_median": -20.0
+  "upstox_minus_kotak_quote_time_s_median": -21.75
  }
 }
