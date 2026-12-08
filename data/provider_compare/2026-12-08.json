@@ -364,6 +364,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.9,
    "upstox_minus_kotak_quote_time_s_median": -34.5
+  },
+  {
+   "at": "11:30:10",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.189,
+   "same_best_bid_pct": 37.5,
+   "same_best_ask_pct": 46.9,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.9,
+   "upstox_minus_kotak_quote_time_s_median": -9.5
   }
  ],
  "top_gaps": [
@@ -487,6 +501,13 @@
    "at": "11:15"
   },
   {
+   "contract": "TATASTEEL26DEC165CE",
+   "gap_pct": 0.189,
+   "kotak": 5.28,
+   "upstox": 5.27,
+   "at": "11:30"
+  },
+  {
    "contract": "ATHERENERG26DECFUT",
    "gap_pct": 0.168,
    "kotak": 2022.2,
@@ -499,23 +520,16 @@
    "kotak": 41.55,
    "upstox": 41.6,
    "at": "10:40"
-  },
-  {
-   "contract": "CIPLA26DECFUT",
-   "gap_pct": 0.086,
-   "kotak": 1505.3,
-   "upstox": 1504.0,
-   "at": "10:15"
   }
  ],
  "day": {
-  "rounds": 26,
-  "contract_quotes": 832,
+  "rounds": 27,
+  "contract_quotes": 864,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 45.35,
+  "same_best_bid_pct": 43.8,
   "same_best_ask_pct": 43.8,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.9,
-  "upstox_minus_kotak_quote_time_s_median": -24.25
+  "upstox_minus_kotak_quote_time_s_median": -23.5
  }
 }
