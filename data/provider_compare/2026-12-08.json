@@ -126,6 +126,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 93.8,
    "upstox_minus_kotak_quote_time_s_median": -29.0
+  },
+  {
+   "at": "10:05:07",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.013,
+   "same_best_bid_pct": 50.0,
+   "same_best_ask_pct": 46.9,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -15.0
   }
  ],
  "top_gaps": [
@@ -142,6 +156,13 @@
    "kotak": 8.9,
    "upstox": 8.8,
    "at": "09:40"
+  },
+  {
+   "contract": "BHARATFORG26DEC2000PE",
+   "gap_pct": 1.013,
+   "kotak": 64.15,
+   "upstox": 63.5,
+   "at": "10:05"
   },
   {
    "contract": "SRF26DEC2700CE",
@@ -249,35 +270,28 @@
    "at": "09:55"
   },
   {
+   "contract": "BHARATFORG26DECFUT",
+   "gap_pct": 0.005,
+   "kotak": 2001.0,
+   "upstox": 2001.1,
+   "at": "10:05"
+  },
+  {
    "contract": "ENRIN26DEC3500CE",
    "gap_pct": 0.0,
    "kotak": 59.95,
    "upstox": 59.95,
    "at": "09:20"
-  },
-  {
-   "contract": "ENRIN26DEC3600CE",
-   "gap_pct": 0.0,
-   "kotak": 37.4,
-   "upstox": 37.4,
-   "at": "09:20"
-  },
-  {
-   "contract": "ONGC26DEC224.5CE",
-   "gap_pct": 0.0,
-   "kotak": 4.34,
-   "upstox": 4.34,
-   "at": "09:20"
   }
  ],
  "day": {
-  "rounds": 9,
-  "contract_quotes": 288,
+  "rounds": 10,
+  "contract_quotes": 320,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 37.5,
-  "same_best_ask_pct": 34.4,
+  "same_best_ask_pct": 35.95,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.9,
-  "upstox_minus_kotak_quote_time_s_median": -17.0
+  "upstox_minus_kotak_quote_time_s_median": -16.5
  }
 }
