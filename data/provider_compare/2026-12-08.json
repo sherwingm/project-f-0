@@ -434,6 +434,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -23.0
+  },
+  {
+   "at": "11:55:11",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.792,
+   "same_best_bid_pct": 40.6,
+   "same_best_ask_pct": 31.2,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -10.0
   }
  ],
  "top_gaps": [
@@ -492,6 +506,13 @@
    "kotak": 84.75,
    "upstox": 84.05,
    "at": "09:45"
+  },
+  {
+   "contract": "BAJFINANCE26DEC1100CE",
+   "gap_pct": 0.792,
+   "kotak": 31.55,
+   "upstox": 31.8,
+   "at": "11:55"
   },
   {
    "contract": "PNBHOUSING26DEC1160CE",
@@ -569,23 +590,16 @@
    "kotak": 5.28,
    "upstox": 5.27,
    "at": "11:30"
-  },
-  {
-   "contract": "ATHERENERG26DECFUT",
-   "gap_pct": 0.168,
-   "kotak": 2022.2,
-   "upstox": 2018.8,
-   "at": "10:00"
   }
  ],
  "day": {
-  "rounds": 31,
-  "contract_quotes": 992,
+  "rounds": 32,
+  "contract_quotes": 1024,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 43.8,
   "same_best_ask_pct": 43.8,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.9,
-  "upstox_minus_kotak_quote_time_s_median": -25.0
+  "upstox_minus_kotak_quote_time_s_median": -24.25
  }
 }
