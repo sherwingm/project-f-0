@@ -812,6 +812,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -93.0
+  },
+  {
+   "at": "14:10:19",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.794,
+   "same_best_bid_pct": 62.5,
+   "same_best_ask_pct": 65.6,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -21.0
   }
  ],
  "top_gaps": [
@@ -821,6 +835,13 @@
    "kotak": 23.65,
    "upstox": 24.35,
    "at": "09:20"
+  },
+  {
+   "contract": "HAL26DEC5500CE",
+   "gap_pct": 1.794,
+   "kotak": 153.25,
+   "upstox": 156.0,
+   "at": "14:10"
   },
   {
    "contract": "CHOLAFIN26DEC1760CE",
@@ -947,23 +968,16 @@
    "kotak": 25.75,
    "upstox": 25.7,
    "at": "11:50"
-  },
-  {
-   "contract": "TATASTEEL26DEC165CE",
-   "gap_pct": 0.189,
-   "kotak": 5.28,
-   "upstox": 5.27,
-   "at": "11:30"
   }
  ],
  "day": {
-  "rounds": 58,
-  "contract_quotes": 1856,
+  "rounds": 59,
+  "contract_quotes": 1888,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 46.9,
   "same_best_ask_pct": 46.9,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -32.75
+  "upstox_minus_kotak_quote_time_s_median": -32.5
  }
 }
