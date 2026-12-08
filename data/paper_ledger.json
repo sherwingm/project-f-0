@@ -45,17 +45,17 @@
    "t2_date": "2026-12-24",
    "stop_triggered_at": null,
    "mark": {
-    "price": 54.55,
-    "bid": 54.55,
-    "ask": 55.9,
+    "price": 55.2,
+    "bid": 55.2,
+    "ask": 56.05,
     "ltp": 55.85,
-    "at": "2026-12-08T12:34:09+05:30",
+    "at": "2026-12-08T12:34:21+05:30",
     "stale": false
    },
-   "unrealised_gross": 3753.75,
-   "exit_charges_est": 41.93,
-   "unrealised": 3685.61,
-   "liquidation_value": 9504.32,
+   "unrealised_gross": 3867.5,
+   "exit_charges_est": 42.15,
+   "unrealised": 3799.14,
+   "liquidation_value": 9617.85,
    "rule": {
     "entry_mode": "open",
     "arms": [
@@ -129,11 +129,11 @@
      "qty": 175
     },
     "last": {
-     "price": 54.55,
-     "at": "2026-12-08T12:34:09+05:30",
-     "qty": 175
+     "price": 55.2,
+     "at": "2026-12-08T12:34:21+05:30",
+     "qty": 350
     },
-    "n": 31815,
+    "n": 31822,
     "missing": 0,
     "sources": [
      "live best bid (feed poll)"
@@ -187,7 +187,7 @@
     "bid": 81.0,
     "ask": 81.55,
     "ltp": 81.45,
-    "at": "2026-12-08T12:34:09+05:30",
+    "at": "2026-12-08T12:34:21+05:30",
     "stale": false
    },
    "unrealised_gross": 6308.75,
@@ -268,10 +268,10 @@
     },
     "last": {
      "price": 81.0,
-     "at": "2026-12-08T12:34:09+05:30",
+     "at": "2026-12-08T12:34:21+05:30",
      "qty": 525
     },
-    "n": 30462,
+    "n": 30469,
     "missing": 0,
     "sources": [
      "live best bid (feed poll)"
@@ -35847,7 +35847,7 @@
     },
     "last": {
      "price": 6.55,
-     "at": "2026-12-08T12:34:09+05:30"
+     "at": "2026-12-08T12:34:21+05:30"
     },
     "peak_bid": {
      "price": 37.25,
@@ -36175,7 +36175,7 @@
   },
   "2026-12-08": {
    "start_equity": 1367392.87,
-   "end_equity": 1373078.19,
+   "end_equity": 1373191.72,
    "realised": 0.0
   }
  },
@@ -36370,7 +36370,7 @@
    "closed": []
   }
  ],
- "saved_at": "2026-12-08T12:34:09+05:30",
+ "saved_at": "2026-12-08T12:34:21+05:30",
  "rules": {
   "open": {
    "2026-10-14:HCLTECH": "refused",
