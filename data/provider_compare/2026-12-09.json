@@ -154,6 +154,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -16.0
+  },
+  {
+   "at": "10:15:04",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.111,
+   "same_best_bid_pct": 46.9,
+   "same_best_ask_pct": 43.8,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 93.8,
+   "upstox_minus_kotak_quote_time_s_median": -45.0
   }
  ],
  "top_gaps": [
@@ -184,6 +198,13 @@
    "kotak": 7.7,
    "upstox": 7.85,
    "at": "09:35"
+  },
+  {
+   "contract": "KPITTECH26DEC570CE",
+   "gap_pct": 1.111,
+   "kotak": 22.5,
+   "upstox": 22.25,
+   "at": "10:15"
   },
   {
    "contract": "COLPAL26DEC1720CE",
@@ -256,6 +277,13 @@
    "at": "09:20"
   },
   {
+   "contract": "KPITTECH26DECFUT",
+   "gap_pct": 0.166,
+   "kotak": 571.45,
+   "upstox": 570.5,
+   "at": "10:15"
+  },
+  {
    "contract": "BANKINDIA26DEC180CE",
    "gap_pct": 0.156,
    "kotak": 6.4,
@@ -282,30 +310,16 @@
    "kotak": 1736.5,
    "upstox": 1737.0,
    "at": "09:45"
-  },
-  {
-   "contract": "INFY26DECFUT",
-   "gap_pct": 0.016,
-   "kotak": 1246.0,
-   "upstox": 1246.2,
-   "at": "10:10"
-  },
-  {
-   "contract": "BSE26DECFUT",
-   "gap_pct": 0.002,
-   "kotak": 4194.9,
-   "upstox": 4195.0,
-   "at": "09:40"
   }
  ],
  "day": {
-  "rounds": 11,
-  "contract_quotes": 352,
+  "rounds": 12,
+  "contract_quotes": 384,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 37.5,
+  "same_best_bid_pct": 39.05,
   "same_best_ask_pct": 31.2,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -11.0
+  "upstox_minus_kotak_quote_time_s_median": -12.0
  }
 }
