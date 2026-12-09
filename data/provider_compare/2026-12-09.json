@@ -280,6 +280,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -6.0
+  },
+  {
+   "at": "11:00:06",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 3.526,
+   "same_best_bid_pct": 37.5,
+   "same_best_ask_pct": 46.9,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -19.5
   }
  ],
  "top_gaps": [
@@ -289,6 +303,13 @@
    "kotak": 36.05,
    "upstox": 34.25,
    "at": "09:45"
+  },
+  {
+   "contract": "UPL26DEC550PE",
+   "gap_pct": 3.526,
+   "kotak": 15.6,
+   "upstox": 16.15,
+   "at": "11:00"
   },
   {
    "contract": "GRASIM26DEC3100PE",
@@ -415,23 +436,16 @@
    "kotak": 571.45,
    "upstox": 570.5,
    "at": "10:15"
-  },
-  {
-   "contract": "BANKINDIA26DEC180CE",
-   "gap_pct": 0.156,
-   "kotak": 6.4,
-   "upstox": 6.41,
-   "at": "09:30"
   }
  ],
  "day": {
-  "rounds": 20,
-  "contract_quotes": 640,
+  "rounds": 21,
+  "contract_quotes": 672,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 40.6,
-  "same_best_ask_pct": 39.05,
+  "same_best_ask_pct": 40.6,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -15.75
+  "upstox_minus_kotak_quote_time_s_median": -16.0
  }
 }
