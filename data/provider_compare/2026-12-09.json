@@ -196,6 +196,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -24.0
+  },
+  {
+   "at": "10:30:05",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.302,
+   "same_best_bid_pct": 31.2,
+   "same_best_ask_pct": 40.6,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -18.5
   }
  ],
  "top_gaps": [
@@ -226,6 +240,13 @@
    "kotak": 7.7,
    "upstox": 7.85,
    "at": "09:35"
+  },
+  {
+   "contract": "NESTLEIND26DEC1300PE",
+   "gap_pct": 1.302,
+   "kotak": 23.05,
+   "upstox": 23.35,
+   "at": "10:30"
   },
   {
    "contract": "KPITTECH26DEC570CE",
@@ -331,21 +352,14 @@
    "kotak": 194.95,
    "upstox": 194.77,
    "at": "09:45"
-  },
-  {
-   "contract": "COLPAL26DECFUT",
-   "gap_pct": 0.029,
-   "kotak": 1736.5,
-   "upstox": 1737.0,
-   "at": "09:45"
   }
  ],
  "day": {
-  "rounds": 14,
-  "contract_quotes": 448,
+  "rounds": 15,
+  "contract_quotes": 480,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 40.6,
-  "same_best_ask_pct": 34.35,
+  "same_best_ask_pct": 37.5,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
   "upstox_minus_kotak_quote_time_s_median": -13.0
