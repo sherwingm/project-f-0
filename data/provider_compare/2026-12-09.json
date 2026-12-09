@@ -644,6 +644,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.9,
    "upstox_minus_kotak_quote_time_s_median": -50.0
+  },
+  {
+   "at": "13:10:13",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.532,
+   "same_best_bid_pct": 68.8,
+   "same_best_ask_pct": 53.1,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.9,
+   "upstox_minus_kotak_quote_time_s_median": -21.5
   }
  ],
  "top_gaps": [
@@ -681,6 +695,13 @@
    "kotak": 7.7,
    "upstox": 7.85,
    "at": "09:35"
+  },
+  {
+   "contract": "BAJAJ-AUTO26DEC10200PE",
+   "gap_pct": 1.532,
+   "kotak": 218.6,
+   "upstox": 215.25,
+   "at": "13:10"
   },
   {
    "contract": "NESTLEIND26DEC1300PE",
@@ -779,23 +800,16 @@
    "kotak": 4398.0,
    "upstox": 4390.0,
    "at": "09:20"
-  },
-  {
-   "contract": "KPITTECH26DECFUT",
-   "gap_pct": 0.166,
-   "kotak": 571.45,
-   "upstox": 570.5,
-   "at": "10:15"
   }
  ],
  "day": {
-  "rounds": 46,
-  "contract_quotes": 1472,
+  "rounds": 47,
+  "contract_quotes": 1504,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 48.45,
-  "same_best_ask_pct": 45.35,
+  "same_best_bid_pct": 50.0,
+  "same_best_ask_pct": 46.9,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -35.0
+  "upstox_minus_kotak_quote_time_s_median": -34.5
  }
 }
