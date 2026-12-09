@@ -48,8 +48,8 @@
     "price": 56.5,
     "bid": 56.5,
     "ask": 57.35,
-    "ltp": 57.0,
-    "at": "2026-12-09T14:20:10+05:30",
+    "ltp": 56.5,
+    "at": "2026-12-09T14:20:28+05:30",
     "stale": false
    },
    "unrealised_gross": 4095.0,
@@ -130,10 +130,10 @@
     },
     "last": {
      "price": 56.5,
-     "at": "2026-12-09T14:20:10+05:30",
-     "qty": 175
+     "at": "2026-12-09T14:20:28+05:30",
+     "qty": 350
     },
-    "n": 47275,
+    "n": 47283,
     "missing": 0,
     "sources": [
      "live best bid (feed poll)"
@@ -183,17 +183,17 @@
    "t2_date": "2026-12-24",
    "stop_triggered_at": null,
    "mark": {
-    "price": 82.95,
-    "bid": 82.95,
-    "ask": 83.95,
+    "price": 82.9,
+    "bid": 82.9,
+    "ask": 83.9,
     "ltp": 82.8,
-    "at": "2026-12-09T14:20:10+05:30",
+    "at": "2026-12-09T14:20:28+05:30",
     "stale": false
    },
-   "unrealised_gross": 6650.0,
-   "exit_charges_est": 51.47,
-   "unrealised": 6571.39,
-   "liquidation_value": 14464.78,
+   "unrealised_gross": 6641.25,
+   "exit_charges_est": 51.45,
+   "unrealised": 6562.66,
+   "liquidation_value": 14456.05,
    "rule": {
     "entry_mode": "close",
     "arms": [
@@ -267,11 +267,11 @@
      "qty": 525
     },
     "last": {
-     "price": 82.95,
-     "at": "2026-12-09T14:20:10+05:30",
-     "qty": 350
+     "price": 82.9,
+     "at": "2026-12-09T14:20:28+05:30",
+     "qty": 175
     },
-    "n": 45922,
+    "n": 45930,
     "missing": 0,
     "sources": [
      "live best bid (feed poll)"
@@ -35847,7 +35847,7 @@
     },
     "last": {
      "price": 7.0,
-     "at": "2026-12-09T14:20:10+05:30"
+     "at": "2026-12-09T14:20:28+05:30"
     },
     "peak_bid": {
      "price": 37.25,
@@ -36180,7 +36180,7 @@
   },
   "2026-12-09": {
    "start_equity": 1371907.94,
-   "end_equity": 1373759.39,
+   "end_equity": 1373750.66,
    "realised": 0.0
   }
  },
@@ -36375,7 +36375,7 @@
    "closed": []
   }
  ],
- "saved_at": "2026-12-09T14:20:10+05:30",
+ "saved_at": "2026-12-09T14:20:28+05:30",
  "rules": {
   "open": {
    "2026-10-14:HCLTECH": "refused",
