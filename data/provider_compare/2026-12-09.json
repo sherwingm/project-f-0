@@ -42,9 +42,37 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -10.0
+  },
+  {
+   "at": "09:35:01",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.99,
+   "same_best_bid_pct": 56.2,
+   "same_best_ask_pct": 31.2,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -8.0
   }
  ],
  "top_gaps": [
+  {
+   "contract": "BHARTIARTL26DEC2060PE",
+   "gap_pct": 1.99,
+   "kotak": 40.2,
+   "upstox": 41.0,
+   "at": "09:35"
+  },
+  {
+   "contract": "BEL26DEC410PE",
+   "gap_pct": 1.948,
+   "kotak": 7.7,
+   "upstox": 7.85,
+   "at": "09:35"
+  },
   {
    "contract": "ATHERENERG26DEC2040CE",
    "gap_pct": 0.802,
@@ -170,30 +198,16 @@
    "kotak": 44.1,
    "upstox": 44.1,
    "at": "09:20"
-  },
-  {
-   "contract": "ADANIENSOL26DECFUT",
-   "gap_pct": 0.0,
-   "kotak": 1349.0,
-   "upstox": 1349.0,
-   "at": "09:20"
-  },
-  {
-   "contract": "ADANIENT26DEC2550CE",
-   "gap_pct": 0.0,
-   "kotak": 96.95,
-   "upstox": 96.95,
-   "at": "09:20"
   }
  ],
  "day": {
-  "rounds": 3,
-  "contract_quotes": 96,
+  "rounds": 4,
+  "contract_quotes": 128,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 37.5,
   "same_best_ask_pct": 31.2,
   "volume_ratio_median": 1.0,
-  "oi_same_pct": 90.6,
-  "upstox_minus_kotak_quote_time_s_median": -10.0
+  "oi_same_pct": 95.3,
+  "upstox_minus_kotak_quote_time_s_median": -9.0
  }
 }
