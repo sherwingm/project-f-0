@@ -45,17 +45,17 @@
    "t2_date": "2026-12-24",
    "stop_triggered_at": null,
    "mark": {
-    "price": 53.45,
-    "bid": 53.45,
+    "price": 53.75,
+    "bid": 53.75,
     "ask": 55.0,
     "ltp": 53.6,
-    "at": "2026-12-09T10:46:28+05:30",
+    "at": "2026-12-09T10:46:44+05:30",
     "stale": false
    },
-   "unrealised_gross": 3561.25,
-   "exit_charges_est": 41.56,
-   "unrealised": 3493.48,
-   "liquidation_value": 9312.19,
+   "unrealised_gross": 3613.75,
+   "exit_charges_est": 41.66,
+   "unrealised": 3545.88,
+   "liquidation_value": 9364.59,
    "rule": {
     "entry_mode": "open",
     "arms": [
@@ -129,11 +129,11 @@
      "qty": 175
     },
     "last": {
-     "price": 53.45,
-     "at": "2026-12-09T10:46:28+05:30",
-     "qty": 175
+     "price": 53.75,
+     "at": "2026-12-09T10:46:44+05:30",
+     "qty": 525
     },
-    "n": 40393,
+    "n": 40400,
     "missing": 0,
     "sources": [
      "live best bid (feed poll)"
@@ -183,17 +183,17 @@
    "t2_date": "2026-12-24",
    "stop_triggered_at": null,
    "mark": {
-    "price": 79.65,
-    "bid": 79.65,
-    "ask": 81.0,
+    "price": 79.15,
+    "bid": 79.15,
+    "ask": 80.85,
     "ltp": 77.7,
-    "at": "2026-12-09T10:46:28+05:30",
+    "at": "2026-12-09T10:46:44+05:30",
     "stale": false
    },
-   "unrealised_gross": 6072.5,
-   "exit_charges_est": 50.36,
-   "unrealised": 5995.0,
-   "liquidation_value": 13888.39,
+   "unrealised_gross": 5985.0,
+   "exit_charges_est": 50.2,
+   "unrealised": 5907.66,
+   "liquidation_value": 13801.05,
    "rule": {
     "entry_mode": "close",
     "arms": [
@@ -267,11 +267,11 @@
      "qty": 525
     },
     "last": {
-     "price": 79.65,
-     "at": "2026-12-09T10:46:28+05:30",
-     "qty": 175
+     "price": 79.15,
+     "at": "2026-12-09T10:46:44+05:30",
+     "qty": 350
     },
-    "n": 39040,
+    "n": 39047,
     "missing": 0,
     "sources": [
      "live best bid (feed poll)"
@@ -35847,7 +35847,7 @@
     },
     "last": {
      "price": 6.25,
-     "at": "2026-12-09T10:46:28+05:30"
+     "at": "2026-12-09T10:46:44+05:30"
     },
     "peak_bid": {
      "price": 37.25,
@@ -36180,7 +36180,7 @@
   },
   "2026-12-09": {
    "start_equity": 1371907.94,
-   "end_equity": 1372650.27,
+   "end_equity": 1372615.33,
    "realised": 0.0
   }
  },
@@ -36375,7 +36375,7 @@
    "closed": []
   }
  ],
- "saved_at": "2026-12-09T10:46:28+05:30",
+ "saved_at": "2026-12-09T10:46:44+05:30",
  "rules": {
   "open": {
    "2026-10-14:HCLTECH": "refused",
