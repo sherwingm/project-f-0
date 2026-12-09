@@ -45,17 +45,17 @@
    "t2_date": "2026-12-24",
    "stop_triggered_at": null,
    "mark": {
-    "price": 55.5,
-    "bid": 55.5,
-    "ask": 55.95,
+    "price": 55.35,
+    "bid": 55.35,
+    "ask": 56.3,
     "ltp": 55.0,
-    "at": "2026-12-09T15:11:04+05:30",
+    "at": "2026-12-09T15:11:15+05:30",
     "stale": false
    },
-   "unrealised_gross": 3920.0,
-   "exit_charges_est": 42.25,
-   "unrealised": 3851.54,
-   "liquidation_value": 9670.25,
+   "unrealised_gross": 3893.75,
+   "exit_charges_est": 42.2,
+   "unrealised": 3825.34,
+   "liquidation_value": 9644.05,
    "rule": {
     "entry_mode": "open",
     "arms": [
@@ -129,11 +129,11 @@
      "qty": 175
     },
     "last": {
-     "price": 55.5,
-     "at": "2026-12-09T15:11:04+05:30",
-     "qty": 525
+     "price": 55.35,
+     "at": "2026-12-09T15:11:15+05:30",
+     "qty": 175
     },
-    "n": 48916,
+    "n": 48922,
     "missing": 0,
     "sources": [
      "live best bid (feed poll)"
@@ -187,7 +187,7 @@
     "bid": 81.7,
     "ask": 82.35,
     "ltp": 82.05,
-    "at": "2026-12-09T15:11:04+05:30",
+    "at": "2026-12-09T15:11:15+05:30",
     "stale": false
    },
    "unrealised_gross": 6431.25,
@@ -268,10 +268,10 @@
     },
     "last": {
      "price": 81.7,
-     "at": "2026-12-09T15:11:04+05:30",
-     "qty": 175
+     "at": "2026-12-09T15:11:15+05:30",
+     "qty": 350
     },
-    "n": 47563,
+    "n": 47569,
     "missing": 0,
     "sources": [
      "live best bid (feed poll)"
@@ -35847,7 +35847,7 @@
     },
     "last": {
      "price": 7.0,
-     "at": "2026-12-09T15:11:04+05:30"
+     "at": "2026-12-09T15:11:15+05:30"
     },
     "peak_bid": {
      "price": 37.25,
@@ -36180,7 +36180,7 @@
   },
   "2026-12-09": {
    "start_equity": 1371907.94,
-   "end_equity": 1373366.38,
+   "end_equity": 1373340.18,
    "realised": 0.0
   }
  },
@@ -36375,7 +36375,7 @@
    "closed": []
   }
  ],
- "saved_at": "2026-12-09T15:11:04+05:30",
+ "saved_at": "2026-12-09T15:11:15+05:30",
  "rules": {
   "open": {
    "2026-10-14:HCLTECH": "refused",
