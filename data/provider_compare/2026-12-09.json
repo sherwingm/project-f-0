@@ -854,6 +854,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -84.0
+  },
+  {
+   "at": "14:25:16",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.636,
+   "same_best_bid_pct": 59.4,
+   "same_best_ask_pct": 62.5,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.9,
+   "upstox_minus_kotak_quote_time_s_median": -73.0
   }
  ],
  "top_gaps": [
@@ -891,6 +905,13 @@
    "kotak": 7.7,
    "upstox": 7.85,
    "at": "09:35"
+  },
+  {
+   "contract": "RELIANCE26DEC1310PE",
+   "gap_pct": 1.636,
+   "kotak": 24.45,
+   "upstox": 24.05,
+   "at": "14:25"
   },
   {
    "contract": "GODREJPROP26DEC1840CE",
@@ -989,18 +1010,11 @@
    "kotak": 164.1,
    "upstox": 165.0,
    "at": "09:40"
-  },
-  {
-   "contract": "CUMMINSIND26DEC4300PE",
-   "gap_pct": 0.429,
-   "kotak": 104.9,
-   "upstox": 105.35,
-   "at": "09:45"
   }
  ],
  "day": {
-  "rounds": 61,
-  "contract_quotes": 1952,
+  "rounds": 62,
+  "contract_quotes": 1984,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 53.1,
   "same_best_ask_pct": 53.1,
