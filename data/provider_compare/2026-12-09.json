@@ -266,6 +266,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.9,
    "upstox_minus_kotak_quote_time_s_median": -56.0
+  },
+  {
+   "at": "10:55:06",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.61,
+   "same_best_bid_pct": 40.6,
+   "same_best_ask_pct": 34.4,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -6.0
   }
  ],
  "top_gaps": [
@@ -347,6 +361,20 @@
    "at": "09:30"
   },
   {
+   "contract": "TITAN26DEC4800PE",
+   "gap_pct": 0.61,
+   "kotak": 90.2,
+   "upstox": 90.75,
+   "at": "10:55"
+  },
+  {
+   "contract": "SWIGGY26DEC190CE",
+   "gap_pct": 0.564,
+   "kotak": 8.87,
+   "upstox": 8.92,
+   "at": "10:55"
+  },
+  {
    "contract": "BSE26DEC4150CE",
    "gap_pct": 0.548,
    "kotak": 164.1,
@@ -394,30 +422,16 @@
    "kotak": 6.4,
    "upstox": 6.41,
    "at": "09:30"
-  },
-  {
-   "contract": "ADANIPOWER26DECFUT",
-   "gap_pct": 0.106,
-   "kotak": 188.8,
-   "upstox": 189.0,
-   "at": "09:20"
-  },
-  {
-   "contract": "CROMPTON26DECFUT",
-   "gap_pct": 0.092,
-   "kotak": 194.95,
-   "upstox": 194.77,
-   "at": "09:45"
   }
  ],
  "day": {
-  "rounds": 19,
-  "contract_quotes": 608,
+  "rounds": 20,
+  "contract_quotes": 640,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 40.6,
-  "same_best_ask_pct": 40.6,
+  "same_best_ask_pct": 39.05,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -16.0
+  "upstox_minus_kotak_quote_time_s_median": -15.75
  }
 }
