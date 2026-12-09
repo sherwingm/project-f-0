@@ -18,3 +18,9 @@ This separate confirmation was registered after seeing the live peak totals and 
 
 - Same historical cohort and chronological split. Consider only trades whose baseline exit is after the entry session. When a traded 15:19 candle closes at or below 75% of the original entry, use the following traded 15:20 open minus one tick as the hypothetical exit. Require both exact bars and positive volume. Leave baseline P&L where the trigger or fill cannot be observed. Use the original saved exit in both samples, and compute the same paired net difference at 1× and 2× costs.
 - Use the original exit gate, and account for the two tested exits with Holm separately at each cost level. State how many later +50% outcomes the exit would have removed. No rule changes follow from the replay.
+
+## Amendment 2. Paper quote check on the first-session exit
+
+The historical first-session confirmation had been observed before this paper-quote check was registered. No live result for this exit was inspected. Treat the live check as exploratory, with automatic exits shown separately from discretionary exits.
+
+- Use closed morning-mode positions entered before 15:18 IST and whose booked exit is on a later session. Take the last positive held bid up to 15:20 IST on entry day and require it to be no older than 120 seconds. Trigger at or below 75% of original entry. Use the first positive held bid after 15:20 and within 120 seconds with reported size sufficient for the whole position. If there is no measurable mark or eligible fill, retain baseline. Compare to ledger booking at 1× and 2× charges, and report the count of held quote paths that first hit +50% after the hypothetical exit.
