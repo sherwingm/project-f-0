@@ -1,6 +1,6 @@
 {
  "recorder": {
-  "run_at": "2026-12-08T08:56:06+05:30",
+  "run_at": "2026-12-09T06:06:20+05:30",
   "session": "2026-12-08",
   "expiry_check": {
    "bse_fo": {
@@ -8,42 +8,48 @@
     "mismatch": 0
    },
    "nse_fo": {
-    "checked": 9798,
+    "checked": 9706,
     "mismatch": 0
    }
   },
   "underlyings": {
    "NIFTY": {
-    "spot": null,
-    "contracts": 0,
-    "rows": 0
+    "spot": 25935.35,
+    "contracts": 208,
+    "rows": 148084,
+    "expiries": [
+     "2026-12-15",
+     "2026-12-22"
+    ]
    },
    "SENSEX": {
-    "spot": null,
-    "contracts": 0,
-    "rows": 0
+    "spot": 84406.94,
+    "contracts": 340,
+    "rows": 210110,
+    "expiries": [
+     "2026-12-10",
+     "2026-12-17"
+    ]
    },
    "BANKNIFTY": {
-    "spot": null,
-    "contracts": 0,
-    "rows": 0
+    "spot": 64155.65,
+    "contracts": 256,
+    "rows": 36534,
+    "expiries": [
+     "2026-12-29",
+     "2027-01-25"
+    ]
    }
   },
-  "failures": [],
-  "chain_eod_rows": 0,
-  "calls": 3,
-  "runtime_s": 12.4,
-  "contracts": 0
+  "failures": [
+   "BANKNIFTY26DEC61000CE: {'Error': 'Unexpected response format', 'Exception': 'Expecting value: line 1 column 1 (char 0)', 'StatusCode': 502, 'ContentType': 'text/html', 'ResponseText': '<html>\\r\\n<head><title>502 Bad Gateway</title></head>\\r\\n<body>\\r\\n<center><h1>502 Bad Gateway</h1></center>\\r\\n<hr"
+  ],
+  "chain_eod_rows": 804,
+  "calls": 828,
+  "runtime_s": 1540.1,
+  "contracts": 804
  },
  "recent_runs": [
-  {
-   "run_at": "2026-10-27T01:19:01+05:30",
-   "session": "2026-10-26",
-   "contracts": 688,
-   "calls": 724,
-   "runtime_s": 1250.3,
-   "failures": 0
-  },
   {
    "run_at": "2026-10-28T00:48:27+05:30",
    "session": "2026-10-27",
@@ -275,6 +281,14 @@
    "calls": 3,
    "runtime_s": 12.4,
    "failures": 0
+  },
+  {
+   "run_at": "2026-12-09T06:06:20+05:30",
+   "session": "2026-12-08",
+   "contracts": 804,
+   "calls": 828,
+   "runtime_s": 1540.1,
+   "failures": 1
   }
  ],
  "spot_backfill": {
@@ -393,19 +407,19 @@
  "daily_extras": {
   "spot_vix_1m": {
    "NIFTY50": {
-    "rows_added": 0,
+    "rows_added": 376,
     "runtime_s": 1
    },
    "NIFTYBANK": {
-    "rows_added": 0,
+    "rows_added": 376,
     "runtime_s": 2
    },
    "SENSEX": {
-    "rows_added": 0,
+    "rows_added": 376,
     "runtime_s": 2
    },
    "INDIAVIX": {
-    "rows_added": 0,
+    "rows_added": 375,
     "runtime_s": 2,
     "vix_fix": {
      "rows_corrected": 0
@@ -611,8 +625,8 @@
      "upstox_rows": 375,
      "stored_rows": 374,
      "matched": 374,
-     "median_rel_diff_pct": Infinity,
-     "p99_rel_diff_pct": NaN,
+     "median_rel_diff_pct": null,
+     "p99_rel_diff_pct": null,
      "ok": false
     }
    ]
@@ -623,19 +637,14 @@
    "unavailable": 1,
    "rows": 0,
    "errors": [],
-   "runtime_s": 1
+   "runtime_s": 0
   },
   "day": "2026-12-08",
-  "runtime_s": 19
+  "runtime_s": 15
  },
  "s1_trades_1m": {
-  "run_on": "2026-12-08",
+  "run_on": "2026-12-09",
   "days": {
-   "2026-12-01": {
-    "positions": 2,
-    "stock_rows": 361,
-    "option_rows": 368
-   },
    "2026-12-02": {
     "positions": 2,
     "stock_rows": 361,
@@ -658,11 +667,11 @@
    },
    "2026-12-08": {
     "positions": 2,
-    "stock_rows": 0,
-    "option_rows": 0
+    "stock_rows": 375,
+    "option_rows": 268
    }
   },
   "missing_tokens": [],
-  "calls": 18
+  "calls": 15
  }
 }
