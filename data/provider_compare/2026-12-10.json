@@ -210,9 +210,30 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -25.5
+  },
+  {
+   "at": "10:35:06",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 3.143,
+   "same_best_bid_pct": 31.2,
+   "same_best_ask_pct": 43.8,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 87.5,
+   "upstox_minus_kotak_quote_time_s_median": -45.5
   }
  ],
  "top_gaps": [
+  {
+   "contract": "APARINDS26DEC15750CE",
+   "gap_pct": 3.143,
+   "kotak": 735.0,
+   "upstox": 758.1,
+   "at": "10:35"
+  },
   {
    "contract": "MARICO26DEC940CE",
    "gap_pct": 2.895,
@@ -345,23 +366,16 @@
    "kotak": 106.0,
    "upstox": 105.6,
    "at": "09:25"
-  },
-  {
-   "contract": "IOC26DEC148PE",
-   "gap_pct": 0.362,
-   "kotak": 2.76,
-   "upstox": 2.75,
-   "at": "09:30"
   }
  ],
  "day": {
-  "rounds": 15,
-  "contract_quotes": 480,
+  "rounds": 16,
+  "contract_quotes": 512,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 31.2,
-  "same_best_ask_pct": 31.2,
+  "same_best_ask_pct": 34.35,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.9,
-  "upstox_minus_kotak_quote_time_s_median": -21.0
+  "upstox_minus_kotak_quote_time_s_median": -21.25
  }
 }
