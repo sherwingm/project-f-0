@@ -406,6 +406,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 93.8,
    "upstox_minus_kotak_quote_time_s_median": -124.0
+  },
+  {
+   "at": "11:45:10",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.643,
+   "same_best_bid_pct": 71.9,
+   "same_best_ask_pct": 56.2,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -220.0
   }
  ],
  "top_gaps": [
@@ -501,6 +515,13 @@
    "at": "10:10"
   },
   {
+   "contract": "ONGC26DEC222PE",
+   "gap_pct": 0.643,
+   "kotak": 3.11,
+   "upstox": 3.13,
+   "at": "11:45"
+  },
+  {
    "contract": "HDFCBANK26DEC870CE",
    "gap_pct": 0.627,
    "kotak": 15.95,
@@ -541,23 +562,16 @@
    "kotak": 118.0,
    "upstox": 117.45,
    "at": "09:20"
-  },
-  {
-   "contract": "HCLTECH26DEC1560PE",
-   "gap_pct": 0.463,
-   "kotak": 43.2,
-   "upstox": 43.0,
-   "at": "09:20"
   }
  ],
  "day": {
-  "rounds": 29,
-  "contract_quotes": 928,
+  "rounds": 30,
+  "contract_quotes": 960,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 37.5,
   "same_best_ask_pct": 43.8,
   "volume_ratio_median": 1.0,
-  "oi_same_pct": 96.9,
-  "upstox_minus_kotak_quote_time_s_median": -27.0
+  "oi_same_pct": 98.45,
+  "upstox_minus_kotak_quote_time_s_median": -28.0
  }
 }
