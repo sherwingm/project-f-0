@@ -526,3 +526,6 @@ Pre-entry conditions (gap, VIX, GIFT basis, US overnight, futures price / OI, FI
 
 ### 18 Nov 2026 - Regime investigation: no validated market condition for G1-F
 Pre-entry conditions (direction, VIX, GIFT overnight, global markets, breadth, FII / DII, participant positioning, news / events) were tested on the recorded results of G1-F, G1, G1-C and XP: none holds up after multiple-comparison correction or across both years. No rule, filter, parameter or live behaviour changes; no switching system; leads are recorded as unproven only (`index_context_research/regime_investigation/FINAL_FINDINGS.md`). Missing data that limits the conclusion: GIFT 09:00 level, FII / DII cash before Dec 2025 and for Sep 2026, timestamped news.
+
+### 10 Dec 2026 — Arm A +50% profit capture
+Minute-close target and armed 20% trail improved selected historical paths but failed the 20-date validation gate; local paper bids were mixed, with large upside sacrificed on a manual exit. Research only; no rule changes. See research/arm_a_maxup/MINUTE_PROFIT_CAPTURE_RESULT.md.

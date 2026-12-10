@@ -1263,3 +1263,6 @@ At the user's request, with five independent agents (data inventory, G1-F trade 
 Year-1 audit and grid; gate chosen S_iv14 (IV-14 sizing) failed Year 2 (Sharpe 1.37 -> 1.27). Time-stop T30_0 also passed Year 1 but Year 2 left unopened (needs user decision). Plan PREREG_V3_EXIT_SIZING.md (46120f9e8); results index_context_research/regime_investigation_v2/V3_RESULTS.md. No live rule changed.
 
 - 2026-12-09 00:26 IST. Deployed ae04d8e40 to AWS after merging the NSE file retry and index status JSON fixes. Verified eight HTTP 200 responses including /api/index/status with valid JSON, paper mode, matching backed-up ledger counts, and zero post-restart tracebacks. First scheduled run with the retry remains to be observed.
+
+## 2026-12-10: Arm A profit capture (E-20261210-A50M, E-20261210-A50B)
+Next-minute +50% and armed 20% trail research completed; low coverage and short local bid history prevent validation. No live changes. See research/arm_a_maxup/MINUTE_PROFIT_CAPTURE_RESULT.md.
