@@ -1,0 +1,9 @@
+# Exploratory Arm A early VWAP check
+
+10 December 2026. Registered in strategies/S1_arm_a_qtmath_vwap_PREREG.md before running. This applies `qtmath.level09_microstructure.vwap` to positive-volume one-minute closes from 09:16–09:45. It compares the 09:46 open with that volume-weighted average and checks for a later traded candle high at least 50% above the original entry. This is a close-price approximation to VWAP, not trade-by-trade VWAP. It is an indicator study, not a profit-taking or trading strategy backtest.
+
+- 2025: above VWAP 6/12 later reached +50%; at or below VWAP 9/24. Two-sided unadjusted Fisher p=0.499. Of 50 saved baseline trades, 36 were measurable across 24 signal dates; seven lacked a traded entry, four a traded checkpoint, one had fewer than five early bars, and two had already hit +50% before 09:46.
+- 2026: above VWAP 12/19 later reached +50%; at or below VWAP 8/29. Two-sided unadjusted Fisher p=0.019. Of 71 saved baseline trades, 48 were measurable across 31 signal dates; two lacked a traded entry, 16 a traded checkpoint, and five had already hit +50% before 09:46.
+- None of the measured trades had already reached +50% at the 09:46 opening price. Candle highs can occur after the 09:46 open but do not prove an executable bid.
+
+The 2026 sample shows an association, not a proven improvement: both periods were previously examined, positions can share signal dates, the reported Fisher tests treat observations as independent, and the study was exploratory. The 2025 group is small, selection and missing-candle bias remain, and old contract selection used entry-day volume unavailable at the opening. Historical baseline exit dates derive from older close-based decisions, not reconstructed live decisions. Neither returns after costs nor missed trades from a filter were simulated. No live rule should be changed from this result. Raw rows and reproducible code are in qtmath_vwap_results.csv and qtmath_vwap_test.py.
