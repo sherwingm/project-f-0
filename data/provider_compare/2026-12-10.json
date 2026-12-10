@@ -140,6 +140,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.9,
    "upstox_minus_kotak_quote_time_s_median": -11.0
+  },
+  {
+   "at": "10:10:04",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.655,
+   "same_best_bid_pct": 31.2,
+   "same_best_ask_pct": 50.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -36.5
   }
  ],
  "top_gaps": [
@@ -214,6 +228,13 @@
    "at": "09:20"
   },
   {
+   "contract": "SAIL26DEC155CE",
+   "gap_pct": 0.655,
+   "kotak": 4.58,
+   "upstox": 4.61,
+   "at": "10:10"
+  },
+  {
    "contract": "HDFCBANK26DEC870CE",
    "gap_pct": 0.627,
    "kotak": 15.95,
@@ -249,6 +270,13 @@
    "at": "09:35"
   },
   {
+   "contract": "SBIN26DEC1140CE",
+   "gap_pct": 0.4,
+   "kotak": 25.0,
+   "upstox": 24.9,
+   "at": "10:10"
+  },
+  {
    "contract": "ENRIN26DEC3500CE",
    "gap_pct": 0.377,
    "kotak": 106.0,
@@ -268,30 +296,16 @@
    "kotak": 76.3,
    "upstox": 76.55,
    "at": "09:40"
-  },
-  {
-   "contract": "NAUKRI26DEC1280CE",
-   "gap_pct": 0.23,
-   "kotak": 43.5,
-   "upstox": 43.4,
-   "at": "09:50"
-  },
-  {
-   "contract": "ENRIN26DEC3500CE",
-   "gap_pct": 0.222,
-   "kotak": 112.4,
-   "upstox": 112.15,
-   "at": "09:20"
   }
  ],
  "day": {
-  "rounds": 10,
-  "contract_quotes": 320,
+  "rounds": 11,
+  "contract_quotes": 352,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 26.55,
-  "same_best_ask_pct": 29.65,
+  "same_best_bid_pct": 28.1,
+  "same_best_ask_pct": 31.2,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.9,
-  "upstox_minus_kotak_quote_time_s_median": -14.25
+  "upstox_minus_kotak_quote_time_s_median": -14.5
  }
 }
