@@ -70,9 +70,30 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 93.8,
    "upstox_minus_kotak_quote_time_s_median": -8.0
+  },
+  {
+   "at": "09:45:03",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 2.895,
+   "same_best_bid_pct": 28.1,
+   "same_best_ask_pct": 28.1,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 90.6,
+   "upstox_minus_kotak_quote_time_s_median": -10.5
   }
  ],
  "top_gaps": [
+  {
+   "contract": "MARICO26DEC940CE",
+   "gap_pct": 2.895,
+   "kotak": 19.0,
+   "upstox": 18.45,
+   "at": "09:45"
+  },
   {
    "contract": "GRASIM26DEC3200CE",
    "gap_pct": 2.373,
@@ -95,11 +116,25 @@
    "at": "09:20"
   },
   {
+   "contract": "MAZDOCK26DEC1980PE",
+   "gap_pct": 1.898,
+   "kotak": 65.85,
+   "upstox": 64.6,
+   "at": "09:45"
+  },
+  {
    "contract": "KALYANKJIL26DEC710CE",
    "gap_pct": 1.488,
    "kotak": 30.25,
    "upstox": 29.8,
    "at": "09:35"
+  },
+  {
+   "contract": "MAZDOCK26DEC1980CE",
+   "gap_pct": 1.39,
+   "kotak": 68.35,
+   "upstox": 69.3,
+   "at": "09:45"
   },
   {
    "contract": "ENRIN26DEC3500CE",
@@ -191,37 +226,16 @@
    "kotak": 138.4,
    "upstox": 138.65,
    "at": "09:30"
-  },
-  {
-   "contract": "ICICIBANK26DEC1670CE",
-   "gap_pct": 0.16,
-   "kotak": 31.2,
-   "upstox": 31.15,
-   "at": "09:25"
-  },
-  {
-   "contract": "M&M26DEC3400PE",
-   "gap_pct": 0.158,
-   "kotak": 63.4,
-   "upstox": 63.5,
-   "at": "09:40"
-  },
-  {
-   "contract": "KALYANKJIL26DECFUT",
-   "gap_pct": 0.147,
-   "kotak": 713.6,
-   "upstox": 712.55,
-   "at": "09:35"
   }
  ],
  "day": {
-  "rounds": 5,
-  "contract_quotes": 160,
+  "rounds": 6,
+  "contract_quotes": 192,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 25.0,
   "same_best_ask_pct": 28.1,
   "volume_ratio_median": 1.0,
-  "oi_same_pct": 93.8,
-  "upstox_minus_kotak_quote_time_s_median": -14.0
+  "oi_same_pct": 92.2,
+  "upstox_minus_kotak_quote_time_s_median": -12.25
  }
 }
