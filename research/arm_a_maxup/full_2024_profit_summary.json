@@ -1,0 +1,372 @@
+{
+  "2024": {
+    "baseline": {
+      "coverage": {
+        "entry budget or floor": 8,
+        "closed": 5,
+        "missing traded entry": 12,
+        "missing 15:20 decision": 5,
+        "missing entry session": 1,
+        "missing path": 3
+      },
+      "n": 34,
+      "closed": 5,
+      "signal_dates": 2,
+      "wins": 0,
+      "mean": -65.26169753844161,
+      "median": -64.13747547416612,
+      "net": -23374.98,
+      "mean2": -68.54798864111949,
+      "hits": {
+        "50": 0,
+        "100": 0,
+        "200": 0
+      },
+      "mean_peak": 33.88552396920939,
+      "median_peak": 33.633093525179845,
+      "candidates": 0
+    },
+    "target": {
+      "coverage": {
+        "entry budget or floor": 8,
+        "closed": 5,
+        "missing traded entry": 12,
+        "missing 15:20 decision": 5,
+        "missing entry session": 1,
+        "missing path": 3
+      },
+      "n": 34,
+      "closed": 5,
+      "signal_dates": 2,
+      "wins": 0,
+      "mean": -65.26169753844161,
+      "median": -64.13747547416612,
+      "net": -23374.98,
+      "mean2": -68.54798864111949,
+      "hits": {
+        "50": 0,
+        "100": 0,
+        "200": 0
+      },
+      "mean_peak": 33.88552396920939,
+      "median_peak": 33.633093525179845,
+      "candidates": 0,
+      "paired_n": 5,
+      "candidate_only": 0,
+      "paired_delta": 0.0,
+      "paired_delta2": 0.0,
+      "paired_baseline_mean": -65.26169753844161,
+      "paired_candidate_mean": -65.26169753844161
+    },
+    "trail": {
+      "coverage": {
+        "entry budget or floor": 8,
+        "closed": 5,
+        "missing traded entry": 12,
+        "missing 15:20 decision": 5,
+        "missing entry session": 1,
+        "missing path": 3
+      },
+      "n": 34,
+      "closed": 5,
+      "signal_dates": 2,
+      "wins": 0,
+      "mean": -65.26169753844161,
+      "median": -64.13747547416612,
+      "net": -23374.98,
+      "mean2": -68.54798864111949,
+      "hits": {
+        "50": 0,
+        "100": 0,
+        "200": 0
+      },
+      "mean_peak": 33.88552396920939,
+      "median_peak": 33.633093525179845,
+      "candidates": 0,
+      "paired_n": 5,
+      "candidate_only": 0,
+      "paired_delta": 0.0,
+      "paired_delta2": 0.0,
+      "paired_baseline_mean": -65.26169753844161,
+      "paired_candidate_mean": -65.26169753844161
+    }
+  },
+  "2025 Apr-Dec": {
+    "baseline": {
+      "coverage": {
+        "closed": 5,
+        "entry budget or floor": 19,
+        "missing 15:20 decision": 17,
+        "missing entry session": 5,
+        "missing traded entry": 23,
+        "missing path": 1,
+        "missing 15:21 execution": 2
+      },
+      "n": 72,
+      "closed": 5,
+      "signal_dates": 5,
+      "wins": 1,
+      "mean": -17.776181387906412,
+      "median": -67.89572522856437,
+      "net": -8310.189999999999,
+      "mean2": -21.14349711984315,
+      "hits": {
+        "50": 3,
+        "100": 2,
+        "200": 2
+      },
+      "mean_peak": 137.784963009038,
+      "median_peak": 82.82060785767236,
+      "candidates": 0
+    },
+    "target": {
+      "coverage": {
+        "closed": 12,
+        "entry budget or floor": 19,
+        "missing entry session": 5,
+        "missing traded entry": 23,
+        "missing 15:20 decision": 9,
+        "missing path": 1,
+        "missing 15:21 execution": 2,
+        "missing next candidate execution": 1
+      },
+      "n": 72,
+      "closed": 12,
+      "signal_dates": 9,
+      "wins": 10,
+      "mean": 28.657431434567254,
+      "median": 47.12095299222834,
+      "net": 14519.869999999999,
+      "mean2": 24.551330060096607,
+      "hits": {
+        "50": 10,
+        "100": 0,
+        "200": 0
+      },
+      "mean_peak": 49.40867156151989,
+      "median_peak": 53.91243898023114,
+      "candidates": 10,
+      "paired_n": 5,
+      "candidate_only": 7,
+      "paired_delta": 17.961227230552492,
+      "paired_delta2": 17.744469692967975,
+      "paired_baseline_mean": -17.776181387906412,
+      "paired_candidate_mean": 0.18504584264608326
+    },
+    "trail": {
+      "coverage": {
+        "closed": 12,
+        "entry budget or floor": 19,
+        "missing entry session": 5,
+        "missing traded entry": 23,
+        "missing 15:20 decision": 9,
+        "missing path": 1,
+        "missing 15:21 execution": 2,
+        "missing next candidate execution": 1
+      },
+      "n": 72,
+      "closed": 12,
+      "signal_dates": 10,
+      "wins": 10,
+      "mean": 35.13022959462523,
+      "median": 33.74852063025068,
+      "net": 16893.7,
+      "mean2": 30.94726723534598,
+      "hits": {
+        "50": 10,
+        "100": 5,
+        "200": 0
+      },
+      "mean_peak": 91.89911158831853,
+      "median_peak": 83.96022712392067,
+      "candidates": 10,
+      "paired_n": 5,
+      "candidate_only": 7,
+      "paired_delta": 29.280146678390548,
+      "paired_delta2": 28.926939056076055,
+      "paired_baseline_mean": -17.776181387906412,
+      "paired_candidate_mean": 11.503965290484137
+    }
+  },
+  "2025 Q1 reconstructed": {
+    "baseline": {
+      "coverage": {
+        "closed": 3,
+        "missing 15:20 decision": 7,
+        "missing traded entry": 9,
+        "missing entry session": 1,
+        "entry budget or floor": 9,
+        "missing path": 2
+      },
+      "n": 31,
+      "closed": 3,
+      "signal_dates": 3,
+      "wins": 0,
+      "mean": -57.5523695844277,
+      "median": -59.144750765803394,
+      "net": -10708.220000000001,
+      "mean2": -60.4114341383914,
+      "hits": {
+        "50": 2,
+        "100": 0,
+        "200": 0
+      },
+      "mean_peak": 54.89853055835744,
+      "median_peak": 63.35282651072125,
+      "candidates": 0
+    },
+    "target": {
+      "coverage": {
+        "closed": 6,
+        "missing 15:20 decision": 3,
+        "missing traded entry": 9,
+        "missing entry session": 1,
+        "entry budget or floor": 9,
+        "missing next candidate execution": 1,
+        "missing path": 2
+      },
+      "n": 31,
+      "closed": 6,
+      "signal_dates": 6,
+      "wins": 5,
+      "mean": 30.522540100666486,
+      "median": 48.66588884799411,
+      "net": 9890.4,
+      "mean2": 26.394466702829742,
+      "hits": {
+        "50": 5,
+        "100": 0,
+        "200": 0
+      },
+      "mean_peak": 47.729137380171295,
+      "median_peak": 52.46983105390185,
+      "candidates": 5,
+      "paired_n": 3,
+      "candidate_only": 3,
+      "paired_delta": 70.24326414326414,
+      "paired_delta2": 69.39583003091775,
+      "paired_baseline_mean": -57.5523695844277,
+      "paired_candidate_mean": 12.69089455883644
+    },
+    "trail": {
+      "coverage": {
+        "closed": 6,
+        "missing 15:20 decision": 3,
+        "missing traded entry": 9,
+        "missing entry session": 1,
+        "entry budget or floor": 9,
+        "missing next candidate execution": 1,
+        "missing path": 2
+      },
+      "n": 31,
+      "closed": 6,
+      "signal_dates": 6,
+      "wins": 5,
+      "mean": 13.703276707433536,
+      "median": 28.009259380334896,
+      "net": 4187.26,
+      "mean2": 9.79081527863233,
+      "hits": {
+        "50": 5,
+        "100": 0,
+        "200": 0
+      },
+      "mean_peak": 64.51094919542209,
+      "median_peak": 69.6957369268582,
+      "candidates": 5,
+      "paired_n": 3,
+      "candidate_only": 3,
+      "paired_delta": 56.93108769073681,
+      "paired_delta2": 56.244261651279196,
+      "paired_baseline_mean": -57.5523695844277,
+      "paired_candidate_mean": -0.6212818936908894
+    }
+  },
+  "2026": {
+    "baseline": {
+      "coverage": {
+        "missing traded entry": 34,
+        "missing 15:20 decision": 33,
+        "entry budget or floor": 27,
+        "closed": 11
+      },
+      "n": 105,
+      "closed": 11,
+      "signal_dates": 11,
+      "wins": 1,
+      "mean": -43.03781494156616,
+      "median": -56.02850986242334,
+      "net": -32028.379999999994,
+      "mean2": -46.196858616655355,
+      "hits": {
+        "50": 7,
+        "100": 7,
+        "200": 4
+      },
+      "mean_peak": 175.01117221961246,
+      "median_peak": 199.602187966186,
+      "candidates": 0
+    },
+    "target": {
+      "coverage": {
+        "missing traded entry": 34,
+        "closed": 26,
+        "entry budget or floor": 27,
+        "missing 15:20 decision": 18
+      },
+      "n": 105,
+      "closed": 26,
+      "signal_dates": 20,
+      "wins": 22,
+      "mean": 32.04554220269456,
+      "median": 47.39548110164017,
+      "net": 40794.8,
+      "mean2": 27.147380681668,
+      "hits": {
+        "50": 22,
+        "100": 0,
+        "200": 0
+      },
+      "mean_peak": 53.42915597907812,
+      "median_peak": 54.18586789554533,
+      "candidates": 22,
+      "paired_n": 11,
+      "candidate_only": 15,
+      "paired_delta": 50.800489275533344,
+      "paired_delta2": 49.85339434153539,
+      "paired_baseline_mean": -43.03781494156616,
+      "paired_candidate_mean": 7.762674333967177
+    },
+    "trail": {
+      "coverage": {
+        "missing traded entry": 34,
+        "closed": 24,
+        "entry budget or floor": 27,
+        "missing 15:20 decision": 18,
+        "missing next candidate execution": 2
+      },
+      "n": 105,
+      "closed": 24,
+      "signal_dates": 19,
+      "wins": 20,
+      "mean": 33.61559181800794,
+      "median": 32.48807626755142,
+      "net": 41836.54,
+      "mean2": 28.643329008113778,
+      "hits": {
+        "50": 20,
+        "100": 7,
+        "200": 2
+      },
+      "mean_peak": 93.49691896518159,
+      "median_peak": 75.45284734044436,
+      "candidates": 20,
+      "paired_n": 10,
+      "candidate_only": 14,
+      "paired_delta": 69.22164161736515,
+      "paired_delta2": 68.03854442134975,
+      "paired_baseline_mean": -51.22694211881903,
+      "paired_candidate_mean": 17.994699498546108
+    }
+  }
+}
