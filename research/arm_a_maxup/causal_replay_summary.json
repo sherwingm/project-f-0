@@ -1,0 +1,97 @@
+{
+  "2024": {
+    "coverage": {
+      "entry budget or floor": 8,
+      "closed": 5,
+      "missing traded entry": 12,
+      "missing 15:20 decision": 5,
+      "missing entry session": 1,
+      "missing path": 3
+    },
+    "closed": 5,
+    "signal_dates": 2,
+    "hits": {
+      "50": 0,
+      "100": 0,
+      "200": 0
+    },
+    "mean_peak": 33.88552396920939,
+    "median_peak": 33.633093525179845,
+    "wins": 0,
+    "mean_pct": -65.26169753844161,
+    "median_pct": -64.13747547416612,
+    "total_net": -23374.98,
+    "mean_double_cost": -68.54798864111949
+  },
+  "2025 Apr-Dec": {
+    "coverage": {
+      "closed": 5,
+      "entry budget or floor": 19,
+      "missing 15:20 decision": 17,
+      "missing entry session": 5,
+      "missing traded entry": 23,
+      "missing path": 1,
+      "missing 15:21 execution": 2
+    },
+    "closed": 5,
+    "signal_dates": 5,
+    "hits": {
+      "50": 3,
+      "100": 2,
+      "200": 2
+    },
+    "mean_peak": 137.784963009038,
+    "median_peak": 82.82060785767236,
+    "wins": 1,
+    "mean_pct": -17.776181387906412,
+    "median_pct": -67.89572522856437,
+    "total_net": -8310.189999999999,
+    "mean_double_cost": -21.14349711984315
+  },
+  "2025 Q1 reconstructed": {
+    "coverage": {
+      "closed": 3,
+      "missing 15:20 decision": 7,
+      "missing traded entry": 9,
+      "missing entry session": 1,
+      "entry budget or floor": 9,
+      "missing path": 2
+    },
+    "closed": 3,
+    "signal_dates": 3,
+    "hits": {
+      "50": 2,
+      "100": 0,
+      "200": 0
+    },
+    "mean_peak": 54.89853055835744,
+    "median_peak": 63.35282651072125,
+    "wins": 0,
+    "mean_pct": -57.5523695844277,
+    "median_pct": -59.144750765803394,
+    "total_net": -10708.220000000001,
+    "mean_double_cost": -60.4114341383914
+  },
+  "2026": {
+    "coverage": {
+      "missing traded entry": 34,
+      "missing 15:20 decision": 33,
+      "entry budget or floor": 27,
+      "closed": 11
+    },
+    "closed": 11,
+    "signal_dates": 11,
+    "hits": {
+      "50": 7,
+      "100": 7,
+      "200": 4
+    },
+    "mean_peak": 175.01117221961246,
+    "median_peak": 199.602187966186,
+    "wins": 1,
+    "mean_pct": -43.03781494156616,
+    "median_pct": -56.02850986242334,
+    "total_net": -32028.379999999994,
+    "mean_double_cost": -46.196858616655355
+  }
+}

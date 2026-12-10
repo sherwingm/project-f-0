@@ -1,0 +1,216 @@
+{
+  "2024": {
+    "coverage": {
+      "measured": 5
+    },
+    "methods": {
+      "above_vwap": {
+        "yes_hits": 0,
+        "yes_n": 0,
+        "no_hits": 0,
+        "no_n": 5,
+        "p": null
+      },
+      "above_twap": {
+        "yes_hits": 0,
+        "yes_n": 0,
+        "no_hits": 0,
+        "no_n": 5,
+        "p": null
+      },
+      "positive_autocorr": {
+        "yes_hits": 0,
+        "yes_n": 3,
+        "no_hits": 0,
+        "no_n": 2,
+        "p": 1.0,
+        "holm_p": 1
+      },
+      "low_volatility": {
+        "yes_hits": 0,
+        "yes_n": 2,
+        "no_hits": 0,
+        "no_n": 3,
+        "p": 1.0,
+        "holm_p": 1
+      },
+      "delta_ge_030": {
+        "yes_hits": 0,
+        "yes_n": 2,
+        "no_hits": 0,
+        "no_n": 3,
+        "p": 1.0,
+        "holm_p": 1
+      },
+      "iv_le_100": {
+        "yes_hits": 0,
+        "yes_n": 5,
+        "no_hits": 0,
+        "no_n": 0,
+        "p": null
+      }
+    }
+  },
+  "2025 Apr-Dec": {
+    "coverage": {
+      "measured": 5
+    },
+    "methods": {
+      "above_vwap": {
+        "yes_hits": 1,
+        "yes_n": 1,
+        "no_hits": 2,
+        "no_n": 4,
+        "p": 1.0,
+        "holm_p": 1
+      },
+      "above_twap": {
+        "yes_hits": 2,
+        "yes_n": 2,
+        "no_hits": 1,
+        "no_n": 3,
+        "p": 0.4000000000000001,
+        "holm_p": 1
+      },
+      "positive_autocorr": {
+        "yes_hits": 2,
+        "yes_n": 3,
+        "no_hits": 1,
+        "no_n": 2,
+        "p": 1.0,
+        "holm_p": 1
+      },
+      "low_volatility": {
+        "yes_hits": 1,
+        "yes_n": 3,
+        "no_hits": 2,
+        "no_n": 2,
+        "p": 0.4000000000000001,
+        "holm_p": 1
+      },
+      "delta_ge_030": {
+        "yes_hits": 0,
+        "yes_n": 0,
+        "no_hits": 3,
+        "no_n": 5,
+        "p": null
+      },
+      "iv_le_100": {
+        "yes_hits": 3,
+        "yes_n": 5,
+        "no_hits": 0,
+        "no_n": 0,
+        "p": null
+      }
+    }
+  },
+  "2025 Q1 reconstructed": {
+    "coverage": {
+      "measured": 2,
+      "missing or already hit before checkpoint": 1
+    },
+    "methods": {
+      "above_vwap": {
+        "yes_hits": 1,
+        "yes_n": 1,
+        "no_hits": 1,
+        "no_n": 1,
+        "p": 1.0,
+        "holm_p": 1
+      },
+      "above_twap": {
+        "yes_hits": 1,
+        "yes_n": 1,
+        "no_hits": 1,
+        "no_n": 1,
+        "p": 1.0,
+        "holm_p": 1
+      },
+      "positive_autocorr": {
+        "yes_hits": 1,
+        "yes_n": 1,
+        "no_hits": 1,
+        "no_n": 1,
+        "p": 1.0,
+        "holm_p": 1
+      },
+      "low_volatility": {
+        "yes_hits": 1,
+        "yes_n": 1,
+        "no_hits": 1,
+        "no_n": 1,
+        "p": 1.0,
+        "holm_p": 1
+      },
+      "delta_ge_030": {
+        "yes_hits": 2,
+        "yes_n": 2,
+        "no_hits": 0,
+        "no_n": 0,
+        "p": null
+      },
+      "iv_le_100": {
+        "yes_hits": 2,
+        "yes_n": 2,
+        "no_hits": 0,
+        "no_n": 0,
+        "p": null
+      }
+    }
+  },
+  "2026": {
+    "coverage": {
+      "measured": 10,
+      "missing or already hit before checkpoint": 1
+    },
+    "methods": {
+      "above_vwap": {
+        "yes_hits": 3,
+        "yes_n": 6,
+        "no_hits": 3,
+        "no_n": 4,
+        "p": 0.5714285714285714,
+        "holm_p": 1
+      },
+      "above_twap": {
+        "yes_hits": 3,
+        "yes_n": 6,
+        "no_hits": 3,
+        "no_n": 4,
+        "p": 0.5714285714285714,
+        "holm_p": 1
+      },
+      "positive_autocorr": {
+        "yes_hits": 1,
+        "yes_n": 4,
+        "no_hits": 5,
+        "no_n": 6,
+        "p": 0.19047619047619047,
+        "holm_p": 0.7619047619047619
+      },
+      "low_volatility": {
+        "yes_hits": 6,
+        "yes_n": 8,
+        "no_hits": 0,
+        "no_n": 2,
+        "p": 0.13333333333333333,
+        "holm_p": 0.6666666666666666
+      },
+      "delta_ge_030": {
+        "yes_hits": 1,
+        "yes_n": 2,
+        "no_hits": 5,
+        "no_n": 8,
+        "p": 1.0,
+        "holm_p": 1
+      },
+      "iv_le_100": {
+        "yes_hits": 6,
+        "yes_n": 10,
+        "no_hits": 0,
+        "no_n": 0,
+        "p": null
+      }
+    }
+  }
+}
