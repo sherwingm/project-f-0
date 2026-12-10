@@ -378,6 +378,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 93.8,
    "upstox_minus_kotak_quote_time_s_median": -32.0
+  },
+  {
+   "at": "11:35:10",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.49,
+   "same_best_bid_pct": 62.5,
+   "same_best_ask_pct": 46.9,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.9,
+   "upstox_minus_kotak_quote_time_s_median": -37.0
   }
  ],
  "top_gaps": [
@@ -487,6 +501,13 @@
    "at": "10:40"
   },
   {
+   "contract": "MCX26DEC4100PE",
+   "gap_pct": 0.49,
+   "kotak": 142.95,
+   "upstox": 143.65,
+   "at": "11:35"
+  },
+  {
    "contract": "M&M26DEC3400PE",
    "gap_pct": 0.479,
    "kotak": 62.6,
@@ -513,23 +534,16 @@
    "kotak": 43.2,
    "upstox": 43.0,
    "at": "09:20"
-  },
-  {
-   "contract": "KOTAKBANK26DEC515CE",
-   "gap_pct": 0.439,
-   "kotak": 11.4,
-   "upstox": 11.45,
-   "at": "09:35"
   }
  ],
  "day": {
-  "rounds": 27,
-  "contract_quotes": 864,
+  "rounds": 28,
+  "contract_quotes": 896,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 37.5,
   "same_best_ask_pct": 43.8,
   "volume_ratio_median": 1.0,
-  "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -26.0
+  "oi_same_pct": 98.45,
+  "upstox_minus_kotak_quote_time_s_median": -26.5
  }
 }
