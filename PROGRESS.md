@@ -1266,3 +1266,6 @@ Year-1 audit and grid; gate chosen S_iv14 (IV-14 sizing) failed Year 2 (Sharpe 1
 
 ## 2026-12-10: Arm A profit capture (E-20261210-A50M, E-20261210-A50B)
 Next-minute +50% and armed 20% trail research completed; low coverage and short local bid history prevent validation. No live changes. See research/arm_a_maxup/MINUTE_PROFIT_CAPTURE_RESULT.md.
+
+## 2026-12-10: expanded Arm A profit capture from 2024 (E-20261210-A50ALL)
+Replayed 242 selected paths independently under baseline, target and trail; 13 timing tests passed. Unknown baseline outcomes are not treated as unchanged. No live change. See research/arm_a_maxup/FULL_2024_PROFIT_RESULT.md.

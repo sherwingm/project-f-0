@@ -529,3 +529,6 @@ Pre-entry conditions (direction, VIX, GIFT overnight, global markets, breadth, F
 
 ### 10 Dec 2026 — Arm A +50% profit capture
 Minute-close target and armed 20% trail improved selected historical paths but failed the 20-date validation gate; local paper bids were mixed, with large upside sacrificed on a manual exit. Research only; no rule changes. See research/arm_a_maxup/MINUTE_PROFIT_CAPTURE_RESULT.md.
+
+### 10 Dec 2026 — Arm A expanded 2024–26 profit replay
+Expanded independent-path target replay yields 49 selected target closures but only 24 comparable baseline/target closures; 2024 had five with no target. The selection is highly censored and no live rule is validated. See research/arm_a_maxup/FULL_2024_PROFIT_RESULT.md.
