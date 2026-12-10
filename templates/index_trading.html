@@ -142,6 +142,38 @@ code { font-family:"JetBrains Mono",monospace; font-size:12px; }
       `<tr><td>${esc(t.pod.split(" ")[0])} · ${esc(b.band)}</td><td>${num(b.n)}</td><td>${b.up100 == null ? "—" : pc(b.up100 * 100, 0)}</td><td>${sg(b.mean)}</td><td>${sg(b.median)}</td><td>${sg(b.booked)}</td></tr>`).join("")).join("")}</tbody></table></div>`;
   }
 
+  function openPositionsSection() {
+    let h = `<h2>All open positions <small>index strategies · paper</small></h2>`;
+    if (!D.loaded) return h + `<p class="empty">Loading open positions…</p>`;
+    const sources = [
+      { key: "g1", name: "G1 / G1-F", index: "NIFTY", side: "PE" },
+      { key: "g1c", name: "G1-C", index: "NIFTY", side: "CE" },
+      { key: "xp", name: "XP", index: "NIFTY", side: "CE + PE" },
+      { key: "nt", name: "Near Tighty · NIFTY", index: "NIFTY", side: "PE" },
+      { key: "nts", name: "Near Tighty · SENSEX", index: "SENSEX", side: "PE" },
+    ];
+    const unavailable = [], rows = [];
+    const money = value => value == null ? "—" : `₹${num(value, 2)}`;
+    for (const source of sources) {
+      const data = D[source.key];
+      if (!data || data.error) { unavailable.push(source.name); continue; }
+      const o = data.open;
+      if (!o) continue;
+      let name = source.name, paid = o.paid;
+      if (source.key === "g1" && o.g1f_skip) name = "G1 · G1-F skipped";
+      if (source.key === "xp") {
+        paid = o.paid_sum;
+        if (o.target) name = "XP · shadow hold";
+      }
+      const pnl = o.unrealised_rs;
+      rows.push(`<tr><td><b>${esc(name)}</b></td><td>${esc(source.index)} ${day(o.expiry)} ${num(o.strike)} ${esc(source.side)} × ${num(o.qty)}</td><td>${hm(o.bought_at)}</td><td>${money(paid)}</td><td>${money(o.mark)}</td><td>${money(o.max_bid)}</td><td class="${pnl == null ? "flat" : pnl < 0 ? "down" : "up"}">${money(pnl)}</td></tr>`);
+    }
+    if (rows.length) h += `<div class="tw"><table><thead><tr><th>Strategy</th><th>Position</th><th>Bought</th><th>Paid</th><th>Bid now</th><th>Best bid</th><th>Unrealised</th></tr></thead><tbody>${rows.join("")}</tbody></table></div>`;
+    else h += `<p class="empty">${unavailable.length ? "No open positions reported by the available strategies." : "No open index positions."}</p>`;
+    if (unavailable.length) h += `<p class="note">Position data unavailable: ${unavailable.map(esc).join(", ")}.</p>`;
+    return h;
+  }
+
   function g1Section() {
     const g = D.g1;
     let h = `<h2>G1-F (main) · NIFTY downside ORB put, held overnight <small>G1 = same trade without the skip filters · paper · rules: ${esc((g || {}).page || "strategies/S3_G1_put_overnight.md")}</small></h2>`;
@@ -227,6 +259,7 @@ code { font-family:"JetBrains Mono",monospace; font-size:12px; }
     let h = `<h1>Index options · data</h1>
       <p class="lead">Minute and daily data for NIFTY, SENSEX and BANKNIFTY options, index spot and India VIX, and the index pods' paper trades. Main: <b>G1-F</b>, the NIFTY downside opening-range put held overnight with three skip filters (G1 is the same trade without them, kept as the baseline). Also: <b>XP</b>, a forward log of the NIFTY expiry-day straddle, and <b>Near Tighty</b> (NIFTY and SENSEX), the same downside put traded only 1-3 sessions before expiry.</p>
       <div class="banner"><b>Paper only.</b> G1 and Near Tighty trade on the live bid / ask, each in its own paper ledger; no real order is sent, and the S1 account is separate. Large data files live on the repository's <code>index-data</code> branch.</div>`;
+    h += openPositionsSection();
     h += g1Section();
     h += g1cSection();
     h += xpSection();
@@ -254,7 +287,7 @@ code { font-family:"JetBrains Mono",monospace; font-size:12px; }
   render();
   const load = () => Promise.all([get("/api/index/status"), get("/api/index/g1"), get("/api/index/xp"), get("/api/index/nt"), get("/api/index/nt_sensex"), get("/api/index/g1c")])
     .then(([s, g, x, n, ns, gc]) => { D = { loaded: true, status: s, g1: g, xp: x, nt: n, nts: ns, g1c: gc }; render(); });
-  load(); setInterval(() => { if (!document.hidden) Promise.all([get("/api/index/g1"), get("/api/index/xp"), get("/api/index/nt"), get("/api/index/nt_sensex"), get("/api/index/g1c")]).then(([g, x, n, ns, gc]) => { if (g) D.g1 = g; if (x) D.xp = x; if (n) D.nt = n; if (ns) D.nts = ns; if (gc) D.g1c = gc; render(); }); }, 15000);
+  load(); setInterval(() => { if (!document.hidden) Promise.all([get("/api/index/g1"), get("/api/index/xp"), get("/api/index/nt"), get("/api/index/nt_sensex"), get("/api/index/g1c")]).then(([g, x, n, ns, gc]) => { D.g1 = g; D.xp = x; D.nt = n; D.nts = ns; D.g1c = gc; render(); }); }, 15000);
 })();
 </script>
 </body>
