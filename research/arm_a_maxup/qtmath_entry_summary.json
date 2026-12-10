@@ -1,0 +1,104 @@
+{
+  "2024": {
+    "coverage": {
+      "measured": 10,
+      "missing traded 09:47": 2,
+      "baseline exited entry day": 1
+    },
+    "all": {
+      "n": 10,
+      "wins": 0,
+      "mean": -57.312668103038675,
+      "median": -55.80485246483116,
+      "net": -39014.03,
+      "mean_2x": -60.95283164667627,
+      "zero_exit_volume": 2
+    },
+    "above": {
+      "n": 1,
+      "wins": 0,
+      "mean": -69.71639756010046,
+      "median": -69.71639756010046,
+      "net": -4857.49,
+      "mean_2x": -73.17890204520991,
+      "zero_exit_volume": 0
+    }
+  },
+  "2025 Q1 reconstructed": {
+    "coverage": {
+      "measured": 4,
+      "outside budget or below price floor": 1,
+      "missing traded 09:47": 2
+    },
+    "all": {
+      "n": 4,
+      "wins": 0,
+      "mean": -54.837698801753014,
+      "median": -62.14430665897051,
+      "net": -14958.45,
+      "mean_2x": -57.6092794931613,
+      "zero_exit_volume": 0
+    },
+    "above": {
+      "n": 3,
+      "wins": 0,
+      "mean": -54.29162873052375,
+      "median": -67.81270430250021,
+      "net": -10706.52,
+      "mean_2x": -57.24799167354265,
+      "zero_exit_volume": 0
+    }
+  },
+  "2025 Apr-Dec": {
+    "coverage": {
+      "measured": 21,
+      "outside budget or below price floor": 8,
+      "baseline exited entry day": 3,
+      "missing traded 09:47": 4
+    },
+    "all": {
+      "n": 21,
+      "wins": 5,
+      "mean": -22.44640330786445,
+      "median": -53.43267973856209,
+      "net": -35266.92,
+      "mean_2x": -25.76295604438863,
+      "zero_exit_volume": 5
+    },
+    "above": {
+      "n": 7,
+      "wins": 2,
+      "mean": -39.229981379742085,
+      "median": -62.17745771227601,
+      "net": -17825.120000000003,
+      "mean_2x": -42.283045806940244,
+      "zero_exit_volume": 3
+    }
+  },
+  "2026": {
+    "coverage": {
+      "measured": 31,
+      "outside budget or below price floor": 9,
+      "baseline exited entry day": 3,
+      "missing traded 09:47": 5
+    },
+    "all": {
+      "n": 31,
+      "wins": 6,
+      "mean": 32.087783446806625,
+      "median": -52.0753164556962,
+      "net": 75020.52000000002,
+      "mean_2x": 27.558965516884168,
+      "zero_exit_volume": 13
+    },
+    "above": {
+      "n": 11,
+      "wins": 3,
+      "mean": 113.49151093364135,
+      "median": -55.15511221945137,
+      "net": 90441.04000000001,
+      "mean_2x": 107.20353599287132,
+      "zero_exit_volume": 6
+    }
+  }
+}
