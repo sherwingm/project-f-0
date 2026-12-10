@@ -686,6 +686,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.9,
    "upstox_minus_kotak_quote_time_s_median": -118.5
+  },
+  {
+   "at": "13:25:14",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.578,
+   "same_best_bid_pct": 40.6,
+   "same_best_ask_pct": 40.6,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -35.0
   }
  ],
  "top_gaps": [
@@ -809,6 +823,13 @@
    "at": "09:20"
   },
   {
+   "contract": "MPHASIS26DEC2450CE",
+   "gap_pct": 0.578,
+   "kotak": 69.2,
+   "upstox": 68.8,
+   "at": "13:25"
+  },
+  {
    "contract": "ATHERENERG26DEC2040CE",
    "gap_pct": 0.57,
    "kotak": 87.65,
@@ -821,23 +842,16 @@
    "kotak": 142.95,
    "upstox": 143.65,
    "at": "11:35"
-  },
-  {
-   "contract": "M&M26DEC3400PE",
-   "gap_pct": 0.479,
-   "kotak": 62.6,
-   "upstox": 62.3,
-   "at": "11:30"
   }
  ],
  "day": {
-  "rounds": 49,
-  "contract_quotes": 1568,
+  "rounds": 50,
+  "contract_quotes": 1600,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 50.0,
-  "same_best_ask_pct": 50.0,
+  "same_best_bid_pct": 48.45,
+  "same_best_ask_pct": 48.45,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -33.5
+  "upstox_minus_kotak_quote_time_s_median": -34.25
  }
 }
