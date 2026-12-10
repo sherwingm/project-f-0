@@ -238,6 +238,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -24.0
+  },
+  {
+   "at": "10:45:07",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.433,
+   "same_best_bid_pct": 75.0,
+   "same_best_ask_pct": 65.6,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -27.0
   }
  ],
  "top_gaps": [
@@ -375,21 +389,21 @@
    "at": "09:35"
   },
   {
-   "contract": "SBIN26DEC1140CE",
-   "gap_pct": 0.4,
-   "kotak": 25.0,
-   "upstox": 24.9,
-   "at": "10:10"
+   "contract": "BDL26DEC1140CE",
+   "gap_pct": 0.433,
+   "kotak": 46.2,
+   "upstox": 46.0,
+   "at": "10:45"
   }
  ],
  "day": {
-  "rounds": 17,
-  "contract_quotes": 544,
+  "rounds": 18,
+  "contract_quotes": 576,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 31.2,
   "same_best_ask_pct": 37.5,
   "volume_ratio_median": 1.0,
-  "oi_same_pct": 96.9,
-  "upstox_minus_kotak_quote_time_s_median": -21.5
+  "oi_same_pct": 98.45,
+  "upstox_minus_kotak_quote_time_s_median": -22.75
  }
 }
