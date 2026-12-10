@@ -28,6 +28,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.9,
    "upstox_minus_kotak_quote_time_s_median": -14.0
+  },
+  {
+   "at": "09:30:02",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.228,
+   "same_best_bid_pct": 25.0,
+   "same_best_ask_pct": 28.1,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -14.5
   }
  ],
  "top_gaps": [
@@ -51,6 +65,13 @@
    "kotak": 64.65,
    "upstox": 63.3,
    "at": "09:20"
+  },
+  {
+   "contract": "ENRIN26DEC3500CE",
+   "gap_pct": 1.228,
+   "kotak": 105.85,
+   "upstox": 107.15,
+   "at": "09:30"
   },
   {
    "contract": "HAVELLS26DEC1120CE",
@@ -95,11 +116,25 @@
    "at": "09:25"
   },
   {
+   "contract": "IOC26DEC148PE",
+   "gap_pct": 0.362,
+   "kotak": 2.76,
+   "upstox": 2.75,
+   "at": "09:30"
+  },
+  {
    "contract": "ENRIN26DEC3500CE",
    "gap_pct": 0.222,
    "kotak": 112.4,
    "upstox": 112.15,
    "at": "09:20"
+  },
+  {
+   "contract": "INDIGO26DEC5700CE",
+   "gap_pct": 0.181,
+   "kotak": 138.4,
+   "upstox": 138.65,
+   "at": "09:30"
   },
   {
    "contract": "ICICIBANK26DEC1670CE",
@@ -123,6 +158,20 @@
    "at": "09:20"
   },
   {
+   "contract": "INFY26DECFUT",
+   "gap_pct": 0.04,
+   "kotak": 1236.4,
+   "upstox": 1236.9,
+   "at": "09:30"
+  },
+  {
+   "contract": "INDIGO26DECFUT",
+   "gap_pct": 0.035,
+   "kotak": 5711.5,
+   "upstox": 5713.5,
+   "at": "09:30"
+  },
+  {
    "contract": "ICICIGI26DECFUT",
    "gap_pct": 0.03,
    "kotak": 1676.1,
@@ -135,51 +184,16 @@
    "kotak": 5546.0,
    "upstox": 5547.0,
    "at": "09:20"
-  },
-  {
-   "contract": "HDFCLIFE26DECFUT",
-   "gap_pct": 0.017,
-   "kotak": 587.85,
-   "upstox": 587.95,
-   "at": "09:20"
-  },
-  {
-   "contract": "ENRIN26DEC3600CE",
-   "gap_pct": 0.0,
-   "kotak": 78.8,
-   "upstox": 78.8,
-   "at": "09:20"
-  },
-  {
-   "contract": "GRASIM26DECFUT",
-   "gap_pct": 0.0,
-   "kotak": 3201.7,
-   "upstox": 3201.7,
-   "at": "09:20"
-  },
-  {
-   "contract": "GVT&D26DEC4400CE",
-   "gap_pct": 0.0,
-   "kotak": 184.55,
-   "upstox": 184.55,
-   "at": "09:20"
-  },
-  {
-   "contract": "HAVELLS26DEC1120PE",
-   "gap_pct": 0.0,
-   "kotak": 27.0,
-   "upstox": 27.0,
-   "at": "09:20"
   }
  ],
  "day": {
-  "rounds": 2,
-  "contract_quotes": 64,
+  "rounds": 3,
+  "contract_quotes": 96,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 23.45,
-  "same_best_ask_pct": 31.25,
+  "same_best_bid_pct": 25.0,
+  "same_best_ask_pct": 28.1,
   "volume_ratio_median": 1.0,
-  "oi_same_pct": 93.75,
-  "upstox_minus_kotak_quote_time_s_median": -6.5
+  "oi_same_pct": 96.9,
+  "upstox_minus_kotak_quote_time_s_median": -14.0
  }
 }
