@@ -966,6 +966,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -29.0
+  },
+  {
+   "at": "15:05:18",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.318,
+   "same_best_bid_pct": 53.1,
+   "same_best_ask_pct": 50.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.9,
+   "upstox_minus_kotak_quote_time_s_median": -36.5
   }
  ],
  "top_gaps": [
@@ -1031,6 +1045,13 @@
    "kotak": 68.35,
    "upstox": 69.3,
    "at": "09:45"
+  },
+  {
+   "contract": "KFINTECH26DEC980CE",
+   "gap_pct": 1.318,
+   "kotak": 30.35,
+   "upstox": 29.95,
+   "at": "15:05"
   },
   {
    "contract": "ENRIN26DEC3500CE",
@@ -1101,18 +1122,11 @@
    "kotak": 69.2,
    "upstox": 68.8,
    "at": "13:25"
-  },
-  {
-   "contract": "ATHERENERG26DEC2040CE",
-   "gap_pct": 0.57,
-   "kotak": 87.65,
-   "upstox": 88.15,
-   "at": "10:40"
   }
  ],
  "day": {
-  "rounds": 69,
-  "contract_quotes": 2208,
+  "rounds": 70,
+  "contract_quotes": 2240,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 50.0,
   "same_best_ask_pct": 53.1,
