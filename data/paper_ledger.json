@@ -1,285 +1,8 @@
 {
  "epoch": "2026-10-14 S1 rules",
  "capital": 500000.0,
- "cash": 1349449.6900000009,
- "positions": [
-  {
-   "id": "P-1795751126080-6",
-   "symbol": "ENRIN",
-   "instrument": "CE",
-   "expiry": "2026-12-29",
-   "strike": 3600.0,
-   "tradingsymbol": "ENRIN26DEC3600CE",
-   "lot_size": 175,
-   "side": "BUY",
-   "lots": 1,
-   "qty": 175,
-   "entry": {
-    "price": 33.1,
-    "levels": [],
-    "class": "rule",
-    "mode": "rule_open",
-    "mid": null,
-    "slippage_vs_mid": null,
-    "overflow_qty": 0
-   },
-   "entry_charges": {
-    "instrument": "CE",
-    "side": "BUY",
-    "qty": 175,
-    "price": 33.1,
-    "value": 5792.5,
-    "brokerage": 20.0,
-    "stt": 0.0,
-    "exchange": 2.06,
-    "sebi": 0.01,
-    "stamp": 0.17,
-    "gst": 3.97,
-    "total": 26.21
-   },
-   "entry_charges_open": 26.21,
-   "stop": null,
-   "max_loss_at_entry": 5818.71,
-   "margin": 0.0,
-   "opened_at": "2026-11-27T09:15:26+05:30",
-   "t2_date": "2026-12-24",
-   "stop_triggered_at": null,
-   "mark": {
-    "price": 62.65,
-    "bid": 62.65,
-    "ask": 62.8,
-    "ltp": 61.8,
-    "at": "2026-12-10T15:19:50+05:30",
-    "stale": false
-   },
-   "unrealised_gross": 5171.25,
-   "exit_charges_est": 44.66,
-   "unrealised": 5100.38,
-   "liquidation_value": 10919.09,
-   "rule": {
-    "entry_mode": "open",
-    "arms": [
-     "A"
-    ],
-    "signal_date": "2026-11-26",
-    "beat": 2.56,
-    "move": 2.96,
-    "best": 89.0,
-    "stall": 4,
-    "checked": "2026-12-09",
-    "last_close": 55.8
-   },
-   "entry_quote": {
-    "bid": 29.15,
-    "bid_qty": 1050,
-    "ask": 33.1,
-    "ask_qty": 175,
-    "ltp": 29.7,
-    "spread_pct": 12.69,
-    "spot": 3085.0,
-    "volume": 525,
-    "oi": 61075,
-    "source": "upstox_stream",
-    "day_open": 30.0,
-    "todays_book": true,
-    "ltt": "2026-11-27 09:15:25",
-    "at": "2026-11-27T09:15:26+05:30",
-    "ltt_age_s": 1.1,
-    "stale_ltt": false,
-    "stale_ltt_reason": null
-   },
-   "peak": {
-    "price": 119.1,
-    "at": "2026-12-03T09:40:58+05:30"
-   },
-   "trough": {
-    "price": 22.0,
-    "at": "2026-11-27T09:20:24+05:30"
-   },
-   "order": {
-    "decision_price": 33.15,
-    "limit": 34.15,
-    "tick": 0.05,
-    "placed_at": "2026-11-27T09:15:16+05:30",
-    "filled_at": "2026-11-27T09:15:26+05:30",
-    "wait_s": 10.0,
-    "tries": 10,
-    "levels": [
-     {
-      "price": 33.1,
-      "qty": 175
-     }
-    ],
-    "old_price": null
-   },
-   "held_bid": {
-    "first": {
-     "price": 29.15,
-     "at": "2026-11-27T09:15:32+05:30",
-     "qty": 1050
-    },
-    "peak": {
-     "price": 118.05,
-     "at": "2026-12-03T09:40:58+05:30",
-     "qty": 350
-    },
-    "low": {
-     "price": 21.95,
-     "at": "2026-11-27T09:20:40+05:30",
-     "qty": 175
-    },
-    "last": {
-     "price": 62.65,
-     "at": "2026-12-10T15:19:50+05:30",
-     "qty": 175
-    },
-    "n": 61221,
-    "missing": 0,
-    "sources": [
-     "live best bid (feed poll)"
-    ],
-    "max_gap_s": 236842.7
-   }
-  },
-  {
-   "id": "P-1795773009603-9",
-   "symbol": "ENRIN",
-   "instrument": "CE",
-   "expiry": "2026-12-29",
-   "strike": 3500.0,
-   "tradingsymbol": "ENRIN26DEC3500CE",
-   "lot_size": 175,
-   "side": "BUY",
-   "lots": 1,
-   "qty": 175,
-   "entry": {
-    "price": 44.95,
-    "levels": [],
-    "class": "rule",
-    "mode": "rule_close",
-    "mid": null,
-    "slippage_vs_mid": null,
-    "overflow_qty": 0
-   },
-   "entry_charges": {
-    "instrument": "CE",
-    "side": "BUY",
-    "qty": 175,
-    "price": 44.95,
-    "value": 7866.25,
-    "brokerage": 20.0,
-    "stt": 0.0,
-    "exchange": 2.79,
-    "sebi": 0.01,
-    "stamp": 0.24,
-    "gst": 4.1,
-    "total": 27.14
-   },
-   "entry_charges_open": 27.14,
-   "stop": null,
-   "max_loss_at_entry": 7893.39,
-   "margin": 0.0,
-   "opened_at": "2026-11-27T15:20:09+05:30",
-   "t2_date": "2026-12-24",
-   "stop_triggered_at": null,
-   "mark": {
-    "price": 92.7,
-    "bid": 92.7,
-    "ask": 93.65,
-    "ltp": 93.4,
-    "at": "2026-12-10T15:19:50+05:30",
-    "stale": false
-   },
-   "unrealised_gross": 8356.25,
-   "exit_charges_est": 54.75,
-   "unrealised": 8274.36,
-   "liquidation_value": 16167.75,
-   "rule": {
-    "entry_mode": "close",
-    "arms": [
-     "A"
-    ],
-    "signal_date": "2026-11-26",
-    "beat": 2.56,
-    "move": 2.96,
-    "best": 123.0,
-    "stall": 4,
-    "checked": "2026-12-09",
-    "last_close": 81.5
-   },
-   "entry_quote": {
-    "bid": 44.4,
-    "bid_qty": 175,
-    "ask": 44.95,
-    "ask_qty": 175,
-    "ltp": 44.8,
-    "spread_pct": 1.23,
-    "spot": 3130.0,
-    "volume": 246050,
-    "oi": 62825,
-    "source": "upstox_stream",
-    "day_open": 42.85,
-    "todays_book": true,
-    "ltt": "2026-11-27 15:19:52",
-    "at": "2026-11-27T15:20:09+05:30",
-    "ltt_age_s": 17.6,
-    "stale_ltt": false,
-    "stale_ltt_reason": null
-   },
-   "peak": {
-    "price": 159.65,
-    "at": "2026-12-03T09:41:03+05:30"
-   },
-   "trough": {
-    "price": 42.7,
-    "at": "2026-11-27T15:28:59+05:30"
-   },
-   "order": {
-    "decision_price": 44.95,
-    "limit": 46.3,
-    "tick": 0.05,
-    "placed_at": "2026-11-27T15:20:08+05:30",
-    "filled_at": "2026-11-27T15:20:09+05:30",
-    "wait_s": 1.2,
-    "tries": 1,
-    "levels": [
-     {
-      "price": 44.95,
-      "qty": 175
-     }
-    ],
-    "old_price": 44.58
-   },
-   "held_bid": {
-    "first": {
-     "price": 44.4,
-     "at": "2026-11-27T15:20:23+05:30",
-     "qty": 175
-    },
-    "peak": {
-     "price": 159.25,
-     "at": "2026-12-03T09:40:58+05:30",
-     "qty": 175
-    },
-    "low": {
-     "price": 38.15,
-     "at": "2026-12-09T09:15:04+05:30",
-     "qty": 525
-    },
-    "last": {
-     "price": 92.7,
-     "at": "2026-12-10T15:19:50+05:30",
-     "qty": 175
-    },
-    "n": 59868,
-    "missing": 0,
-    "sources": [
-     "live best bid (feed poll)"
-    ],
-    "max_gap_s": 236842.7
-   }
-  }
- ],
+ "cash": 1376693.720000001,
+ "positions": [],
  "closed": [
   {
    "id": "P-1792057635506-3",
@@ -35847,7 +35570,7 @@
     },
     "last": {
      "price": 5.45,
-     "at": "2026-12-10T15:19:50+05:30"
+     "at": "2026-12-10T15:20:01+05:30"
     },
     "peak_bid": {
      "price": 37.25,
@@ -35987,6 +35710,438 @@
     "entry": 29.9,
     "exit": 33.75,
     "net": 612.83,
+    "basis": "the decision ask and bid, filled at once (paper before 2026-10-26)"
+   },
+   "fill_cost_rs": 0.0
+  },
+  {
+   "id": "P-1795751126080-6",
+   "symbol": "ENRIN",
+   "instrument": "CE",
+   "expiry": "2026-12-29",
+   "strike": 3600.0,
+   "tradingsymbol": "ENRIN26DEC3600CE",
+   "lot_size": 175,
+   "side": "BUY",
+   "stop": null,
+   "opened_at": "2026-11-27T09:15:26+05:30",
+   "t2_date": "2026-12-24",
+   "lots": 1,
+   "qty": 175,
+   "entry": {
+    "price": 33.1,
+    "levels": [],
+    "class": "rule",
+    "mode": "rule_open",
+    "mid": null,
+    "slippage_vs_mid": null,
+    "overflow_qty": 0
+   },
+   "entry_charges": 26.21,
+   "exit": {
+    "price": 62.7,
+    "levels": [
+     {
+      "price": 62.7,
+      "qty": 175
+     }
+    ],
+    "class": "rule",
+    "mode": "rule_decay",
+    "mid": null,
+    "slippage_vs_mid": null,
+    "overflow_qty": 0
+   },
+   "exit_charges": {
+    "instrument": "CE",
+    "side": "SELL",
+    "qty": 175,
+    "price": 62.7,
+    "value": 10972.5,
+    "brokerage": 20.0,
+    "stt": 16.46,
+    "exchange": 3.9,
+    "sebi": 0.01,
+    "stamp": 0.0,
+    "gst": 4.3,
+    "total": 44.67
+   },
+   "gross_pnl": 5180.0,
+   "charges_total": 70.88,
+   "net_pnl": 5109.12,
+   "reason": "rule_decay",
+   "closed_at": "2026-12-10T15:20:01+05:30",
+   "capital_committed": 5792.5,
+   "return_pct": 88.2,
+   "max_loss_at_entry": 5818.71,
+   "r_multiple": 0.878,
+   "held_peak": {
+    "price": 119.1,
+    "at": "2026-12-03T09:40:58+05:30"
+   },
+   "held_trough": {
+    "price": 22.0,
+    "at": "2026-11-27T09:20:24+05:30"
+   },
+   "held_bid": {
+    "first": {
+     "price": 29.15,
+     "at": "2026-11-27T09:15:32+05:30",
+     "qty": 1050
+    },
+    "peak": {
+     "price": 118.05,
+     "at": "2026-12-03T09:40:58+05:30",
+     "qty": 350
+    },
+    "low": {
+     "price": 21.95,
+     "at": "2026-11-27T09:20:40+05:30",
+     "qty": 175
+    },
+    "last": {
+     "price": 62.7,
+     "at": "2026-12-10T15:20:00+05:30",
+     "qty": null
+    },
+    "n": 61227,
+    "missing": 0,
+    "sources": [
+     "live best bid (feed poll)",
+     "live best bid (exit quote)"
+    ],
+    "max_gap_s": 236842.7
+   },
+   "entry_quote": {
+    "bid": 29.15,
+    "bid_qty": 1050,
+    "ask": 33.1,
+    "ask_qty": 175,
+    "ltp": 29.7,
+    "spread_pct": 12.69,
+    "spot": 3085.0,
+    "volume": 525,
+    "oi": 61075,
+    "source": "upstox_stream",
+    "day_open": 30.0,
+    "todays_book": true,
+    "ltt": "2026-11-27 09:15:25",
+    "at": "2026-11-27T09:15:26+05:30",
+    "ltt_age_s": 1.1,
+    "stale_ltt": false,
+    "stale_ltt_reason": null
+   },
+   "after": {
+    "until": "2026-12-24",
+    "peak": {
+     "price": 62.9,
+     "at": "2026-12-10T15:20:01+05:30"
+    },
+    "trough": {
+     "price": 62.9,
+     "at": "2026-12-10T15:20:01+05:30"
+    },
+    "last": {
+     "price": 62.9,
+     "at": "2026-12-10T15:20:01+05:30"
+    },
+    "peak_bid": {
+     "price": 62.7,
+     "at": "2026-12-10T15:20:01+05:30"
+    },
+    "low_bid": {
+     "price": 62.7,
+     "at": "2026-12-10T15:20:01+05:30"
+    }
+   },
+   "peak_capture": {
+    "basis": "highest observed live best bid (not LTP, not a candle high); peak_net is an estimated opportunity that assumes the whole lot sells at that bid",
+    "peak_bid": 118.05,
+    "peak_at": "2026-12-03T09:40:58+05:30",
+    "peak_bid_qty": 350,
+    "lot_fits_at_peak": true,
+    "max_gap_s": 236842.7,
+    "low_bid": 21.95,
+    "low_at": "2026-11-27T09:20:40+05:30",
+    "peak_return_pct": 256.65,
+    "mae_pct": -33.69,
+    "peak_gross": 14866.25,
+    "peak_net": 14776.77,
+    "giveback_rs": 9667.65,
+    "peak_to_exit_pct": 46.89,
+    "quotes": 61227,
+    "missing_quotes": 0,
+    "capture_pct": 34.6,
+    "capture_note": null,
+    "mfe_pct": 256.65
+   },
+   "post_exit_until": "2026-12-10T16:20:01+05:30",
+   "rule": {
+    "entry_mode": "open",
+    "arms": [
+     "A"
+    ],
+    "signal_date": "2026-11-26",
+    "beat": 2.56,
+    "move": 2.96,
+    "best": 89.0,
+    "stall": 5,
+    "checked": "2026-12-10",
+    "last_close": 62.9
+   },
+   "entry_order": {
+    "decision_price": 33.15,
+    "limit": 34.15,
+    "tick": 0.05,
+    "placed_at": "2026-11-27T09:15:16+05:30",
+    "filled_at": "2026-11-27T09:15:26+05:30",
+    "wait_s": 10.0,
+    "tries": 10,
+    "levels": [
+     {
+      "price": 33.1,
+      "qty": 175
+     }
+    ],
+    "old_price": null
+   },
+   "exit_order": {
+    "reason": "rule_decay",
+    "decision_price": 62.7,
+    "price_is_bid": true,
+    "placed_at": "2026-12-10T15:20:00+05:30",
+    "tries": 1,
+    "limit": 60.8,
+    "filled_at": "2026-12-10T15:20:01+05:30",
+    "wait_s": 0.9,
+    "levels": [
+     {
+      "price": 62.7,
+      "qty": 175
+     }
+    ],
+    "swept": false
+   },
+   "instant": {
+    "entry": 33.15,
+    "exit": 62.7,
+    "net": 5100.37,
+    "basis": "the decision ask and bid, filled at once (paper before 2026-10-26)"
+   },
+   "fill_cost_rs": -8.75
+  },
+  {
+   "id": "P-1795773009603-9",
+   "symbol": "ENRIN",
+   "instrument": "CE",
+   "expiry": "2026-12-29",
+   "strike": 3500.0,
+   "tradingsymbol": "ENRIN26DEC3500CE",
+   "lot_size": 175,
+   "side": "BUY",
+   "stop": null,
+   "opened_at": "2026-11-27T15:20:09+05:30",
+   "t2_date": "2026-12-24",
+   "lots": 1,
+   "qty": 175,
+   "entry": {
+    "price": 44.95,
+    "levels": [],
+    "class": "rule",
+    "mode": "rule_close",
+    "mid": null,
+    "slippage_vs_mid": null,
+    "overflow_qty": 0
+   },
+   "entry_charges": 27.14,
+   "exit": {
+    "price": 93.55,
+    "levels": [
+     {
+      "price": 93.55,
+      "qty": 175
+     }
+    ],
+    "class": "rule",
+    "mode": "rule_decay",
+    "mid": null,
+    "slippage_vs_mid": null,
+    "overflow_qty": 0
+   },
+   "exit_charges": {
+    "instrument": "CE",
+    "side": "SELL",
+    "qty": 175,
+    "price": 93.55,
+    "value": 16371.25,
+    "brokerage": 20.0,
+    "stt": 24.56,
+    "exchange": 5.82,
+    "sebi": 0.02,
+    "stamp": 0.0,
+    "gst": 4.65,
+    "total": 55.05
+   },
+   "gross_pnl": 8505.0,
+   "charges_total": 82.19,
+   "net_pnl": 8422.81,
+   "reason": "rule_decay",
+   "closed_at": "2026-12-10T15:20:01+05:30",
+   "capital_committed": 7866.25,
+   "return_pct": 107.08,
+   "max_loss_at_entry": 7893.39,
+   "r_multiple": 1.067,
+   "held_peak": {
+    "price": 159.65,
+    "at": "2026-12-03T09:41:03+05:30"
+   },
+   "held_trough": {
+    "price": 42.7,
+    "at": "2026-11-27T15:28:59+05:30"
+   },
+   "held_bid": {
+    "first": {
+     "price": 44.4,
+     "at": "2026-11-27T15:20:23+05:30",
+     "qty": 175
+    },
+    "peak": {
+     "price": 159.25,
+     "at": "2026-12-03T09:40:58+05:30",
+     "qty": 175
+    },
+    "low": {
+     "price": 38.15,
+     "at": "2026-12-09T09:15:04+05:30",
+     "qty": 525
+    },
+    "last": {
+     "price": 93.55,
+     "at": "2026-12-10T15:20:00+05:30",
+     "qty": null
+    },
+    "n": 59874,
+    "missing": 0,
+    "sources": [
+     "live best bid (feed poll)",
+     "live best bid (exit quote)"
+    ],
+    "max_gap_s": 236842.7
+   },
+   "entry_quote": {
+    "bid": 44.4,
+    "bid_qty": 175,
+    "ask": 44.95,
+    "ask_qty": 175,
+    "ltp": 44.8,
+    "spread_pct": 1.23,
+    "spot": 3130.0,
+    "volume": 246050,
+    "oi": 62825,
+    "source": "upstox_stream",
+    "day_open": 42.85,
+    "todays_book": true,
+    "ltt": "2026-11-27 15:19:52",
+    "at": "2026-11-27T15:20:09+05:30",
+    "ltt_age_s": 17.6,
+    "stale_ltt": false,
+    "stale_ltt_reason": null
+   },
+   "after": {
+    "until": "2026-12-24",
+    "peak": {
+     "price": 93.5,
+     "at": "2026-12-10T15:20:01+05:30"
+    },
+    "trough": {
+     "price": 93.5,
+     "at": "2026-12-10T15:20:01+05:30"
+    },
+    "last": {
+     "price": 93.5,
+     "at": "2026-12-10T15:20:01+05:30"
+    },
+    "peak_bid": {
+     "price": 93.55,
+     "at": "2026-12-10T15:20:01+05:30"
+    },
+    "low_bid": {
+     "price": 93.55,
+     "at": "2026-12-10T15:20:01+05:30"
+    }
+   },
+   "peak_capture": {
+    "basis": "highest observed live best bid (not LTP, not a candle high); peak_net is an estimated opportunity that assumes the whole lot sells at that bid",
+    "peak_bid": 159.25,
+    "peak_at": "2026-12-03T09:40:58+05:30",
+    "peak_bid_qty": 175,
+    "lot_fits_at_peak": true,
+    "max_gap_s": 236842.7,
+    "low_bid": 38.15,
+    "low_at": "2026-12-09T09:15:04+05:30",
+    "peak_return_pct": 254.28,
+    "mae_pct": -15.13,
+    "peak_gross": 20002.5,
+    "peak_net": 19898.24,
+    "giveback_rs": 11475.43,
+    "peak_to_exit_pct": 41.26,
+    "quotes": 59874,
+    "missing_quotes": 0,
+    "capture_pct": 42.3,
+    "capture_note": null,
+    "mfe_pct": 254.28
+   },
+   "post_exit_until": "2026-12-10T16:20:01+05:30",
+   "rule": {
+    "entry_mode": "close",
+    "arms": [
+     "A"
+    ],
+    "signal_date": "2026-11-26",
+    "beat": 2.56,
+    "move": 2.96,
+    "best": 123.0,
+    "stall": 5,
+    "checked": "2026-12-10",
+    "last_close": 93.5
+   },
+   "entry_order": {
+    "decision_price": 44.95,
+    "limit": 46.3,
+    "tick": 0.05,
+    "placed_at": "2026-11-27T15:20:08+05:30",
+    "filled_at": "2026-11-27T15:20:09+05:30",
+    "wait_s": 1.2,
+    "tries": 1,
+    "levels": [
+     {
+      "price": 44.95,
+      "qty": 175
+     }
+    ],
+    "old_price": 44.58
+   },
+   "exit_order": {
+    "reason": "rule_decay",
+    "decision_price": 93.55,
+    "price_is_bid": true,
+    "placed_at": "2026-12-10T15:20:00+05:30",
+    "tries": 1,
+    "limit": 90.7,
+    "filled_at": "2026-12-10T15:20:01+05:30",
+    "wait_s": 0.9,
+    "levels": [
+     {
+      "price": 93.55,
+      "qty": 175
+     }
+    ],
+    "swept": false
+   },
+   "instant": {
+    "entry": 44.95,
+    "exit": 93.55,
+    "net": 8422.81,
     "basis": "the decision ask and bid, filled at once (paper before 2026-10-26)"
    },
    "fill_cost_rs": 0.0
@@ -36185,8 +36340,8 @@
   },
   "2026-12-10": {
    "start_equity": 1374344.5,
-   "end_equity": 1376536.53,
-   "realised": 0.0
+   "end_equity": 1376693.72,
+   "realised": 13531.93
   }
  },
  "peak_equity": 1439866.73,
@@ -36380,7 +36535,7 @@
    "closed": []
   }
  ],
- "saved_at": "2026-12-10T15:19:50+05:30",
+ "saved_at": "2026-12-10T15:20:01+05:30",
  "rules": {
   "open": {
    "2026-10-14:HCLTECH": "refused",
@@ -36481,7 +36636,7 @@
    "2026-11-16:AMBER": "bought",
    "2026-11-27:ENRIN": "bought"
   },
-  "exits_checked": "2026-12-09",
+  "exits_checked": "2026-12-10",
   "refused": [
    {
     "date": "2026-10-14",
