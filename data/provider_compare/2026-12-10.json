@@ -168,6 +168,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -21.0
+  },
+  {
+   "at": "10:20:05",
+   "contracts": 32,
+   "on_both": 32,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 2.882,
+   "same_best_bid_pct": 37.5,
+   "same_best_ask_pct": 43.8,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -21.5
   }
  ],
  "top_gaps": [
@@ -177,6 +191,13 @@
    "kotak": 19.0,
    "upstox": 18.45,
    "at": "09:45"
+  },
+  {
+   "contract": "TVSMOTOR26DEC4400PE",
+   "gap_pct": 2.882,
+   "kotak": 93.7,
+   "upstox": 96.4,
+   "at": "10:20"
   },
   {
    "contract": "GRASIM26DEC3200CE",
@@ -303,23 +324,16 @@
    "kotak": 2.76,
    "upstox": 2.75,
    "at": "09:30"
-  },
-  {
-   "contract": "LT26DEC4150CE",
-   "gap_pct": 0.328,
-   "kotak": 76.3,
-   "upstox": 76.55,
-   "at": "09:40"
   }
  ],
  "day": {
-  "rounds": 12,
-  "contract_quotes": 384,
+  "rounds": 13,
+  "contract_quotes": 416,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 26.55,
+  "same_best_bid_pct": 28.1,
   "same_best_ask_pct": 31.2,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.9,
-  "upstox_minus_kotak_quote_time_s_median": -17.75
+  "upstox_minus_kotak_quote_time_s_median": -21.0
  }
 }
