@@ -350,6 +350,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -50.5
+  },
+  {
+   "at": "11:25:09",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.699,
+   "same_best_bid_pct": 43.3,
+   "same_best_ask_pct": 46.7,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -76.0
   }
  ],
  "top_gaps": [
@@ -387,6 +401,13 @@
    "kotak": 131.5,
    "upstox": 130.55,
    "at": "10:30"
+  },
+  {
+   "contract": "SWIGGY26DEC210CE",
+   "gap_pct": 0.699,
+   "kotak": 11.44,
+   "upstox": 11.36,
+   "at": "11:25"
   },
   {
    "contract": "M&M26DEC3400CE",
@@ -485,20 +506,13 @@
    "kotak": 158.99,
    "upstox": 158.9,
    "at": "09:30"
-  },
-  {
-   "contract": "SAGILITY26DECFUT",
-   "gap_pct": 0.045,
-   "kotak": 44.5,
-   "upstox": 44.52,
-   "at": "09:30"
   }
  ],
  "day": {
-  "rounds": 25,
-  "contract_quotes": 750,
+  "rounds": 26,
+  "contract_quotes": 780,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 36.7,
+  "same_best_bid_pct": 38.35,
   "same_best_ask_pct": 43.3,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
