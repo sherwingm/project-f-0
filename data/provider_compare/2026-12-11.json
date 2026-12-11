@@ -504,6 +504,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -56.0
+  },
+  {
+   "at": "12:20:11",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.271,
+   "same_best_bid_pct": 50.0,
+   "same_best_ask_pct": 53.3,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -9.5
   }
  ],
  "top_gaps": [
@@ -606,6 +620,13 @@
    "at": "09:30"
   },
   {
+   "contract": "HDFCBANK26DEC860CE",
+   "gap_pct": 0.271,
+   "kotak": 18.45,
+   "upstox": 18.4,
+   "at": "12:20"
+  },
+  {
    "contract": "POLYCAB26DEC7300CE",
    "gap_pct": 0.252,
    "kotak": 218.0,
@@ -639,23 +660,16 @@
    "kotak": 7.96,
    "upstox": 7.97,
    "at": "11:35"
-  },
-  {
-   "contract": "GLENMARK26DECFUT",
-   "gap_pct": 0.117,
-   "kotak": 2989.3,
-   "upstox": 2992.8,
-   "at": "10:25"
   }
  ],
  "day": {
-  "rounds": 36,
-  "contract_quotes": 1080,
+  "rounds": 37,
+  "contract_quotes": 1110,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 43.3,
   "same_best_ask_pct": 46.7,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -29.0
+  "upstox_minus_kotak_quote_time_s_median": -28.0
  }
 }
