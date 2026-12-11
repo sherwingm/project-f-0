@@ -266,6 +266,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -46.5
+  },
+  {
+   "at": "10:55:07",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.442,
+   "same_best_bid_pct": 60.0,
+   "same_best_ask_pct": 63.3,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.7,
+   "upstox_minus_kotak_quote_time_s_median": -25.5
   }
  ],
  "top_gaps": [
@@ -296,6 +310,13 @@
    "kotak": 131.5,
    "upstox": 130.55,
    "at": "10:30"
+  },
+  {
+   "contract": "M&M26DEC3400CE",
+   "gap_pct": 0.442,
+   "kotak": 90.6,
+   "upstox": 91.0,
+   "at": "10:55"
   },
   {
    "contract": "HCLTECH26DEC1540PE",
@@ -401,23 +422,16 @@
    "kotak": 204.75,
    "upstox": 204.67,
    "at": "10:20"
-  },
-  {
-   "contract": "SWIGGY26DECFUT",
-   "gap_pct": 0.025,
-   "kotak": 196.76,
-   "upstox": 196.71,
-   "at": "09:35"
   }
  ],
  "day": {
-  "rounds": 19,
-  "contract_quotes": 570,
+  "rounds": 20,
+  "contract_quotes": 600,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 36.7,
-  "same_best_ask_pct": 40.0,
+  "same_best_bid_pct": 38.35,
+  "same_best_ask_pct": 41.65,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -17.5
+  "upstox_minus_kotak_quote_time_s_median": -17.75
  }
 }
