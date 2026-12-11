@@ -70,6 +70,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -6.5
+  },
+  {
+   "at": "09:45:04",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.107,
+   "same_best_bid_pct": 26.7,
+   "same_best_ask_pct": 30.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.7,
+   "upstox_minus_kotak_quote_time_s_median": -17.5
   }
  ],
  "top_gaps": [
@@ -121,6 +135,13 @@
    "kotak": 7357.5,
    "upstox": 7346.0,
    "at": "09:25"
+  },
+  {
+   "contract": "VEDL26DECFUT",
+   "gap_pct": 0.107,
+   "kotak": 233.09,
+   "upstox": 232.84,
+   "at": "09:45"
   },
   {
    "contract": "SBICARD26DECFUT",
@@ -205,23 +226,16 @@
    "kotak": 12.1,
    "upstox": 12.1,
    "at": "09:20"
-  },
-  {
-   "contract": "PATANJALI26DECFUT",
-   "gap_pct": 0.0,
-   "kotak": 396.4,
-   "upstox": 396.4,
-   "at": "09:20"
   }
  ],
  "day": {
-  "rounds": 5,
-  "contract_quotes": 150,
+  "rounds": 6,
+  "contract_quotes": 180,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 16.7,
+  "same_best_bid_pct": 21.7,
   "same_best_ask_pct": 23.3,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -6.5
+  "upstox_minus_kotak_quote_time_s_median": -12.0
  }
 }
