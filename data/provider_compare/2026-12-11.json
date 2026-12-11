@@ -378,6 +378,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.7,
    "upstox_minus_kotak_quote_time_s_median": -25.5
+  },
+  {
+   "at": "11:35:09",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.943,
+   "same_best_bid_pct": 60.0,
+   "same_best_ask_pct": 63.3,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -71.0
   }
  ],
  "top_gaps": [
@@ -408,6 +422,13 @@
    "kotak": 36.55,
    "upstox": 36.2,
    "at": "11:10"
+  },
+  {
+   "contract": "VEDL26DEC235CE",
+   "gap_pct": 0.943,
+   "kotak": 6.36,
+   "upstox": 6.42,
+   "at": "11:35"
   },
   {
    "contract": "HDFCBANK26DEC850CE",
@@ -487,6 +508,13 @@
    "at": "09:25"
   },
   {
+   "contract": "VEDL26DEC235PE",
+   "gap_pct": 0.126,
+   "kotak": 7.96,
+   "upstox": 7.97,
+   "at": "11:35"
+  },
+  {
    "contract": "GLENMARK26DECFUT",
    "gap_pct": 0.117,
    "kotak": 2989.3,
@@ -506,27 +534,13 @@
    "kotak": 233.09,
    "upstox": 232.84,
    "at": "09:45"
-  },
-  {
-   "contract": "ADANIPOWER26DECFUT",
-   "gap_pct": 0.079,
-   "kotak": 190.58,
-   "upstox": 190.73,
-   "at": "09:55"
-  },
-  {
-   "contract": "SBICARD26DECFUT",
-   "gap_pct": 0.063,
-   "kotak": 556.95,
-   "upstox": 556.6,
-   "at": "09:30"
   }
  ],
  "day": {
-  "rounds": 27,
-  "contract_quotes": 810,
+  "rounds": 28,
+  "contract_quotes": 840,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 40.0,
+  "same_best_bid_pct": 41.65,
   "same_best_ask_pct": 43.3,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
