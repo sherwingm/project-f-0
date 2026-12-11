@@ -672,6 +672,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -21.5
+  },
+  {
+   "at": "13:20:14",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.763,
+   "same_best_bid_pct": 43.3,
+   "same_best_ask_pct": 26.7,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -14.5
   }
  ],
  "top_gaps": [
@@ -746,6 +760,13 @@
    "at": "11:40"
   },
   {
+   "contract": "TMPV26DEC265PE",
+   "gap_pct": 0.763,
+   "kotak": 6.55,
+   "upstox": 6.6,
+   "at": "13:20"
+  },
+  {
    "contract": "HDFCBANK26DEC850CE",
    "gap_pct": 0.752,
    "kotak": 19.95,
@@ -807,23 +828,16 @@
    "kotak": 218.0,
    "upstox": 217.45,
    "at": "09:25"
-  },
-  {
-   "contract": "POLICYBZR26DECFUT",
-   "gap_pct": 0.202,
-   "kotak": 1237.2,
-   "upstox": 1234.7,
-   "at": "09:25"
   }
  ],
  "day": {
-  "rounds": 48,
-  "contract_quotes": 1440,
+  "rounds": 49,
+  "contract_quotes": 1470,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 43.3,
-  "same_best_ask_pct": 48.35,
+  "same_best_ask_pct": 46.7,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -30.75
+  "upstox_minus_kotak_quote_time_s_median": -30.5
  }
 }
