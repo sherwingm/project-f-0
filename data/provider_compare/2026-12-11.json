@@ -560,9 +560,37 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.7,
    "upstox_minus_kotak_quote_time_s_median": -25.0
+  },
+  {
+   "at": "12:40:12",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 2.941,
+   "same_best_bid_pct": 23.3,
+   "same_best_ask_pct": 23.3,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 93.3,
+   "upstox_minus_kotak_quote_time_s_median": -15.5
   }
  ],
  "top_gaps": [
+  {
+   "contract": "LICHSGFIN26DEC570CE",
+   "gap_pct": 2.941,
+   "kotak": 17.0,
+   "upstox": 17.5,
+   "at": "12:40"
+  },
+  {
+   "contract": "M&M26DEC3450CE",
+   "gap_pct": 2.169,
+   "kotak": 87.6,
+   "upstox": 85.7,
+   "at": "12:40"
+  },
   {
    "contract": "GODFRYPHLP26DEC1720PE",
    "gap_pct": 1.667,
@@ -576,6 +604,13 @@
    "kotak": 170.3,
    "upstox": 172.45,
    "at": "09:20"
+  },
+  {
+   "contract": "LT26DEC4150PE",
+   "gap_pct": 1.25,
+   "kotak": 68.0,
+   "upstox": 67.15,
+   "at": "12:40"
   },
   {
    "contract": "TMPV26DEC265CE",
@@ -681,37 +716,16 @@
    "kotak": 1237.2,
    "upstox": 1234.7,
    "at": "09:25"
-  },
-  {
-   "contract": "PERSISTENT26DEC6200PE",
-   "gap_pct": 0.159,
-   "kotak": 188.3,
-   "upstox": 188.0,
-   "at": "09:20"
-  },
-  {
-   "contract": "POLYCAB26DECFUT",
-   "gap_pct": 0.156,
-   "kotak": 7357.5,
-   "upstox": 7346.0,
-   "at": "09:25"
-  },
-  {
-   "contract": "VEDL26DEC235PE",
-   "gap_pct": 0.126,
-   "kotak": 7.96,
-   "upstox": 7.97,
-   "at": "11:35"
   }
  ],
  "day": {
-  "rounds": 40,
-  "contract_quotes": 1200,
+  "rounds": 41,
+  "contract_quotes": 1230,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 43.3,
-  "same_best_ask_pct": 48.35,
+  "same_best_ask_pct": 46.7,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -29.0
+  "upstox_minus_kotak_quote_time_s_median": -28.0
  }
 }
