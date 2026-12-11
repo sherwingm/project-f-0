@@ -700,6 +700,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -26.0
+  },
+  {
+   "at": "13:30:14",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.078,
+   "same_best_bid_pct": 23.3,
+   "same_best_ask_pct": 23.3,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -16.5
   }
  ],
  "top_gaps": [
@@ -737,6 +751,13 @@
    "kotak": 68.0,
    "upstox": 67.15,
    "at": "12:40"
+  },
+  {
+   "contract": "ABB26DEC7300CE",
+   "gap_pct": 1.078,
+   "kotak": 236.55,
+   "upstox": 234.0,
+   "at": "13:30"
   },
   {
    "contract": "TMPV26DEC265CE",
@@ -835,23 +856,16 @@
    "kotak": 18.45,
    "upstox": 18.4,
    "at": "12:20"
-  },
-  {
-   "contract": "POLYCAB26DEC7300CE",
-   "gap_pct": 0.252,
-   "kotak": 218.0,
-   "upstox": 217.45,
-   "at": "09:25"
   }
  ],
  "day": {
-  "rounds": 50,
-  "contract_quotes": 1500,
+  "rounds": 51,
+  "contract_quotes": 1530,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 43.3,
-  "same_best_ask_pct": 48.35,
+  "same_best_ask_pct": 46.7,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -30.25
+  "upstox_minus_kotak_quote_time_s_median": -30.0
  }
 }
