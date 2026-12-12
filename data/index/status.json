@@ -1,10 +1,10 @@
 {
  "recorder": {
-  "run_at": "2026-12-11T12:32:26+05:30",
-  "session": "2026-12-11",
+  "run_at": "2026-12-12T12:30:24+05:30",
+  "session": "2026-12-12",
   "expiry_check": {
    "bse_fo": {
-    "checked": 3743,
+    "checked": 3745,
     "mismatch": 0
    },
    "nse_fo": {
@@ -14,50 +14,28 @@
   },
   "underlyings": {
    "NIFTY": {
-    "spot": 25777.05,
-    "contracts": 208,
-    "rows": 46329,
-    "expiries": [
-     "2026-12-15",
-     "2026-12-22"
-    ]
+    "spot": null,
+    "contracts": 0,
+    "rows": 0
    },
    "SENSEX": {
-    "spot": 84210.92,
-    "contracts": 336,
-    "rows": 122229,
-    "expiries": [
-     "2026-12-17",
-     "2026-12-24"
-    ]
+    "spot": null,
+    "contracts": 0,
+    "rows": 0
    },
    "BANKNIFTY": {
-    "spot": 64210.65,
-    "contracts": 256,
-    "rows": 55930,
-    "expiries": [
-     "2026-12-29",
-     "2027-01-25"
-    ]
+    "spot": null,
+    "contracts": 0,
+    "rows": 0
    }
   },
-  "failures": [
-   "BANKNIFTY26DEC66000CE: {'code': 503, 'error': 'Service temporarily unavailable', 'message': 'Circuit breaker is open - too many recent failures'}"
-  ],
-  "chain_eod_rows": 800,
-  "calls": 830,
-  "runtime_s": 1547.1,
-  "contracts": 800
+  "failures": [],
+  "chain_eod_rows": 0,
+  "calls": 3,
+  "runtime_s": 14.4,
+  "contracts": 0
  },
  "recent_runs": [
-  {
-   "run_at": "2026-10-30T01:00:10+05:30",
-   "session": "2026-10-29",
-   "contracts": 700,
-   "calls": 750,
-   "runtime_s": 1325.6,
-   "failures": 0
-  },
   {
    "run_at": "2026-10-31T00:33:58+05:30",
    "session": "2026-10-30",
@@ -289,6 +267,14 @@
    "calls": 830,
    "runtime_s": 1547.1,
    "failures": 1
+  },
+  {
+   "run_at": "2026-12-12T12:30:24+05:30",
+   "session": "2026-12-12",
+   "contracts": 0,
+   "calls": 3,
+   "runtime_s": 14.4,
+   "failures": 0
   }
  ],
  "spot_backfill": {
@@ -407,19 +393,19 @@
  "daily_extras": {
   "spot_vix_1m": {
    "NIFTY50": {
-    "rows_added": 224,
+    "rows_added": 0,
     "runtime_s": 1
    },
    "NIFTYBANK": {
-    "rows_added": 224,
+    "rows_added": 0,
     "runtime_s": 2
    },
    "SENSEX": {
-    "rows_added": 224,
+    "rows_added": 0,
     "runtime_s": 2
    },
    "INDIAVIX": {
-    "rows_added": 224,
+    "rows_added": 0,
     "runtime_s": 2,
     "vix_fix": {
      "rows_corrected": 0
@@ -428,97 +414,52 @@
   },
   "spot_upstox_repair": {
    "NIFTY50": {
-    "bar_0915_replaced": 8,
+    "bar_0915_replaced": 9,
     "bar_0915_changed": 0,
-    "minutes_added": 276,
+    "minutes_added": 151,
     "days_added": 0,
     "days_dropped": 0,
-    "days_kept_no_upstox": 1
+    "days_kept_no_upstox": 0
    },
    "NIFTYBANK": {
-    "bar_0915_replaced": 8,
+    "bar_0915_replaced": 9,
     "bar_0915_changed": 0,
-    "minutes_added": 276,
+    "minutes_added": 151,
     "days_added": 0,
     "days_dropped": 0,
-    "days_kept_no_upstox": 1
+    "days_kept_no_upstox": 0
    },
    "SENSEX": {
-    "bar_0915_replaced": 8,
+    "bar_0915_replaced": 9,
     "bar_0915_changed": 0,
-    "minutes_added": 276,
+    "minutes_added": 151,
     "days_added": 0,
     "days_dropped": 0,
-    "days_kept_no_upstox": 1
+    "days_kept_no_upstox": 0
    },
    "INDIAVIX": {
-    "bar_0915_replaced": 7,
+    "bar_0915_replaced": 8,
     "bar_0915_changed": 0,
     "minutes_added": 0,
     "days_added": 1,
-    "days_dropped": 1,
+    "days_dropped": 0,
     "days_kept_no_upstox": 0
    }
   },
   "options_daily": {
    "sessions": 0,
    "skipped_existing": 0,
-   "unavailable": 1,
+   "unavailable": 0,
    "rows": 0,
    "errors": [],
-   "runtime_s": 1
+   "runtime_s": 0
   },
-  "upstox_topup": {
-   "NIFTY": {
-    "underlying": "NIFTY",
-    "expiries": 2,
-    "first": "2026-12-01",
-    "last": "2026-12-08",
-    "estimate_calls": 554,
-    "contracts_done": 218,
-    "contracts_skipped": 194,
-    "rows": 1169595,
-    "stopped": null,
-    "calls": 876,
-    "runtime_s": 468
-   },
-   "BANKNIFTY": {
-    "underlying": "BANKNIFTY",
-    "expiries": 0
-   },
-   "SENSEX": {
-    "underlying": "SENSEX",
-    "expiries": 1,
-    "first": "2026-12-03",
-    "last": "2026-12-03",
-    "estimate_calls": 593,
-    "contracts_done": 0,
-    "contracts_skipped": 424,
-    "rows": 0,
-    "stopped": null,
-    "calls": 3,
-    "runtime_s": 1
-   }
-  },
-  "vix_daily": {
-   "yf_rows": 4600,
-   "yf_first": "2008-03-03",
-   "yf_last": "2026-12-11",
-   "compared_days": 1213,
-   "mismatch_gt_1pct": 0,
-   "worst": []
-  },
-  "day": "2026-12-11",
-  "runtime_s": 512
+  "day": "2026-12-12",
+  "runtime_s": 24
  },
  "s1_trades_1m": {
-  "run_on": "2026-12-11",
+  "run_on": "2026-12-12",
   "days": {
-   "2026-12-04": {
-    "positions": 2,
-    "stock_rows": 360,
-    "option_rows": 375
-   },
    "2026-12-07": {
     "positions": 2,
     "stock_rows": 375,
@@ -546,6 +487,6 @@
    }
   },
   "missing_tokens": [],
-  "calls": 15
+  "calls": 12
  }
 }
