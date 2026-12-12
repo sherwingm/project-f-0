@@ -1,27 +1,51 @@
 {
  "rule": "short build-up: price -3 % or more, combined futures OI +10 % or more, volume 1.5x its 20-day average (expiry day and the day after skipped); S2 step 2 decides whether a put is traded",
- "session": "2026-12-08",
- "generated": "2026-12-09T06:40+05:30",
+ "session": "2026-12-11",
+ "generated": "2026-12-12T12:53+05:30",
  "signals": [
   {
-   "symbol": "ADANIPOWER",
-   "close": 186.94,
-   "price_pct": -5.47,
-   "oi_pct": 68.65,
-   "vol_ratio": 73.03,
+   "symbol": "PIIND",
+   "close": 1348.1,
+   "price_pct": -15.27,
+   "oi_pct": 24.2,
+   "vol_ratio": 6.16,
    "put": {
     "expiry": "2026-12-29",
-    "strike": 170.0,
-    "premium": 2.05,
-    "lot": 3550,
-    "lot_cost": 7277,
-    "below_spot_pct": 9.06,
-    "contracts": 4558.0
+    "strike": 1340.0,
+    "premium": 38.11,
+    "lot": 175,
+    "lot_cost": 6669,
+    "below_spot_pct": 0.6,
+    "contracts": 6209.0
+   }
+  },
+  {
+   "symbol": "KARURVYSYA",
+   "close": 325.75,
+   "price_pct": -3.09,
+   "oi_pct": 14.72,
+   "vol_ratio": 3.66,
+   "put": {
+    "expiry": "2026-12-29",
+    "strike": 295.0,
+    "premium": 4.81,
+    "lot": 1550,
+    "lot_cost": 7455,
+    "below_spot_pct": 9.44,
+    "contracts": 50.0
    }
   }
  ],
  "note": null,
  "history": [
+  {
+   "session": "2026-12-11",
+   "symbols": [
+    "PIIND",
+    "KARURVYSYA"
+   ],
+   "note": null
+  },
   {
    "session": "2026-12-08",
    "symbols": [
@@ -151,16 +175,6 @@
     "COROMANDEL",
     "BRITANNIA",
     "SYRMA"
-   ],
-   "note": null
-  },
-  {
-   "session": "2026-11-05",
-   "symbols": [
-    "PIIND",
-    "SOLARINDS",
-    "OIL",
-    "BHARATFORG"
    ],
    "note": null
   }

@@ -1,7 +1,7 @@
 {
  "rules": "S1 v7 rules without near-expiry trades: results beat (day-0 move >= 2 % above its sector, < 10 % raw) -> next session buy 1 call lot, current monthly expiry if >= 2 sessions remain (10 until 2026-10-17) else next monthly, first strike from at-the-money upward with >= 50 contracts and Rs 600-8,000 a lot, at the day's average price + 1 tick. Exit at the close: 50 % stop, 5 sessions without a new closing high, or T-1. From 2026-10-14 a quiet results day is skipped (the stock's high-low range under 3 % of the previous close). Failed the 2021-24 backtest gate (DECISIONS.md); paper only.",
  "first_session": "2026-10-13",
- "last_session": "2026-12-08",
+ "last_session": "2026-12-11",
  "sessions": [
   {
    "session": "2026-10-13",
@@ -701,92 +701,53 @@
     "exited": [],
     "signals": []
    }
+  },
+  {
+   "session": "2026-12-09",
+   "A": {
+    "filled": [],
+    "exited": [],
+    "signals": []
+   },
+   "B": {
+    "filled": [],
+    "exited": [],
+    "signals": []
+   }
+  },
+  {
+   "session": "2026-12-10",
+   "A": {
+    "filled": [],
+    "exited": [
+     "ENRIN"
+    ],
+    "signals": []
+   },
+   "B": {
+    "filled": [],
+    "exited": [],
+    "signals": []
+   }
+  },
+  {
+   "session": "2026-12-11",
+   "A": {
+    "filled": [],
+    "exited": [],
+    "signals": []
+   },
+   "B": {
+    "filled": [],
+    "exited": [],
+    "signals": []
+   }
   }
  ],
  "arms": {
   "A": {
    "pending": [],
-   "open": [
-    {
-     "arm": "A",
-     "symbol": "ENRIN",
-     "sector": "nifty infrastructure",
-     "signal_date": "2026-11-26",
-     "beat": 2.56,
-     "move": 2.96,
-     "expiry": "2026-12-29",
-     "spot": 3057.72,
-     "id": "A:ENRIN:2026-11-27",
-     "entry_date": "2026-11-27",
-     "strike": 3500.0,
-     "strikes_walked": 9,
-     "lot": 175,
-     "contracts_day1": 1439.0,
-     "entry_price": 44.6,
-     "entry_source": "vwap",
-     "cost": 7805.0,
-     "category": "large",
-     "best": 124.15,
-     "stall": 3,
-     "fut0": 3129.8,
-     "stock0": 3102.0,
-     "path": [
-      [
-       "2026-11-27",
-       44.35
-      ],
-      [
-       "2026-11-30",
-       90.5
-      ],
-      [
-       "2026-12-01",
-       87.9
-      ],
-      [
-       "2026-12-02",
-       87.7
-      ],
-      [
-       "2026-12-03",
-       124.15
-      ],
-      [
-       "2026-12-04",
-       90.9
-      ],
-      [
-       "2026-12-07",
-       61.6
-      ],
-      [
-       "2026-12-08",
-       76.4
-      ]
-     ],
-     "exit_date": null,
-     "exit_reason": null,
-     "exit_price": null,
-     "net": null,
-     "net_pct": null,
-     "excluded": "",
-     "tracking": true,
-     "stats": {
-      "h_peak": 178.36,
-      "h_peak_date": "2026-12-03",
-      "h_dip": -0.56,
-      "h_dip_date": "2026-11-27",
-      "a_peak": null,
-      "a_peak_date": null,
-      "a_dip": null,
-      "a_dip_date": null,
-      "above_exit": null,
-      "last_date": "2026-12-08",
-      "last_close": 76.4,
-      "mark_pct": 71.3
-     }
-    }
-   ],
+   "open": [],
    "closed": [
     {
      "arm": "A",
@@ -5053,6 +5014,99 @@
      },
      "charges": 95.74,
      "slippage": 301.91
+    },
+    {
+     "arm": "A",
+     "symbol": "ENRIN",
+     "sector": "nifty infrastructure",
+     "signal_date": "2026-11-26",
+     "beat": 2.56,
+     "move": 2.96,
+     "expiry": "2026-12-29",
+     "spot": 3057.72,
+     "id": "A:ENRIN:2026-11-27",
+     "entry_date": "2026-11-27",
+     "strike": 3500.0,
+     "strikes_walked": 9,
+     "lot": 175,
+     "contracts_day1": 1439.0,
+     "entry_price": 44.6,
+     "entry_source": "vwap",
+     "cost": 7805.0,
+     "category": "large",
+     "best": 124.15,
+     "stall": 5,
+     "fut0": 3129.8,
+     "stock0": 3102.0,
+     "path": [
+      [
+       "2026-11-27",
+       44.35
+      ],
+      [
+       "2026-11-30",
+       90.5
+      ],
+      [
+       "2026-12-01",
+       87.9
+      ],
+      [
+       "2026-12-02",
+       87.7
+      ],
+      [
+       "2026-12-03",
+       124.15
+      ],
+      [
+       "2026-12-04",
+       90.9
+      ],
+      [
+       "2026-12-07",
+       61.6
+      ],
+      [
+       "2026-12-08",
+       76.4
+      ],
+      [
+       "2026-12-09",
+       83.65
+      ],
+      [
+       "2026-12-10",
+       93.55
+      ],
+      [
+       "2026-12-11",
+       80.45
+      ]
+     ],
+     "exit_date": "2026-12-10",
+     "exit_reason": "1_decay",
+     "exit_price": 93.5,
+     "net": 8233.7,
+     "net_pct": 105.49,
+     "excluded": "",
+     "tracking": true,
+     "stats": {
+      "h_peak": 178.36,
+      "h_peak_date": "2026-12-03",
+      "h_dip": -0.56,
+      "h_dip_date": "2026-11-27",
+      "a_peak": 80.38,
+      "a_peak_date": "2026-12-11",
+      "a_dip": 0.0,
+      "a_dip_date": null,
+      "above_exit": false,
+      "last_date": "2026-12-11",
+      "last_close": 80.45,
+      "mark_pct": 80.38
+     },
+     "charges": 82.13,
+     "slippage": 241.67
     }
    ],
    "refused": [
