@@ -532,3 +532,6 @@ Minute-close target and armed 20% trail improved selected historical paths but f
 
 ### 10 Dec 2026 — Arm A expanded 2024–26 profit replay
 Expanded independent-path target replay yields 49 selected target closures but only 24 comparable baseline/target closures; 2024 had five with no target. The selection is highly censored and no live rule is validated. See research/arm_a_maxup/FULL_2024_PROFIT_RESULT.md.
+
+### 13 Dec 2026 — existing Arm A/B qtmath validation
+Standard qtmath-check reports no evidence of edge on all nine requested checks using saved LIVE-CLOSE baseline daily account returns. The 55 Arm B trades are a subset of Arm A, so deduplicated A+B equals A. Historical zero-volume marks and entry-day-volume selection remain. No rule changes. See research/arm_ab_qtmath/RESULT.md.

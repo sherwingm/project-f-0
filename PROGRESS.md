@@ -1269,3 +1269,6 @@ Next-minute +50% and armed 20% trail research completed; low coverage and short 
 
 ## 2026-12-10: expanded Arm A profit capture from 2024 (E-20261210-A50ALL)
 Replayed 242 selected paths independently under baseline, target and trail; 13 timing tests passed. Unknown baseline outcomes are not treated as unchanged. No live change. See research/arm_a_maxup/FULL_2024_PROFIT_RESULT.md.
+
+## 2026-12-13: Arm A/B baseline daily qtmath validation (E-20261213-S1-QTMATH)
+Reconstructed 459-session account series, including two special sessions; nine requested upstream CLI runs completed. All report no evidence of edge; CLI VaR prose is numerically wrong and is preserved/flagged. No live changes. See research/arm_ab_qtmath/RESULT.md.
