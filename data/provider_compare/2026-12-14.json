@@ -546,6 +546,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.7,
    "upstox_minus_kotak_quote_time_s_median": -42.0
+  },
+  {
+   "at": "12:35:12",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.808,
+   "same_best_bid_pct": 50.0,
+   "same_best_ask_pct": 56.7,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 93.3,
+   "upstox_minus_kotak_quote_time_s_median": -60.5
   }
  ],
  "top_gaps": [
@@ -634,6 +648,13 @@
    "at": "09:25"
   },
   {
+   "contract": "SBILIFE26DEC1780PE",
+   "gap_pct": 1.808,
+   "kotak": 35.95,
+   "upstox": 35.3,
+   "at": "12:35"
+  },
+  {
    "contract": "MOTHERSON26DEC167.5CE",
    "gap_pct": 1.779,
    "kotak": 5.06,
@@ -669,35 +690,28 @@
    "at": "09:30"
   },
   {
+   "contract": "RELIANCE26DEC1280PE",
+   "gap_pct": 1.373,
+   "kotak": 21.85,
+   "upstox": 21.55,
+   "at": "12:35"
+  },
+  {
    "contract": "AUROPHARMA26DEC1920CE",
    "gap_pct": 1.354,
    "kotak": 44.3,
    "upstox": 44.9,
    "at": "09:30"
-  },
-  {
-   "contract": "PATANJALI26DEC360CE",
-   "gap_pct": 1.307,
-   "kotak": 15.3,
-   "upstox": 15.5,
-   "at": "12:25"
-  },
-  {
-   "contract": "BEL26DEC425PE",
-   "gap_pct": 1.29,
-   "kotak": 7.75,
-   "upstox": 7.65,
-   "at": "11:20"
   }
  ],
  "day": {
-  "rounds": 39,
-  "contract_quotes": 1170,
+  "rounds": 40,
+  "contract_quotes": 1200,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 50.0,
-  "same_best_ask_pct": 46.7,
+  "same_best_ask_pct": 48.35,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.7,
-  "upstox_minus_kotak_quote_time_s_median": -36.5
+  "upstox_minus_kotak_quote_time_s_median": -36.75
  }
 }
