@@ -40,3 +40,6 @@ For the existing R02 overnight discovery cells only, assign saved net to the nex
 
 ## Amendment: R02b real-futures overnight accounting
 For the existing discovery-only R02b real near-month futures records, reconstruct the originally selected contract's close and next recorded-session open from the same saved daily bhavcopy dataset. At entry mark at the contract close, include the original modeled entry-side slippage and fee, and allocate residual saved net to next open. Preserve the study's fixed lot sizes and original 1x/2x cash outcomes. Identify the expiry and next-day contract exactly as the original code; missing contract prices stop that cell. Historical daily candles do not establish intraday depth or executable quotes. Do not read any late-period strategy outcome.
+
+## Amendment: R07 recovery of missing 2x cash results and open marks
+For the 16 recorded discovery events and four existing R07 cells, reconstruct the original named option legs, first expiry on/after each event, saved entry and event exit timing, stop and 1x/2x engine calls. Compare each 1x net rupee amount and 2x percentage to the saved source; mark discrepancies instead of treating them as a match. Save actual replay leg fills, exit dates and cost-level net for subsequent day-by-day marks. These are previously seen test data; no new rule or late period, order or live deployment.
