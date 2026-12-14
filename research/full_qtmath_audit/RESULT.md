@@ -31,3 +31,15 @@ All six G1-F 1x CLI logs at trials 1, 10 and 50 are in this folder. The raw 1x o
 `partial_qtmath_summary.csv` includes only A, B, deduplicated A+B and G1-F raw/filtered at 1x. Regime labels use previous available VIX close below 12.565 vs at least 12.565, and omit marks older than 3 calendar days; better observed mean does not establish a predictive edge. 2x columns are blank. `g1f_liquidity_audit.json` includes trade-level observations and exclusions. Source 2x trade P&L was calculated using separately simulated fills and may exit at a different time; mapping it to 1x exit dates without a verified 2x replay would be false. Exact volume for a 2026-10-26 exit file is unavailable locally.
 
 This is still partial: all other index strategies, a robust full inventory, 2x costs, a causal contract-selection rebuild and full missing-data acquisition have not been completed. Do not interpret missing rows as results.
+
+## 14 December: 2x cost update and recovered NIFTY data
+
+Restored missing `2026-10-26.parquet` for NIFTY expiry 2026-10-27 from locally cached `origin/index-data` Git blob, SHA256 c3124075342b952483584706ba44e142533903ade6ac7f742961df58e036e619. The recovered file causes the current engine to stop the 2026-10-23 G1-F trade at 14:09 on 26 Oct: 1x -₹4,827.69 versus previously saved +₹3,727.39; 2x -₹4,955.82 versus saved +₹3,474.02. The old saved result used incomplete data.
+
+Replayed 154 original G1-F entries at 1x/2x with the current engine; no exit-date differences. Restored data and later dated fees change results; max discrepancy from saved is ₹8,555.08 at 1x. Net +₹239,046.55 at 1x and +₹205,490.12 at 2x. The 512-session equity series use observed intermediate marks and each replay's recorded exit P&L; do not use the older daily series as the paired baseline. See g1f_2x_replay_audit.csv and six CLI logs.
+
+CLI annual return/Sharpe: 1x 20.0% / 1.62, 2x 17.7% / 1.42. DSR at 10 trials is 81% / 70%; at 50 trials 51% / 38%. Trial counts are illustrative, not verified. The one-trial CLI verdict is an unadjusted in-sample statistic, not proof. Its VaR explanation is reversed where normal VaR exceeds historical VaR.
+
+Arm A/B fixed-fill 2x cost stress: A net -₹299,612.72, B -₹75,388.78 versus A -₹262,839.90 and B -₹61,304.65 at 1x. They double estimated fees and slippage while holding old fill prices and exit decisions fixed, not full 2x engine replays. Daily files and nine CLI logs are labeled fixedfill_2x.
+
+Other index strategies, 2x liquidity filtering, causal strike selection and a complete master table remain unfinished. With restored data the old saved exit-timestamp filter now retains 153/154, but that filter does not use the corrected exit for the changed trade; no corrected filtered comparison is claimed.
