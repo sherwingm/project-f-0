@@ -714,6 +714,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -30.5
+  },
+  {
+   "at": "13:35:14",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.86,
+   "same_best_bid_pct": 53.3,
+   "same_best_ask_pct": 50.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -41.5
   }
  ],
  "top_gaps": [
@@ -823,6 +837,13 @@
    "at": "09:25"
   },
   {
+   "contract": "GODREJPROP26DEC1920PE",
+   "gap_pct": 1.86,
+   "kotak": 56.45,
+   "upstox": 57.5,
+   "at": "13:35"
+  },
+  {
    "contract": "TATAPOWER26DEC325PE",
    "gap_pct": 1.818,
    "kotak": 5.5,
@@ -849,23 +870,16 @@
    "kotak": 376.25,
    "upstox": 381.85,
    "at": "09:45"
-  },
-  {
-   "contract": "PAGEIND26DEC32000CE",
-   "gap_pct": 1.474,
-   "kotak": 664.95,
-   "upstox": 674.75,
-   "at": "12:25"
   }
  ],
  "day": {
-  "rounds": 51,
-  "contract_quotes": 1530,
+  "rounds": 52,
+  "contract_quotes": 1560,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 53.3,
   "same_best_ask_pct": 53.3,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.7,
-  "upstox_minus_kotak_quote_time_s_median": -40.5
+  "upstox_minus_kotak_quote_time_s_median": -41.0
  }
 }
