@@ -784,9 +784,30 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -49.0
+  },
+  {
+   "at": "14:00:15",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 5.328,
+   "same_best_bid_pct": 46.7,
+   "same_best_ask_pct": 48.3,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.7,
+   "upstox_minus_kotak_quote_time_s_median": -43.0
   }
  ],
  "top_gaps": [
+  {
+   "contract": "MARICO26DEC940PE",
+   "gap_pct": 5.328,
+   "kotak": 12.2,
+   "upstox": 12.85,
+   "at": "14:00"
+  },
   {
    "contract": "MFSL26DEC1400PE",
    "gap_pct": 5.172,
@@ -835,6 +856,13 @@
    "kotak": 67.55,
    "upstox": 69.55,
    "at": "11:40"
+  },
+  {
+   "contract": "MARICO26DEC940CE",
+   "gap_pct": 2.933,
+   "kotak": 18.75,
+   "upstox": 18.2,
+   "at": "14:00"
   },
   {
    "contract": "ACUTAAS26DEC4300CE",
@@ -912,30 +940,16 @@
    "kotak": 5.5,
    "upstox": 5.4,
    "at": "12:45"
-  },
-  {
-   "contract": "SBILIFE26DEC1780PE",
-   "gap_pct": 1.808,
-   "kotak": 35.95,
-   "upstox": 35.3,
-   "at": "12:35"
-  },
-  {
-   "contract": "MOTHERSON26DEC167.5CE",
-   "gap_pct": 1.779,
-   "kotak": 5.06,
-   "upstox": 5.15,
-   "at": "12:15"
   }
  ],
  "day": {
-  "rounds": 56,
-  "contract_quotes": 1680,
+  "rounds": 57,
+  "contract_quotes": 1710,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 53.3,
   "same_best_ask_pct": 53.3,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.7,
-  "upstox_minus_kotak_quote_time_s_median": -41.75
+  "upstox_minus_kotak_quote_time_s_median": -42.0
  }
 }
