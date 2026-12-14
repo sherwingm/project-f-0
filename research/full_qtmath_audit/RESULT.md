@@ -43,3 +43,13 @@ CLI annual return/Sharpe: 1x 20.0% / 1.62, 2x 17.7% / 1.42. DSR at 10 trials is 
 Arm A/B fixed-fill 2x cost stress: A net -₹299,612.72, B -₹75,388.78 versus A -₹262,839.90 and B -₹61,304.65 at 1x. They double estimated fees and slippage while holding old fill prices and exit decisions fixed, not full 2x engine replays. Daily files and nine CLI logs are labeled fixedfill_2x.
 
 Other index strategies, 2x liquidity filtering, causal strike selection and a complete master table remain unfinished. With restored data the old saved exit-timestamp filter now retains 153/154, but that filter does not use the corrected exit for the changed trade; no corrected filtered comparison is claimed.
+
+## Corrected G1-F 1x/2x volume comparison
+
+Both scenarios are now filtered separately at their own actual engine entry and exit minute, after restoring the missing 2026-10-26 file. Each retains 153/154 records; the excluded 2026-10-19 trade has no exact 15:29 exit candle on 2026-10-21. This is a retrospective completeness screen, not a causal trading rule or proof of an absent quote. Recomputed 1x net ₹238,346.81, 2x net ₹205,052.20; raw 154-trade net ₹239,046.55 and ₹205,490.12. At 1x the filtered CLI reports annualized return 19.9%, Sharpe 1.61; at 2x 17.7%, Sharpe 1.42. DSR trial 10: 81% / 70%; trial 50 is in the six saved `g1f_corrected_volume_*` logs. All model, data and selection limitations previously documented apply.
+
+`master_qtmath_partial.csv` collects the available A/B fixed-fill 2x sensitivities and corrected G1-F raw and filtered 1x/2x runs, not a complete master table. Arm 2x fixes previous fills and stops; G1-F re-simulates cost-dependent fills and stop checks. Different data windows and methods preclude a direct fair ranking.
+
+## Remaining index checks
+
+The S3 P4 saved primary-cell records contain 248 sessions from 2024-10-01 to 2025-09-30, all trades closing on the entry day. Comparison with nonempty F&O daily files finds the 2024-11-01 special session absent. There is no saved strategy evaluation for that session, so inserting a zero or calling the resulting series complete would be unsupported. The existing P4 strategy and many other index cells remain unprocessed in this audit; no additional data was fetched in this update. Any later sealed periods remain sealed. Therefore the overall audit and complete master table remain unfinished.
