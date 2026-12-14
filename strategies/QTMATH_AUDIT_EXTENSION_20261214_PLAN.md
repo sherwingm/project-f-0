@@ -49,3 +49,6 @@ Replay only the already saved discovery-day R06 structure/day combinations (shor
 
 ## Amendment: R08 replay to recover missing 2x rupee results
 For previously recorded R08 discovery rows, reconstruct the existing 15-minute first-breakout signal, side, nearest/next expiry and ATM/one-strike-in-the-money offsets exactly as recorded by `index_research/scripts/option_studies.py`; use the original next-session 15:29 exit, 50% stop and S3 cost settings. Compare replay 1x rupees and 2x percentages to the saved records, retain detailed leg/time/cost outputs, and mark discrepancies or missing source data. This does not introduce new signals or parameters and does not reopen late periods.
+
+## Amendment: targeted SENSEX recovery via authenticated Upstox
+The read-only Upstox fetch returned entry candles for two previously skipped SENSEX R1d days and one SENSEX R2 G1 day. Overlay the returned contract-day candles in memory on the original SENSEX chain, apply the engine's original one-source-per-contract merge, and rerun those recorded day/expiry signals at each originally saved lot/cost setting. Require all remaining legs and exit prices; report any skip. The additional recovered P3 entry falls on an event day excluded by the original rule and therefore does not create a baseline trade. Do not change the live store, rules or positions.
