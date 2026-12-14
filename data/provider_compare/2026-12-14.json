@@ -280,6 +280,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.7,
    "upstox_minus_kotak_quote_time_s_median": -19.0
+  },
+  {
+   "at": "11:00:07",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.824,
+   "same_best_bid_pct": 56.7,
+   "same_best_ask_pct": 60.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -85.5
   }
  ],
  "top_gaps": [
@@ -368,6 +382,27 @@
    "at": "10:05"
   },
   {
+   "contract": "UNIONBANK26DEC205PE",
+   "gap_pct": 0.824,
+   "kotak": 6.07,
+   "upstox": 6.02,
+   "at": "11:00"
+  },
+  {
+   "contract": "TRENT26DEC3150PE",
+   "gap_pct": 0.781,
+   "kotak": 64.05,
+   "upstox": 63.55,
+   "at": "11:00"
+  },
+  {
+   "contract": "TRENT26DEC3150CE",
+   "gap_pct": 0.638,
+   "kotak": 86.2,
+   "upstox": 85.65,
+   "at": "11:00"
+  },
+  {
    "contract": "TECHM26DEC960CE",
    "gap_pct": 0.626,
    "kotak": 23.95,
@@ -401,37 +436,16 @@
    "kotak": 57.45,
    "upstox": 57.15,
    "at": "09:25"
-  },
-  {
-   "contract": "TATACONSUM26DEC1160PE",
-   "gap_pct": 0.435,
-   "kotak": 23.0,
-   "upstox": 23.1,
-   "at": "10:55"
-  },
-  {
-   "contract": "ADANIENT26DEC2500CE",
-   "gap_pct": 0.434,
-   "kotak": 69.05,
-   "upstox": 69.35,
-   "at": "09:20"
-  },
-  {
-   "contract": "TCS26DEC2620PE",
-   "gap_pct": 0.342,
-   "kotak": 58.45,
-   "upstox": 58.25,
-   "at": "10:55"
   }
  ],
  "day": {
-  "rounds": 20,
-  "contract_quotes": 600,
+  "rounds": 21,
+  "contract_quotes": 630,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 36.65,
-  "same_best_ask_pct": 41.65,
+  "same_best_bid_pct": 40.0,
+  "same_best_ask_pct": 43.3,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.7,
-  "upstox_minus_kotak_quote_time_s_median": -19.25
+  "upstox_minus_kotak_quote_time_s_median": -19.5
  }
 }
