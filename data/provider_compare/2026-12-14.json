@@ -28,9 +28,30 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 80.0,
    "upstox_minus_kotak_quote_time_s_median": -7.0
+  },
+  {
+   "at": "09:30:02",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 4.104,
+   "same_best_bid_pct": 30.0,
+   "same_best_ask_pct": 23.3,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -1.5
   }
  ],
  "top_gaps": [
+  {
+   "contract": "BAJAJ-AUTO26DEC10300CE",
+   "gap_pct": 4.104,
+   "kotak": 229.05,
+   "upstox": 219.65,
+   "at": "09:30"
+  },
   {
    "contract": "ACUTAAS26DEC4300CE",
    "gap_pct": 2.872,
@@ -39,11 +60,39 @@
    "at": "09:20"
   },
   {
+   "contract": "BAJAJ-AUTO26DEC10300PE",
+   "gap_pct": 2.74,
+   "kotak": 189.8,
+   "upstox": 195.0,
+   "at": "09:30"
+  },
+  {
    "contract": "APOLLOHOSP26DEC9500CE",
    "gap_pct": 1.923,
    "kotak": 260.0,
    "upstox": 255.0,
    "at": "09:25"
+  },
+  {
+   "contract": "BANKBARODA26DEC297.5CE",
+   "gap_pct": 1.399,
+   "kotak": 7.15,
+   "upstox": 7.25,
+   "at": "09:30"
+  },
+  {
+   "contract": "AUROPHARMA26DEC1920CE",
+   "gap_pct": 1.354,
+   "kotak": 44.3,
+   "upstox": 44.9,
+   "at": "09:30"
+  },
+  {
+   "contract": "AUBANK26DEC970CE",
+   "gap_pct": 0.61,
+   "kotak": 24.6,
+   "upstox": 24.75,
+   "at": "09:30"
   },
   {
    "contract": "ASIANPAINT26DEC2640CE",
@@ -60,11 +109,39 @@
    "at": "09:20"
   },
   {
+   "contract": "BAJFINANCE26DEC1100CE",
+   "gap_pct": 0.195,
+   "kotak": 25.7,
+   "upstox": 25.75,
+   "at": "09:30"
+  },
+  {
+   "contract": "BAJAJ-AUTO26DECFUT",
+   "gap_pct": 0.145,
+   "kotak": 10345.0,
+   "upstox": 10330.0,
+   "at": "09:30"
+  },
+  {
+   "contract": "BANKBARODA26DECFUT",
+   "gap_pct": 0.101,
+   "kotak": 298.0,
+   "upstox": 298.3,
+   "at": "09:30"
+  },
+  {
    "contract": "ADANIGREEN26DECFUT",
    "gap_pct": 0.06,
    "kotak": 1161.0,
    "upstox": 1161.7,
    "at": "09:20"
+  },
+  {
+   "contract": "BAJFINANCE26DECFUT",
+   "gap_pct": 0.027,
+   "kotak": 1103.3,
+   "upstox": 1103.0,
+   "at": "09:30"
   },
   {
    "contract": "360ONE26DEC1260CE",
@@ -107,79 +184,16 @@
    "kotak": 7500.0,
    "upstox": 7500.0,
    "at": "09:20"
-  },
-  {
-   "contract": "ABCAPITAL26DEC415CE",
-   "gap_pct": 0.0,
-   "kotak": 10.2,
-   "upstox": 10.2,
-   "at": "09:20"
-  },
-  {
-   "contract": "ABCAPITAL26DEC415PE",
-   "gap_pct": 0.0,
-   "kotak": 9.75,
-   "upstox": 9.75,
-   "at": "09:20"
-  },
-  {
-   "contract": "ABCAPITAL26DECFUT",
-   "gap_pct": 0.0,
-   "kotak": 415.95,
-   "upstox": 415.95,
-   "at": "09:20"
-  },
-  {
-   "contract": "ACUTAAS26DEC4300PE",
-   "gap_pct": 0.0,
-   "kotak": 165.0,
-   "upstox": 165.0,
-   "at": "09:20"
-  },
-  {
-   "contract": "ACUTAAS26DECFUT",
-   "gap_pct": 0.0,
-   "kotak": 4312.0,
-   "upstox": 4312.0,
-   "at": "09:20"
-  },
-  {
-   "contract": "ADANIENSOL26DEC1340CE",
-   "gap_pct": 0.0,
-   "kotak": 41.15,
-   "upstox": 41.15,
-   "at": "09:20"
-  },
-  {
-   "contract": "ADANIENSOL26DEC1340PE",
-   "gap_pct": 0.0,
-   "kotak": 50.7,
-   "upstox": 50.7,
-   "at": "09:20"
-  },
-  {
-   "contract": "ADANIENSOL26DECFUT",
-   "gap_pct": 0.0,
-   "kotak": 1338.5,
-   "upstox": 1338.5,
-   "at": "09:20"
-  },
-  {
-   "contract": "ADANIENT26DEC2500PE",
-   "gap_pct": 0.0,
-   "kotak": 72.0,
-   "upstox": 72.0,
-   "at": "09:20"
   }
  ],
  "day": {
-  "rounds": 2,
-  "contract_quotes": 60,
+  "rounds": 3,
+  "contract_quotes": 90,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 21.65,
-  "same_best_ask_pct": 23.85,
+  "same_best_bid_pct": 30.0,
+  "same_best_ask_pct": 23.3,
   "volume_ratio_median": 1.0,
-  "oi_same_pct": 85.0,
-  "upstox_minus_kotak_quote_time_s_median": -8.75
+  "oi_same_pct": 90.0,
+  "upstox_minus_kotak_quote_time_s_median": -7.0
  }
 }
