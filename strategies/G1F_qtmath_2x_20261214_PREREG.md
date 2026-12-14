@@ -1,0 +1,3 @@
+# G1-F 2x cost historical replay audit
+
+14 December 2026. Re-run the existing G1-F strategy and selected historical entries using the project's `scanner.s3_engine.run_day` with cost_mult=1 and 2, same entry, expiry and next-session 15:29 exit with existing 50% stop. Double both modeled slippage and charges in 2x through the existing engine. Compare each 2x saved P&L and flag discrepancies, stop changes, missing bars and expiry; do not replace missing bars. Index-store data, timestamps and calendar provenance recorded. Actual up/down mark-to-market attribution for 2x must use each run's own exit date. No modified trading rules, no live actions. The data is in-sample and fees versioned in the current engine differ slightly from the originally recorded fees.
