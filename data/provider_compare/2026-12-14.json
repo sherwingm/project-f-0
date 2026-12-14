@@ -126,6 +126,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -5.0
+  },
+  {
+   "at": "10:05:04",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.969,
+   "same_best_bid_pct": 40.0,
+   "same_best_ask_pct": 50.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -35.0
   }
  ],
  "top_gaps": [
@@ -184,6 +198,13 @@
    "kotak": 297.4,
    "upstox": 294.4,
    "at": "09:45"
+  },
+  {
+   "contract": "ICICIBANK26DEC1670PE",
+   "gap_pct": 0.969,
+   "kotak": 20.65,
+   "upstox": 20.45,
+   "at": "10:05"
   },
   {
    "contract": "AUBANK26DEC970CE",
@@ -261,23 +282,16 @@
    "kotak": 305.0,
    "upstox": 304.7,
    "at": "09:35"
-  },
-  {
-   "contract": "HINDALCO26DECFUT",
-   "gap_pct": 0.065,
-   "kotak": 922.0,
-   "upstox": 922.6,
-   "at": "10:00"
   }
  ],
  "day": {
-  "rounds": 9,
-  "contract_quotes": 270,
+  "rounds": 10,
+  "contract_quotes": 300,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 30.0,
-  "same_best_ask_pct": 30.0,
+  "same_best_ask_pct": 30.5,
   "volume_ratio_median": 1.0,
-  "oi_same_pct": 96.7,
-  "upstox_minus_kotak_quote_time_s_median": -9.5
+  "oi_same_pct": 98.35,
+  "upstox_minus_kotak_quote_time_s_median": -10.0
  }
 }
