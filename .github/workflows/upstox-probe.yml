@@ -14,11 +14,11 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install requests
-      - name: Probe
+      - name: Fetch recorded index gaps
         env:
           UPSTOX_ANALYTICS_TOKEN: ${{ secrets.UPSTOX_ANALYTICS_TOKEN }}
-        run: python -m scanner.upstox_probe
+        run: python -m research.full_qtmath_audit.fetch_upstox_extra
       - uses: actions/upload-artifact@v4
         with:
-          name: upstox-probe
-          path: data/results/upstox_probe.json
+          name: additional-upstox-gaps
+          path: additional_upstox_artifact/
