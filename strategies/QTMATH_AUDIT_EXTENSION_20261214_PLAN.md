@@ -97,3 +97,6 @@ The earlier inventory mistakenly treated S3_B2_hold and S3_PUT1_hold as sealed h
 
 ## Amendment: original fee table in holding studies
 After the first reconstruction attempt produced fill/net mismatches, direct checks showed the saved holding-study entry/exit fills match, while the recorded fees use the undated default rate table (e.g. 1 October 2025 saved INR 74.52 versus dated INR 68.72). Recompute using the original undated charges for baseline reconciliation and fixed-decision 2x stress, explicitly noting these fees are not historical-date rates. Preserve all other rules and marks. Remaining fill/price mismatches stay errors.
+
+## Amendment: source-revised holding-study dates
+The fixed-decision accounting reconciled all recorded B2/PUT1 day-exit cohorts, but overnight cohorts each differed on 19 and 23 October 2026 after the option files were expanded. For those saved entry days and existing variants only, reconstruct the original B2/PUT1 exit schedule and rerun the unchanged 1x stop engine with revised in-memory source overlays; verify the entry signal and record revised fills, exits and P&L against the old record. Then apply the registered 2x fixed-decision cost stress to the revised 1x decision timestamps, with original undated fees. Missing data or unresolved mismatches remain explicit; no new exit rule, deployment or order.
