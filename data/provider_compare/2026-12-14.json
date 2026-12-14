@@ -448,6 +448,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -47.0
+  },
+  {
+   "at": "12:00:10",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.184,
+   "same_best_bid_pct": 63.3,
+   "same_best_ask_pct": 76.7,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -36.0
   }
  ],
  "top_gaps": [
@@ -557,6 +571,13 @@
    "at": "11:20"
   },
   {
+   "contract": "JSWSTEEL26DEC1310CE",
+   "gap_pct": 1.184,
+   "kotak": 29.55,
+   "upstox": 29.9,
+   "at": "12:00"
+  },
+  {
    "contract": "INDHOTEL26DEC900PE",
    "gap_pct": 1.166,
    "kotak": 17.15,
@@ -583,18 +604,11 @@
    "kotak": 297.4,
    "upstox": 294.4,
    "at": "09:45"
-  },
-  {
-   "contract": "ICICIBANK26DEC1670PE",
-   "gap_pct": 0.969,
-   "kotak": 20.65,
-   "upstox": 20.45,
-   "at": "10:05"
   }
  ],
  "day": {
-  "rounds": 32,
-  "contract_quotes": 960,
+  "rounds": 33,
+  "contract_quotes": 990,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 46.7,
   "same_best_ask_pct": 46.7,
