@@ -896,6 +896,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -31.5
+  },
+  {
+   "at": "14:40:18",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 3.803,
+   "same_best_bid_pct": 70.0,
+   "same_best_ask_pct": 80.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -70.5
   }
  ],
  "top_gaps": [
@@ -933,6 +947,13 @@
    "kotak": 229.05,
    "upstox": 219.65,
    "at": "09:30"
+  },
+  {
+   "contract": "UNOMINDA26DEC1420PE",
+   "gap_pct": 3.803,
+   "kotak": 35.5,
+   "upstox": 36.85,
+   "at": "14:40"
   },
   {
    "contract": "ONGC26DEC219.5PE",
@@ -1031,23 +1052,16 @@
    "kotak": 3.83,
    "upstox": 3.75,
    "at": "11:40"
-  },
-  {
-   "contract": "CONCOR26DEC405CE",
-   "gap_pct": 2.083,
-   "kotak": 9.6,
-   "upstox": 9.4,
-   "at": "13:20"
   }
  ],
  "day": {
-  "rounds": 64,
-  "contract_quotes": 1920,
+  "rounds": 65,
+  "contract_quotes": 1950,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 53.3,
   "same_best_ask_pct": 53.3,
   "volume_ratio_median": 1.0,
-  "oi_same_pct": 98.35,
-  "upstox_minus_kotak_quote_time_s_median": -42.5
+  "oi_same_pct": 100.0,
+  "upstox_minus_kotak_quote_time_s_median": -43.0
  }
 }
