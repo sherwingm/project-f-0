@@ -100,3 +100,6 @@ After the first reconstruction attempt produced fill/net mismatches, direct chec
 
 ## Amendment: source-revised holding-study dates
 The fixed-decision accounting reconciled all recorded B2/PUT1 day-exit cohorts, but overnight cohorts each differed on 19 and 23 October 2026 after the option files were expanded. For those saved entry days and existing variants only, reconstruct the original B2/PUT1 exit schedule and rerun the unchanged 1x stop engine with revised in-memory source overlays; verify the entry signal and record revised fills, exits and P&L against the old record. Then apply the registered 2x fixed-decision cost stress to the revised 1x decision timestamps, with original undated fees. Missing data or unresolved mismatches remain explicit; no new exit rule, deployment or order.
+
+### Post-close integrity diagnostic
+For saved G1-F positions still open after 15:30 on or after 3 August 2026, inspect available positive-volume contract candles 15:31–15:39 against the original 50% stop at each existing cost multiplier. Record missing candles separately; do not change live rules or interpret absent bars as proof of no stop. This is an integrity check, not a new strategy or optimization.
