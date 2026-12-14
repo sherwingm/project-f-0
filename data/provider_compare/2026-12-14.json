@@ -574,6 +574,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -23.0
+  },
+  {
+   "at": "12:45:12",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.818,
+   "same_best_bid_pct": 63.3,
+   "same_best_ask_pct": 70.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -45.5
   }
  ],
  "top_gaps": [
@@ -662,6 +676,13 @@
    "at": "09:25"
   },
   {
+   "contract": "TATAPOWER26DEC325PE",
+   "gap_pct": 1.818,
+   "kotak": 5.5,
+   "upstox": 5.4,
+   "at": "12:45"
+  },
+  {
    "contract": "SBILIFE26DEC1780PE",
    "gap_pct": 1.808,
    "kotak": 35.95,
@@ -709,23 +730,16 @@
    "kotak": 21.85,
    "upstox": 21.55,
    "at": "12:35"
-  },
-  {
-   "contract": "AUROPHARMA26DEC1920CE",
-   "gap_pct": 1.354,
-   "kotak": 44.3,
-   "upstox": 44.9,
-   "at": "09:30"
   }
  ],
  "day": {
-  "rounds": 41,
-  "contract_quotes": 1230,
+  "rounds": 42,
+  "contract_quotes": 1260,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 50.0,
-  "same_best_ask_pct": 50.0,
+  "same_best_ask_pct": 51.65,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.7,
-  "upstox_minus_kotak_quote_time_s_median": -36.5
+  "upstox_minus_kotak_quote_time_s_median": -36.75
  }
 }
