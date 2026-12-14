@@ -20,3 +20,6 @@ After the previous corrected G1-F figures were seen, comparison against origin/i
 
 ## Amendment: existing index trades on revised source days
 The updated branch comparison also found revised file sizes for recorded B1, B2 and G1 primary-trade days, in addition to the previously missing-price trades. Re-run the unchanged original primary strategies on those specific recorded days using the fetched contract-day files at both cost levels; recompute B1 signal because its rule depends on option volume. Record any changed signal, fills, exits, or net versus the saved result. These targeted checks cannot establish whole-sample source identity.
+
+## Amendment: P4 endpoint-volume subset
+Extend the same exact entry/actual exit candle-volume descriptive screen to the already inspected P4 primary-cell sample at 1x and 2x, using its saved 248-session series and preserving its known missing session/price limitations. No parameter or rule changes.
