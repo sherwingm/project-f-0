@@ -13,12 +13,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install requests
-      - name: Probe
+      - run: pip install requests pandas
+      - name: Fetch targeted historical gaps
         env:
           UPSTOX_ANALYTICS_TOKEN: ${{ secrets.UPSTOX_ANALYTICS_TOKEN }}
-        run: python -m scanner.upstox_probe
+        run: python -m research.full_qtmath_audit.fetch_upstox_targeted
       - uses: actions/upload-artifact@v4
         with:
-          name: upstox-probe
-          path: data/results/upstox_probe.json
+          name: targeted-upstox-gaps
+          path: targeted_upstox_artifact/
