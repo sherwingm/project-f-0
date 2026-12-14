@@ -756,6 +756,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -37.0
+  },
+  {
+   "at": "13:50:15",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.961,
+   "same_best_bid_pct": 70.0,
+   "same_best_ask_pct": 63.3,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.7,
+   "upstox_minus_kotak_quote_time_s_median": -91.0
   }
  ],
  "top_gaps": [
@@ -858,6 +872,13 @@
    "at": "13:20"
   },
   {
+   "contract": "ITC26DEC300PE",
+   "gap_pct": 1.961,
+   "kotak": 5.1,
+   "upstox": 5.2,
+   "at": "13:50"
+  },
+  {
    "contract": "APOLLOHOSP26DEC9500CE",
    "gap_pct": 1.923,
    "kotak": 260.0,
@@ -891,23 +912,16 @@
    "kotak": 5.06,
    "upstox": 5.15,
    "at": "12:15"
-  },
-  {
-   "contract": "INDUSTOWER26DEC375CE",
-   "gap_pct": 1.775,
-   "kotak": 8.45,
-   "upstox": 8.3,
-   "at": "13:45"
   }
  ],
  "day": {
-  "rounds": 54,
-  "contract_quotes": 1620,
+  "rounds": 55,
+  "contract_quotes": 1650,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 53.3,
   "same_best_ask_pct": 53.3,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.7,
-  "upstox_minus_kotak_quote_time_s_median": -41.0
+  "upstox_minus_kotak_quote_time_s_median": -41.5
  }
 }
