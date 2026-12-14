@@ -17,3 +17,6 @@ Apply the same descriptive exact-entry/exact-actual-exit positive-volume subset 
 
 ## Amendment: G1-F source revision found
 After the previous corrected G1-F figures were seen, comparison against origin/index-data found three entry/exit files with differing sizes (19, 21 and 23 October 2026, expiry 27 October). The updated 21 October file contains the previously missing exact 15:29 exit candle for the 19 October trade, with volume 26,000. Retrieve the changed files separately and replay affected saved G1-F entries at both costs using the existing engine; identify changed prices and exit times. The original 153-trade volume subset is therefore superseded for the updated source. Do not represent a targeted replay as a full revised-source portfolio replay.
+
+## Amendment: existing index trades on revised source days
+The updated branch comparison also found revised file sizes for recorded B1, B2 and G1 primary-trade days, in addition to the previously missing-price trades. Re-run the unchanged original primary strategies on those specific recorded days using the fetched contract-day files at both cost levels; recompute B1 signal because its rule depends on option volume. Record any changed signal, fills, exits, or net versus the saved result. These targeted checks cannot establish whole-sample source identity.
