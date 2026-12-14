@@ -826,6 +826,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -54.0
+  },
+  {
+   "at": "14:15:16",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 3.367,
+   "same_best_bid_pct": 36.7,
+   "same_best_ask_pct": 33.3,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.7,
+   "upstox_minus_kotak_quote_time_s_median": -100.0
   }
  ],
  "top_gaps": [
@@ -870,6 +884,13 @@
    "kotak": 3.4,
    "upstox": 3.52,
    "at": "14:10"
+  },
+  {
+   "contract": "PGEL26DEC540PE",
+   "gap_pct": 3.367,
+   "kotak": 14.85,
+   "upstox": 14.35,
+   "at": "14:15"
   },
   {
    "contract": "MFSL26DEC1400CE",
@@ -961,23 +982,16 @@
    "kotak": 9.6,
    "upstox": 9.4,
    "at": "13:20"
-  },
-  {
-   "contract": "ITC26DEC300PE",
-   "gap_pct": 1.961,
-   "kotak": 5.1,
-   "upstox": 5.2,
-   "at": "13:50"
   }
  ],
  "day": {
-  "rounds": 59,
-  "contract_quotes": 1770,
+  "rounds": 60,
+  "contract_quotes": 1800,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 53.3,
   "same_best_ask_pct": 53.3,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.7,
-  "upstox_minus_kotak_quote_time_s_median": -42.0
+  "upstox_minus_kotak_quote_time_s_median": -42.5
  }
 }
