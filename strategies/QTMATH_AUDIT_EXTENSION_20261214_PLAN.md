@@ -8,3 +8,6 @@ For named S3 index primary baselines with unambiguous existing saved selections 
 
 ## Amendment: recorded exit timestamp
 After the first endpoint-screen output, inspection of `scanner/armab_minutes.py` showed its LIVE-CLOSE exit uses the last available candle, not necessarily 15:29. In 28/140 A exits the last stored timestamp is 15:39. Recompute the endpoint screen against the actual last candle used by the historical engine, and separately flag post-15:30 timestamps as suspect; do not silently treat them as exchange-session executions. The previous 15:29-screen figures are superseded. The daily account still uses the separately documented 15:29 marks for positions remaining open.
+
+## Amendment: newly fetched index-data blobs
+After inspecting recorded outcomes, the updated origin/index-data contains five B2 and one G1 formerly missing exact entry bars in October 2026. Replay only those previously recorded missing-price primary-cell signals using the unchanged original B2/G1 engines and each recovered day/expiry file, at both original cost settings. Verify signal and entry strike against the saved missing-price row; report failures. This is a targeted repair, not a full replay of all potentially revised source days, and earlier missing prices and special sessions remain limitations. Retain baseline recorded-sample outputs separately.
