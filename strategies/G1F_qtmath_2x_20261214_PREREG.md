@@ -1,3 +1,7 @@
 # G1-F 2x cost historical replay audit
 
 14 December 2026. Re-run the existing G1-F strategy and selected historical entries using the project's `scanner.s3_engine.run_day` with cost_mult=1 and 2, same entry, expiry and next-session 15:29 exit with existing 50% stop. Double both modeled slippage and charges in 2x through the existing engine. Compare each 2x saved P&L and flag discrepancies, stop changes, missing bars and expiry; do not replace missing bars. Index-store data, timestamps and calendar provenance recorded. Actual up/down mark-to-market attribution for 2x must use each run's own exit date. No modified trading rules, no live actions. The data is in-sample and fees versioned in the current engine differ slightly from the originally recorded fees.
+
+## Restored-file correction
+
+After the first engine replay, the missing 2026-10-26 NIFTY expiry 2026-10-27 option file was restored from the local `origin/index-data` Git object (SHA-256 c3124075342b952483584706ba44e142533903ade6ac7f742961df58e036e619). One previously saved 2026-10-23 trade materially disagrees: it now stops out instead of closing in profit, an ₹8,555 difference at 1x. Do not silently mix saved 1x results with the newly replayed 2x results. Use the same current-engine replay and restored data for both series, report the difference to prior saved results, use each run's own exit timestamps, and only then run the specified CLI sensitivities. This amendment follows viewing the replay output; the result remains descriptive and not independent.
