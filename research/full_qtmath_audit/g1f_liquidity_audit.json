@@ -2422,9 +2422,9 @@
       "expiry": "2026-10-27",
       "strike": 22700.0,
       "entry_volume": 2843620,
-      "exit_volume": null,
+      "exit_volume": 1351805,
       "entry_vwap_proxy": 138.16666666666666,
-      "eligibility": "unobserved_or_zero",
+      "eligibility": "observed_volume_both",
       "pnl": {
         "2026-10-23": 3767.850000000002,
         "2026-10-26": -40.46000000000231
@@ -2440,11 +2440,11 @@
       "final_equity": 747046.0800000001
     },
     "volume_filtered": {
-      "selected": 152,
+      "selected": 153,
       "sessions": 512,
       "start": "2024-10-01",
       "end": "2026-10-26",
-      "final_equity": 742618.9500000001
+      "final_equity": 746346.3400000001
     }
   }
 }
