@@ -1008,6 +1008,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -31.0
+  },
+  {
+   "at": "15:20:19",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 4.002,
+   "same_best_bid_pct": 43.3,
+   "same_best_ask_pct": 63.3,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -31.5
   }
  ],
  "top_gaps": [
@@ -1045,6 +1059,13 @@
    "kotak": 229.05,
    "upstox": 219.65,
    "at": "09:30"
+  },
+  {
+   "contract": "GLENMARK26DEC2940PE",
+   "gap_pct": 4.002,
+   "kotak": 83.7,
+   "upstox": 87.05,
+   "at": "15:20"
   },
   {
    "contract": "UNOMINDA26DEC1420PE",
@@ -1143,23 +1164,16 @@
    "kotak": 5.39,
    "upstox": 5.26,
    "at": "11:20"
-  },
-  {
-   "contract": "ONGC26DEC219.5CE",
-   "gap_pct": 2.349,
-   "kotak": 2.98,
-   "upstox": 2.91,
-   "at": "14:10"
   }
  ],
  "day": {
-  "rounds": 72,
-  "contract_quotes": 2160,
+  "rounds": 73,
+  "contract_quotes": 2190,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 53.3,
   "same_best_ask_pct": 53.3,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -42.5
+  "upstox_minus_kotak_quote_time_s_median": -42.0
  }
 }
