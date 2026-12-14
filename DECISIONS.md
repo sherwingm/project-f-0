@@ -535,3 +535,6 @@ Expanded independent-path target replay yields 49 selected target closures but o
 
 ### 13 Dec 2026 — existing Arm A/B qtmath validation
 Standard qtmath-check reports no evidence of edge on all nine requested checks using saved LIVE-CLOSE baseline daily account returns. The 55 Arm B trades are a subset of Arm A, so deduplicated A+B equals A. Historical zero-volume marks and entry-day-volume selection remain. No rule changes. See research/arm_ab_qtmath/RESULT.md.
+
+## 2026-12-14: qtmath audit interpretation
+Existing historical results remain descriptive research, not evidence authorizing promotion or sizing. Arm A/B retain entry-day-volume look-ahead; endpoint volume screens are retrospective. G1-F positive in-sample metrics do not validate live profitability. Missing marks and exhausted-equity scenarios remain explicitly incomplete. See `research/full_qtmath_audit/RESULT_CURRENT_20261214.md`.

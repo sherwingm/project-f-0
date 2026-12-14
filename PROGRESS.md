@@ -1275,3 +1275,6 @@ Reconstructed 459-session account series, including two special sessions; nine r
 
 ## 2026-12-14: qtmath audit extension (E-20261214-QTMATH-EXT)
 Corrected retrospective S1 endpoint screens, checked index primary baselines and recovered six missing-price replays; updated a G1-F outcome from newer source data. Incomplete research audit; no live changes. See research/full_qtmath_audit/RESULT_EXTENSION_20261214.md.
+
+## 2026-12-14: qtmath full scoped audit
+367 existing cell/screen rows: 341 computed, 20 lack historical marks, six exhaust simulated equity. Corrected 15:39 session interpretation and checked 22 held G1-F days for omitted post-15:30 stops. Full details: `research/full_qtmath_audit/RESULT_CURRENT_20261214.md`. No live changes.
