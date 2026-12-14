@@ -1,0 +1,184 @@
+[
+  {
+    "strategy": "B1",
+    "scale": 1,
+    "sessions": 512,
+    "recorded_rows": 488,
+    "trade_count": 488,
+    "missing_price_or_expiry": 0,
+    "missing_details": [],
+    "absent_rows": 24,
+    "net_rs": -143990.71,
+    "special_sessions_omitted": [
+      "2024-11-01",
+      "2025-10-21"
+    ]
+  },
+  {
+    "strategy": "B1",
+    "scale": 2,
+    "sessions": 512,
+    "recorded_rows": 488,
+    "trade_count": 488,
+    "missing_price_or_expiry": 0,
+    "missing_details": [],
+    "absent_rows": 24,
+    "net_rs": -230385.37,
+    "special_sessions_omitted": [
+      "2024-11-01",
+      "2025-10-21"
+    ]
+  },
+  {
+    "strategy": "B2",
+    "scale": 1,
+    "sessions": 512,
+    "recorded_rows": 439,
+    "trade_count": 430,
+    "missing_price_or_expiry": 9,
+    "missing_details": [
+      {
+        "day": "2024-12-20",
+        "skip": "no price 23850 PE at 10:12"
+      },
+      {
+        "day": "2024-12-23",
+        "skip": "no price 23850 CE at 11:14"
+      },
+      {
+        "day": "2024-12-24",
+        "skip": "no price 23800 CE at 10:16"
+      },
+      {
+        "day": "2025-09-25",
+        "skip": "no price 25000 PE at 11:57"
+      },
+      {
+        "day": "2026-10-21",
+        "skip": "no price 22950 PE at 10:23"
+      },
+      {
+        "day": "2026-10-22",
+        "skip": "no price 22750 CE at 10:38"
+      },
+      {
+        "day": "2026-10-26",
+        "skip": "no price 22700 CE at 10:09"
+      },
+      {
+        "day": "2026-10-27",
+        "skip": "no price 22750 CE at 10:15"
+      },
+      {
+        "day": "2026-10-28",
+        "skip": "no price 22500 PE at 10:32"
+      }
+    ],
+    "absent_rows": 73,
+    "net_rs": -140716.23,
+    "special_sessions_omitted": [
+      "2024-11-01",
+      "2025-10-21"
+    ]
+  },
+  {
+    "strategy": "B2",
+    "scale": 2,
+    "sessions": 512,
+    "recorded_rows": 439,
+    "trade_count": 430,
+    "missing_price_or_expiry": 9,
+    "missing_details": [
+      {
+        "day": "2024-12-20",
+        "skip": "no price 23850 PE at 10:12"
+      },
+      {
+        "day": "2024-12-23",
+        "skip": "no price 23850 CE at 11:14"
+      },
+      {
+        "day": "2024-12-24",
+        "skip": "no price 23800 CE at 10:16"
+      },
+      {
+        "day": "2025-09-25",
+        "skip": "no price 25000 PE at 11:57"
+      },
+      {
+        "day": "2026-10-21",
+        "skip": "no price 22950 PE at 10:23"
+      },
+      {
+        "day": "2026-10-22",
+        "skip": "no price 22750 CE at 10:38"
+      },
+      {
+        "day": "2026-10-26",
+        "skip": "no price 22700 CE at 10:09"
+      },
+      {
+        "day": "2026-10-27",
+        "skip": "no price 22750 CE at 10:15"
+      },
+      {
+        "day": "2026-10-28",
+        "skip": "no price 22500 PE at 10:32"
+      }
+    ],
+    "absent_rows": 73,
+    "net_rs": -214658.39,
+    "special_sessions_omitted": [
+      "2024-11-01",
+      "2025-10-21"
+    ]
+  },
+  {
+    "strategy": "G1",
+    "scale": 1,
+    "sessions": 512,
+    "recorded_rows": 35,
+    "trade_count": 33,
+    "missing_price_or_expiry": 2,
+    "missing_details": [
+      {
+        "day": "2024-12-23",
+        "skip": "no price 23800 CE at 09:30"
+      },
+      {
+        "day": "2026-10-21",
+        "skip": "no price 23100 CE at 09:30"
+      }
+    ],
+    "absent_rows": 477,
+    "net_rs": -13724.87,
+    "special_sessions_omitted": [
+      "2024-11-01",
+      "2025-10-21"
+    ]
+  },
+  {
+    "strategy": "G1",
+    "scale": 2,
+    "sessions": 512,
+    "recorded_rows": 35,
+    "trade_count": 33,
+    "missing_price_or_expiry": 2,
+    "missing_details": [
+      {
+        "day": "2024-12-23",
+        "skip": "no price 23800 CE at 09:30"
+      },
+      {
+        "day": "2026-10-21",
+        "skip": "no price 23100 CE at 09:30"
+      }
+    ],
+    "absent_rows": 477,
+    "net_rs": -20355.87,
+    "special_sessions_omitted": [
+      "2024-11-01",
+      "2025-10-21"
+    ]
+  }
+]
