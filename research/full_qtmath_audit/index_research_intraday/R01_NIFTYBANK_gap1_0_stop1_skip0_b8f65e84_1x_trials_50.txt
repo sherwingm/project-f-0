@@ -1,0 +1,23 @@
+Verdict: NO EVIDENCE OF EDGE
+
+Observations      542   trials tried 50
+Return / Vol      8.9% / 10.5% per year
+Sharpe            0.85  (t=1.24, two-sided p=0.215)
+PSR / DSR         91% / 13%
+Min track record  never at this Sharpe
+Max drawdown      8.4%  (longest under water 284 periods)
+VaR 95%           0.41% hist / 1.09% normal
+ES  95%           0.95% hist / 1.36% normal
+Skew / Kurtosis   3.65 / 46.7
+Kelly             full 8.1x, half 4.0x
+
+Why:
+  - Sharpe 0.85 over 2.2 years is not significant at 5% (t=1.2, one-sided p=0.108).
+  - Probabilistic Sharpe: 91% chance the true Sharpe is above zero (need 97.5%).
+  - After 50 trials the luckiest worthless strategy would show a Sharpe near 1.55; deflated probability is 13%.
+  - Sharpe is not above the luck benchmark, so no track record length would be enough.
+  - Max drawdown 8.4%; longest time under water 284 periods.
+  - Fat left tail (skew 3.65, kurtosis 46.7): normal VaR 1.1% understates the historical 0.4%.
+  - Full Kelly is 8.1x, but it assumes your measured mean is exact; half Kelly (4.0x) is the usual ceiling.
+
+Statistical check, not proof. It cannot see look-ahead bias, costs or regime change.

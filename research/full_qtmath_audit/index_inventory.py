@@ -6,7 +6,7 @@ ROOT=Path(r'C:\Users\sherw\project-f-0');HERE=Path(__file__).resolve().parent
 rows=[]
 for p in sorted((ROOT/'data/results').glob('S3*_report.md')):
     name=p.stem.removesuffix('_report')
-    if 'hold' in name.lower():
+    if 'holdout' in name.lower():
         rows.append(dict(name=name,source=str(p),status='protected holdout: not opened',instrument='unknown'));continue
     content=p.read_text(encoding='utf8');title=content.splitlines()[0] if content else ''
     instr='SENSEX' if 'SENSEX' in title.upper() else ('NIFTY' if 'NIFTY' in title.upper() else 'unverified')

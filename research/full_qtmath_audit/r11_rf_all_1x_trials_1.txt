@@ -1,0 +1,22 @@
+Verdict: EDGE LOOKS REAL
+
+Observations      989   trials tried 1
+Return / Vol      18.1% / 17.4% per year
+Sharpe            1.04  (t=2.06, two-sided p=0.039)
+PSR / DSR         98% / n/a (1 trial)
+Min track record  620 periods
+Max drawdown      13.8%  (longest under water 186 periods)
+VaR 95%           1.42% hist / 1.80% normal
+ES  95%           2.29% hist / 2.26% normal
+Skew / Kurtosis   0.42 / 9.5
+Kelly             full 6.0x, half 3.0x
+
+Why:
+  - Sharpe 1.04 over 3.9 years is significant at 5% (t=2.1, one-sided p=0.020).
+  - Probabilistic Sharpe: 98% chance the true Sharpe is above zero (need 97.5%).
+  - Track record is long enough: about 620 periods needed, you have 989.
+  - Max drawdown 13.8%; longest time under water 186 periods.
+  - Fat left tail (skew 0.42, kurtosis 9.5): normal VaR 1.8% understates the historical 1.4%.
+  - Full Kelly is 6.0x, but it assumes your measured mean is exact; half Kelly (3.0x) is the usual ceiling.
+
+Statistical check, not proof. It cannot see look-ahead bias, costs or regime change.

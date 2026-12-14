@@ -1,0 +1,22 @@
+Verdict: PROMISING BUT UNPROVEN
+
+Observations      542   trials tried 1
+Return / Vol      6.1% / 7.4% per year
+Sharpe            0.83  (t=1.22, two-sided p=0.224)
+PSR / DSR         90% / n/a (1 trial)
+Min track record  919 periods
+Max drawdown      5.9%  (longest under water 373 periods)
+VaR 95%           0.00% hist / 0.77% normal
+ES  95%           0.00% hist / 0.96% normal
+Skew / Kurtosis   2.05 / 47.4
+Kelly             full 11.2x, half 5.6x
+
+Why:
+  - Sharpe 0.83 over 2.2 years is not significant at 5% (t=1.2, one-sided p=0.112).
+  - Probabilistic Sharpe: 90% chance the true Sharpe is above zero (need 97.5%).
+  - You need about 3.6 years of data (919 periods) at this Sharpe; you have 2.2 years.
+  - Max drawdown 5.9%; longest time under water 373 periods.
+  - Fat left tail (skew 2.05, kurtosis 47.4): normal VaR 0.8% understates the historical 0.0%.
+  - Full Kelly is 11.2x, but it assumes your measured mean is exact; half Kelly (5.6x) is the usual ceiling.
+
+Statistical check, not proof. It cannot see look-ahead bias, costs or regime change.

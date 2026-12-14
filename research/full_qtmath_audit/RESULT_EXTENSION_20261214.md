@@ -1,6 +1,6 @@
 # Qtmath audit extension — 14 December 2026
 
-This is an **incomplete** in-sample research audit. Saved option-candle simulations are not live fills. No live code, strategy rules, services or orders were changed. Plans and amendments: `strategies/QTMATH_AUDIT_EXTENSION_20261214_PLAN.md`. The full inventory is `index_strategy_inventory.csv`; 49 named report/family entries have not received a qtmath audit and 2 protected holdout report entries were not opened. A report/family entry is not necessarily a distinct live strategy.
+This is an **incomplete**, earlier in-sample research audit. Saved option-candle simulations are not live fills. No live code, strategy rules, services or orders were changed. Plans and amendments: `strategies/QTMATH_AUDIT_EXTENSION_20261214_PLAN.md`. The newer `master_inventory_coverage.csv` supersedes the original 49-entry count. Correction: the two reports whose names contained `hold` were descriptive overnight-holding studies, not sealed holdouts. A report/family entry is not necessarily a distinct live strategy.
 
 ## Source revision and G1-F
 
@@ -12,7 +12,7 @@ The new 2026-10-21 file contains a positive-volume 15:29 PE bar for the G1-F ent
 
 `arm_volume_screen.py` uses the existing 09:16 entry and the last stored exit candle actually used by the baseline engine; positive minute volume at both retains A 80/140 and B 31/55. 1x retained net A -INR 313,474.12 and B -INR 95,391.36; 2x fixed-fill stress A -INR 331,143.74 and B -INR 101,792.47. Annualized return / Sharpe are A -52.4% / -2.91 and -57.7% / -3.00; B -11.4% / -1.58 and -12.2% / -1.67. 2x doubles estimated costs at unchanged historical fills, not a fresh execution replay. One-minute bar volume is known after the bar, and the exit test uses future information, so the subset is retrospective and does not repair the original full-entry-day contract-selection look-ahead. Intraday bid/ask depth is not available.
 
-The historical engine takes the final stored candle, which is 15:39 for 28 of 140 A exits (including 13 of the screened 80). Treat these post-15:30 timestamps as an execution-quality concern; positive volume alone does not establish a valid executable exit. See `arm_volume_screen_audit.csv`.
+The historical engine takes the final stored candle, which is 15:39 for 28 of 140 A exits (including 13 of the screened 80). **Correction:** these August 2026 timestamps are inside NSE's extended derivatives session, which closed at 15:40 from 3 August 2026. The earlier characterization as post-session was wrong. Positive volume still does not establish an executable bid. See `arm_volume_screen_audit.csv` and `arm_session_close_correction_audit.csv`.
 
 ## Index recorded samples
 
