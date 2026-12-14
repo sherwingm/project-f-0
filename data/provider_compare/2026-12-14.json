@@ -84,6 +84,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.7,
    "upstox_minus_kotak_quote_time_s_median": -24.5
+  },
+  {
+   "at": "09:50:04",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.308,
+   "same_best_bid_pct": 53.3,
+   "same_best_ask_pct": 46.7,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -19.5
   }
  ],
  "top_gaps": [
@@ -165,6 +179,13 @@
    "at": "09:20"
   },
   {
+   "contract": "FORCEMOT26DEC25750CE",
+   "gap_pct": 0.308,
+   "kotak": 973.3,
+   "upstox": 976.3,
+   "at": "09:50"
+  },
+  {
    "contract": "CROMPTON26DECFUT",
    "gap_pct": 0.293,
    "kotak": 204.56,
@@ -219,23 +240,16 @@
    "kotak": 1161.0,
    "upstox": 1161.7,
    "at": "09:20"
-  },
-  {
-   "contract": "BAJFINANCE26DECFUT",
-   "gap_pct": 0.027,
-   "kotak": 1103.3,
-   "upstox": 1103.0,
-   "at": "09:30"
   }
  ],
  "day": {
-  "rounds": 6,
-  "contract_quotes": 180,
+  "rounds": 7,
+  "contract_quotes": 210,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 30.0,
-  "same_best_ask_pct": 25.0,
+  "same_best_ask_pct": 26.7,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.7,
-  "upstox_minus_kotak_quote_time_s_median": -8.25
+  "upstox_minus_kotak_quote_time_s_median": -9.5
  }
 }
