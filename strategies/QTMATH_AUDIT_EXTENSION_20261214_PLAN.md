@@ -1,0 +1,7 @@
+# Existing-strategy audit extension — 14 December 2026
+
+Previously examined in-sample baseline results and the preliminary P4 recorded-sample qtmath result are known. This is descriptive re-analysis, not new signal discovery. Do not alter trading rules or open sealed holdouts.
+
+For S1 Arm A and B saved LIVE-CLOSE rows, inspect the exact 09:16 entry and scheduled close exit minute (special session close per existing account reconstruction). Require an observed positive-volume candle at both endpoints for a retrospective subset, separately report absent versus zero volume, and rebuild marked-to-market account equity by reusing the existing saved fills, fees, sessions, intermediate marks and fixed-fill 2x cost stress. Reconcile trade P&L. Entry-bar volume and exit volume are only known after their bars, so this is not causal at entry and does not correct original full-day contract-selection look-ahead. Missing bars do not prove no tradable bid.
+
+For named S3 index primary baselines with unambiguous existing saved selections and intraday closes, use the existing saved 1x and 2x trade outcomes, use the recorded session table and flag missing session or price coverage. No generated data, no assumption that missing sessions traded flat. Run qtmath sensitivity at trials 1, 10 and 50, and report limitations. Strategies that cross sessions require actual daily mark-to-market and cannot be estimated by booking all returns at exit. Do not select or optimize parameter cells based on performance.
