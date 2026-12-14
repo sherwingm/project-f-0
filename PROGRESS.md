@@ -1272,3 +1272,6 @@ Replayed 242 selected paths independently under baseline, target and trail; 13 t
 
 ## 2026-12-13: Arm A/B baseline daily qtmath validation (E-20261213-S1-QTMATH)
 Reconstructed 459-session account series, including two special sessions; nine requested upstream CLI runs completed. All report no evidence of edge; CLI VaR prose is numerically wrong and is preserved/flagged. No live changes. See research/arm_ab_qtmath/RESULT.md.
+
+## 2026-12-14: qtmath audit extension (E-20261214-QTMATH-EXT)
+Corrected retrospective S1 endpoint screens, checked index primary baselines and recovered six missing-price replays; updated a G1-F outcome from newer source data. Incomplete research audit; no live changes. See research/full_qtmath_audit/RESULT_EXTENSION_20261214.md.
