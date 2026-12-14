@@ -434,6 +434,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.7,
    "upstox_minus_kotak_quote_time_s_median": -36.5
+  },
+  {
+   "at": "11:55:10",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.166,
+   "same_best_bid_pct": 60.0,
+   "same_best_ask_pct": 63.3,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -47.0
   }
  ],
  "top_gaps": [
@@ -543,6 +557,13 @@
    "at": "11:20"
   },
   {
+   "contract": "INDHOTEL26DEC900PE",
+   "gap_pct": 1.166,
+   "kotak": 17.15,
+   "upstox": 17.35,
+   "at": "11:55"
+  },
+  {
    "contract": "LTF26DEC270CE",
    "gap_pct": 1.136,
    "kotak": 8.8,
@@ -569,18 +590,11 @@
    "kotak": 20.65,
    "upstox": 20.45,
    "at": "10:05"
-  },
-  {
-   "contract": "BANDHANBNK26DEC160CE",
-   "gap_pct": 0.929,
-   "kotak": 5.38,
-   "upstox": 5.43,
-   "at": "11:20"
   }
  ],
  "day": {
-  "rounds": 31,
-  "contract_quotes": 930,
+  "rounds": 32,
+  "contract_quotes": 960,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 46.7,
   "same_best_ask_pct": 46.7,
