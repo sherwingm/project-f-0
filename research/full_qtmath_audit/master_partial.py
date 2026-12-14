@@ -8,6 +8,7 @@ from qtmath.check import check_strategy
 series=[('Arm A',140,'arm_a_daily_returns.csv','arm_a_fixedfill_2x_daily_returns.csv','fixed-fill cost stress'),
         ('Arm B',55,'arm_b_daily_returns.csv','arm_b_fixedfill_2x_daily_returns.csv','fixed-fill cost stress'),
         ('Arm A+B deduplicated',140,'arm_combined_daily_returns.csv','arm_combined_fixedfill_2x_daily_returns.csv','fixed-fill cost stress'),
+        ('NIFTY P4 recorded sample (incomplete)',58,'p4_recorded_sample_1x_daily_returns.csv','p4_recorded_sample_2x_daily_returns.csv','saved 1x/2x outcomes; incomplete sessions and price coverage'),
         ('G1-F raw corrected',154,'g1f_current_engine_raw_1x_daily_returns.csv','g1f_current_engine_raw_2x_daily_returns.csv','engine rerun'),
         ('G1-F retrospective volume screen',153,'g1f_corrected_volume_1x_daily_returns.csv','g1f_corrected_volume_2x_daily_returns.csv','engine rerun; exit screen is retrospective')]
 out=[]
@@ -23,3 +24,4 @@ for name,count,f1,f2,method in series:
     out.append(row)
 d=pd.DataFrame(out);d.to_csv(HERE/'master_qtmath_partial.csv',index=False)
 print(d[['strategy','trades','annual_return_1x','sharpe_1x','annual_return_2x','sharpe_2x','dsr10_2x','dsr50_2x']].to_string(index=False))
+
