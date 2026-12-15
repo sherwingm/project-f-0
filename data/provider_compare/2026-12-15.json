@@ -896,6 +896,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -49.0
+  },
+  {
+   "at": "14:40:18",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.639,
+   "same_best_bid_pct": 53.3,
+   "same_best_ask_pct": 63.3,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -27.5
   }
  ],
  "top_gaps": [
@@ -977,6 +991,13 @@
    "at": "14:10"
   },
   {
+   "contract": "DRREDDY26DEC1390CE",
+   "gap_pct": 1.639,
+   "kotak": 30.5,
+   "upstox": 30.0,
+   "at": "14:40"
+  },
+  {
    "contract": "HINDALCO26DEC920PE",
    "gap_pct": 1.609,
    "kotak": 18.65,
@@ -1031,23 +1052,16 @@
    "kotak": 6.7,
    "upstox": 6.8,
    "at": "14:25"
-  },
-  {
-   "contract": "ANGELONE26DEC400CE",
-   "gap_pct": 1.487,
-   "kotak": 13.45,
-   "upstox": 13.25,
-   "at": "14:15"
   }
  ],
  "day": {
-  "rounds": 64,
-  "contract_quotes": 1920,
+  "rounds": 65,
+  "contract_quotes": 1950,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 46.7,
   "same_best_ask_pct": 50.0,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -37.5
+  "upstox_minus_kotak_quote_time_s_median": -37.0
  }
 }
