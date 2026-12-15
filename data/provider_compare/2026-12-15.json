@@ -574,15 +574,43 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.7,
    "upstox_minus_kotak_quote_time_s_median": -35.5
+  },
+  {
+   "at": "12:45:12",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 2.516,
+   "same_best_bid_pct": 51.7,
+   "same_best_ask_pct": 55.2,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -127.5
   }
  ],
  "top_gaps": [
+  {
+   "contract": "CONCOR26DEC405CE",
+   "gap_pct": 2.516,
+   "kotak": 7.95,
+   "upstox": 7.75,
+   "at": "12:45"
+  },
   {
    "contract": "HDFCBANK26DEC880PE",
    "gap_pct": 2.101,
    "kotak": 11.9,
    "upstox": 11.65,
    "at": "09:20"
+  },
+  {
+   "contract": "COLPAL26DEC1700PE",
+   "gap_pct": 2.011,
+   "kotak": 34.8,
+   "upstox": 35.5,
+   "at": "12:45"
   },
   {
    "contract": "HINDALCO26DEC920CE",
@@ -625,6 +653,13 @@
    "kotak": 23.35,
    "upstox": 23.05,
    "at": "10:20"
+  },
+  {
+   "contract": "DABUR26DEC400PE",
+   "gap_pct": 1.198,
+   "kotak": 8.35,
+   "upstox": 8.45,
+   "at": "12:45"
   },
   {
    "contract": "NAVINFLUOR26DEC11800CE",
@@ -695,37 +730,16 @@
    "kotak": 129.3,
    "upstox": 130.0,
    "at": "09:20"
-  },
-  {
-   "contract": "HDFCBANK26DEC880CE",
-   "gap_pct": 0.402,
-   "kotak": 12.45,
-   "upstox": 12.5,
-   "at": "11:10"
-  },
-  {
-   "contract": "HEROMOTOCO26DEC5300CE",
-   "gap_pct": 0.322,
-   "kotak": 108.7,
-   "upstox": 109.05,
-   "at": "09:20"
-  },
-  {
-   "contract": "MPHASIS26DEC2500CE",
-   "gap_pct": 0.29,
-   "kotak": 69.0,
-   "upstox": 69.2,
-   "at": "09:50"
   }
  ],
  "day": {
-  "rounds": 41,
-  "contract_quotes": 1230,
+  "rounds": 42,
+  "contract_quotes": 1260,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 40.0,
+  "same_best_bid_pct": 41.65,
   "same_best_ask_pct": 43.3,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -28.5
+  "upstox_minus_kotak_quote_time_s_median": -28.75
  }
 }
