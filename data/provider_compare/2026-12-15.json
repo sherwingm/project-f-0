@@ -672,6 +672,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 93.3,
    "upstox_minus_kotak_quote_time_s_median": -62.5
+  },
+  {
+   "at": "13:20:14",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.577,
+   "same_best_bid_pct": 62.1,
+   "same_best_ask_pct": 51.7,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 90.0,
+   "upstox_minus_kotak_quote_time_s_median": -33.0
   }
  ],
  "top_gaps": [
@@ -723,6 +737,13 @@
    "kotak": 18.65,
    "upstox": 18.35,
    "at": "09:20"
+  },
+  {
+   "contract": "M&M26DEC3550PE",
+   "gap_pct": 1.577,
+   "kotak": 66.6,
+   "upstox": 67.65,
+   "at": "13:20"
   },
   {
    "contract": "GRASIM26DEC3140PE",
@@ -807,18 +828,11 @@
    "kotak": 32.65,
    "upstox": 32.35,
    "at": "12:35"
-  },
-  {
-   "contract": "ENRIN26DEC3400CE",
-   "gap_pct": 0.901,
-   "kotak": 111.0,
-   "upstox": 112.0,
-   "at": "12:50"
   }
  ],
  "day": {
-  "rounds": 48,
-  "contract_quotes": 1440,
+  "rounds": 49,
+  "contract_quotes": 1470,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 43.3,
   "same_best_ask_pct": 46.7,
