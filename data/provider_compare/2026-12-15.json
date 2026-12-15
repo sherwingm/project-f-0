@@ -854,6 +854,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -29.5
+  },
+  {
+   "at": "14:25:18",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.875,
+   "same_best_bid_pct": 53.3,
+   "same_best_ask_pct": 53.3,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.7,
+   "upstox_minus_kotak_quote_time_s_median": -35.0
   }
  ],
  "top_gaps": [
@@ -905,6 +919,13 @@
    "kotak": 34.8,
    "upstox": 35.5,
    "at": "12:45"
+  },
+  {
+   "contract": "BHEL26DEC430PE",
+   "gap_pct": 1.875,
+   "kotak": 8.0,
+   "upstox": 8.15,
+   "at": "14:25"
   },
   {
    "contract": "ICICILIFE26DEC470CE",
@@ -977,35 +998,28 @@
    "at": "13:10"
   },
   {
+   "contract": "BIOCON26DEC415PE",
+   "gap_pct": 1.493,
+   "kotak": 6.7,
+   "upstox": 6.8,
+   "at": "14:25"
+  },
+  {
    "contract": "ANGELONE26DEC400CE",
    "gap_pct": 1.487,
    "kotak": 13.45,
    "upstox": 13.25,
    "at": "14:15"
-  },
-  {
-   "contract": "DMART26DEC3500CE",
-   "gap_pct": 1.392,
-   "kotak": 79.0,
-   "upstox": 77.9,
-   "at": "12:50"
-  },
-  {
-   "contract": "HCLTECH26DEC1520CE",
-   "gap_pct": 1.351,
-   "kotak": 37.0,
-   "upstox": 37.5,
-   "at": "09:20"
   }
  ],
  "day": {
-  "rounds": 61,
-  "contract_quotes": 1830,
+  "rounds": 62,
+  "contract_quotes": 1860,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 46.7,
   "same_best_ask_pct": 50.0,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -37.0
+  "upstox_minus_kotak_quote_time_s_median": -36.25
  }
 }
