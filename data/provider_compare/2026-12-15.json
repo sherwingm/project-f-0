@@ -938,6 +938,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -24.0
+  },
+  {
+   "at": "14:55:19",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.639,
+   "same_best_bid_pct": 56.7,
+   "same_best_ask_pct": 60.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.7,
+   "upstox_minus_kotak_quote_time_s_median": -31.5
   }
  ],
  "top_gaps": [
@@ -1026,6 +1040,13 @@
    "at": "14:40"
   },
   {
+   "contract": "IDFCFIRSTB26DEC83PE",
+   "gap_pct": 1.639,
+   "kotak": 1.83,
+   "upstox": 1.86,
+   "at": "14:55"
+  },
+  {
    "contract": "HINDALCO26DEC920PE",
    "gap_pct": 1.609,
    "kotak": 18.65,
@@ -1073,23 +1094,16 @@
    "kotak": 10.0,
    "upstox": 9.85,
    "at": "13:10"
-  },
-  {
-   "contract": "BIOCON26DEC415PE",
-   "gap_pct": 1.493,
-   "kotak": 6.7,
-   "upstox": 6.8,
-   "at": "14:25"
   }
  ],
  "day": {
-  "rounds": 67,
-  "contract_quotes": 2010,
+  "rounds": 68,
+  "contract_quotes": 2040,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 50.0,
   "same_best_ask_pct": 50.0,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -35.5
+  "upstox_minus_kotak_quote_time_s_median": -35.25
  }
 }
