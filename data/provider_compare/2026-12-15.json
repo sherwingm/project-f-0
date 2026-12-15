@@ -714,6 +714,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -63.5
+  },
+  {
+   "at": "13:35:15",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.093,
+   "same_best_bid_pct": 46.7,
+   "same_best_ask_pct": 43.3,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.7,
+   "upstox_minus_kotak_quote_time_s_median": -41.0
   }
  ],
  "top_gaps": [
@@ -844,28 +858,28 @@
    "at": "11:40"
   },
   {
+   "contract": "PGEL26DEC570CE",
+   "gap_pct": 1.093,
+   "kotak": 18.3,
+   "upstox": 18.5,
+   "at": "13:35"
+  },
+  {
    "contract": "HDFCAMC26DEC2760CE",
    "gap_pct": 1.089,
    "kotak": 64.25,
    "upstox": 63.55,
    "at": "09:20"
-  },
-  {
-   "contract": "BHARATFORG26DEC1960CE",
-   "gap_pct": 1.007,
-   "kotak": 44.7,
-   "upstox": 45.15,
-   "at": "12:35"
   }
  ],
  "day": {
-  "rounds": 51,
-  "contract_quotes": 1530,
+  "rounds": 52,
+  "contract_quotes": 1560,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 43.3,
+  "same_best_bid_pct": 45.0,
   "same_best_ask_pct": 46.7,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -30.5
+  "upstox_minus_kotak_quote_time_s_median": -31.75
  }
 }
