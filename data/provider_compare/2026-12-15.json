@@ -826,6 +826,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 93.3,
    "upstox_minus_kotak_quote_time_s_median": -128.0
+  },
+  {
+   "at": "14:15:17",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.487,
+   "same_best_bid_pct": 43.3,
+   "same_best_ask_pct": 60.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -62.0
   }
  ],
  "top_gaps": [
@@ -949,6 +963,13 @@
    "at": "13:10"
   },
   {
+   "contract": "ANGELONE26DEC400CE",
+   "gap_pct": 1.487,
+   "kotak": 13.45,
+   "upstox": 13.25,
+   "at": "14:15"
+  },
+  {
    "contract": "DMART26DEC3500CE",
    "gap_pct": 1.392,
    "kotak": 79.0,
@@ -961,23 +982,16 @@
    "kotak": 37.0,
    "upstox": 37.5,
    "at": "09:20"
-  },
-  {
-   "contract": "ADANIPORTS26DEC1840CE",
-   "gap_pct": 1.324,
-   "kotak": 41.55,
-   "upstox": 41.0,
-   "at": "14:10"
   }
  ],
  "day": {
-  "rounds": 59,
-  "contract_quotes": 1770,
+  "rounds": 60,
+  "contract_quotes": 1800,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 46.7,
   "same_best_ask_pct": 50.0,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -37.0
+  "upstox_minus_kotak_quote_time_s_median": -37.5
  }
 }
