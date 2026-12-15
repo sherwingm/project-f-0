@@ -784,6 +784,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -37.0
+  },
+  {
+   "at": "14:00:16",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.19,
+   "same_best_bid_pct": 56.7,
+   "same_best_ask_pct": 60.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.7,
+   "upstox_minus_kotak_quote_time_s_median": -55.0
   }
  ],
  "top_gaps": [
@@ -921,21 +935,21 @@
    "at": "12:45"
   },
   {
-   "contract": "NAVINFLUOR26DEC11800CE",
-   "gap_pct": 1.189,
-   "kotak": 370.0,
-   "upstox": 365.6,
-   "at": "11:40"
+   "contract": "TRENT26DEC3200CE",
+   "gap_pct": 1.19,
+   "kotak": 63.0,
+   "upstox": 63.75,
+   "at": "14:00"
   }
  ],
  "day": {
-  "rounds": 56,
-  "contract_quotes": 1680,
+  "rounds": 57,
+  "contract_quotes": 1710,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 46.7,
-  "same_best_ask_pct": 48.35,
+  "same_best_ask_pct": 50.0,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -34.25
+  "upstox_minus_kotak_quote_time_s_median": -35.5
  }
 }
