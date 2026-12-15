@@ -140,6 +140,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -11.0
+  },
+  {
+   "at": "10:10:06",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.568,
+   "same_best_bid_pct": 40.0,
+   "same_best_ask_pct": 50.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 90.0,
+   "upstox_minus_kotak_quote_time_s_median": -19.0
   }
  ],
  "top_gaps": [
@@ -200,6 +214,13 @@
    "at": "09:35"
   },
   {
+   "contract": "SHRIRAMFIN26DEC900PE",
+   "gap_pct": 0.568,
+   "kotak": 26.4,
+   "upstox": 26.25,
+   "at": "10:10"
+  },
+  {
    "contract": "GVT&D26DEC4200CE",
    "gap_pct": 0.541,
    "kotak": 129.3,
@@ -219,6 +240,13 @@
    "kotak": 69.0,
    "upstox": 69.2,
    "at": "09:50"
+  },
+  {
+   "contract": "SHRIRAMFIN26DEC900CE",
+   "gap_pct": 0.234,
+   "kotak": 21.4,
+   "upstox": 21.35,
+   "at": "10:10"
   },
   {
    "contract": "INDIANB26DECFUT",
@@ -268,30 +296,16 @@
    "kotak": 2506.7,
    "upstox": 2506.2,
    "at": "09:50"
-  },
-  {
-   "contract": "INDUSTOWER26DECFUT",
-   "gap_pct": 0.013,
-   "kotak": 383.9,
-   "upstox": 383.95,
-   "at": "09:30"
-  },
-  {
-   "contract": "GRASIM26DEC3140CE",
-   "gap_pct": 0.0,
-   "kotak": 59.85,
-   "upstox": 59.85,
-   "at": "09:20"
   }
  ],
  "day": {
-  "rounds": 10,
-  "contract_quotes": 300,
+  "rounds": 11,
+  "contract_quotes": 330,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 31.65,
-  "same_best_ask_pct": 30.0,
+  "same_best_bid_pct": 33.3,
+  "same_best_ask_pct": 33.3,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -14.75
+  "upstox_minus_kotak_quote_time_s_median": -16.5
  }
 }
