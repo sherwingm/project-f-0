@@ -980,6 +980,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 93.3,
    "upstox_minus_kotak_quote_time_s_median": -25.5
+  },
+  {
+   "at": "15:10:19",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.559,
+   "same_best_bid_pct": 43.3,
+   "same_best_ask_pct": 42.9,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 90.0,
+   "upstox_minus_kotak_quote_time_s_median": -30.5
   }
  ],
  "top_gaps": [
@@ -1096,6 +1110,13 @@
    "at": "13:20"
   },
   {
+   "contract": "M&M26DEC3550CE",
+   "gap_pct": 1.559,
+   "kotak": 60.95,
+   "upstox": 60.0,
+   "at": "15:10"
+  },
+  {
    "contract": "SONACOMS26DEC1010PE",
    "gap_pct": 1.554,
    "kotak": 19.3,
@@ -1115,23 +1136,16 @@
    "kotak": 39.55,
    "upstox": 40.15,
    "at": "09:20"
-  },
-  {
-   "contract": "JUBLFOOD26DEC420CE",
-   "gap_pct": 1.5,
-   "kotak": 10.0,
-   "upstox": 9.85,
-   "at": "13:10"
   }
  ],
  "day": {
-  "rounds": 70,
-  "contract_quotes": 2100,
+  "rounds": 71,
+  "contract_quotes": 2130,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 50.0,
   "same_best_ask_pct": 50.0,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -35.25
+  "upstox_minus_kotak_quote_time_s_median": -35.0
  }
 }
