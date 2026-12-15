@@ -546,6 +546,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -25.5
+  },
+  {
+   "at": "12:35:12",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.007,
+   "same_best_bid_pct": 50.0,
+   "same_best_ask_pct": 60.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -38.0
   }
  ],
  "top_gaps": [
@@ -613,6 +627,20 @@
    "at": "09:20"
   },
   {
+   "contract": "BHARATFORG26DEC1960CE",
+   "gap_pct": 1.007,
+   "kotak": 44.7,
+   "upstox": 45.15,
+   "at": "12:35"
+  },
+  {
+   "contract": "BHARTIARTL26DEC2020CE",
+   "gap_pct": 0.919,
+   "kotak": 32.65,
+   "upstox": 32.35,
+   "at": "12:35"
+  },
+  {
    "contract": "TECHM26DEC960PE",
    "gap_pct": 0.875,
    "kotak": 22.85,
@@ -674,30 +702,16 @@
    "kotak": 69.0,
    "upstox": 69.2,
    "at": "09:50"
-  },
-  {
-   "contract": "SHRIRAMFIN26DEC900CE",
-   "gap_pct": 0.234,
-   "kotak": 21.4,
-   "upstox": 21.35,
-   "at": "10:10"
-  },
-  {
-   "contract": "INDIANB26DECFUT",
-   "gap_pct": 0.184,
-   "kotak": 922.3,
-   "upstox": 924.0,
-   "at": "09:30"
   }
  ],
  "day": {
-  "rounds": 39,
-  "contract_quotes": 1170,
+  "rounds": 40,
+  "contract_quotes": 1200,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 40.0,
-  "same_best_ask_pct": 41.4,
+  "same_best_ask_pct": 42.35,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -27.0
+  "upstox_minus_kotak_quote_time_s_median": -27.75
  }
 }
