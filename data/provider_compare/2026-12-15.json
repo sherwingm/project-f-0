@@ -700,6 +700,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -11.5
+  },
+  {
+   "at": "13:30:14",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.549,
+   "same_best_bid_pct": 66.7,
+   "same_best_ask_pct": 60.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -63.5
   }
  ],
  "top_gaps": [
@@ -758,6 +772,13 @@
    "kotak": 66.6,
    "upstox": 67.65,
    "at": "13:20"
+  },
+  {
+   "contract": "NESTLEIND26DEC1300CE",
+   "gap_pct": 1.549,
+   "kotak": 22.6,
+   "upstox": 22.95,
+   "at": "13:30"
   },
   {
    "contract": "GRASIM26DEC3140PE",
@@ -835,18 +856,11 @@
    "kotak": 44.7,
    "upstox": 45.15,
    "at": "12:35"
-  },
-  {
-   "contract": "BHARTIARTL26DEC2020CE",
-   "gap_pct": 0.919,
-   "kotak": 32.65,
-   "upstox": 32.35,
-   "at": "12:35"
   }
  ],
  "day": {
-  "rounds": 50,
-  "contract_quotes": 1500,
+  "rounds": 51,
+  "contract_quotes": 1530,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 43.3,
   "same_best_ask_pct": 46.7,
