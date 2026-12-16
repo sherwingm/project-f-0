@@ -1,43 +1,27 @@
 {
  "rule": "short build-up: price -3 % or more, combined futures OI +10 % or more, volume 1.5x its 20-day average (expiry day and the day after skipped); S2 step 2 decides whether a put is traded",
- "session": "2026-12-11",
- "generated": "2026-12-12T12:53+05:30",
+ "session": "2026-12-16",
+ "generated": "2026-12-17T04:03+05:30",
  "signals": [
   {
-   "symbol": "PIIND",
-   "close": 1348.1,
-   "price_pct": -15.27,
-   "oi_pct": 24.2,
-   "vol_ratio": 6.16,
-   "put": {
-    "expiry": "2026-12-29",
-    "strike": 1340.0,
-    "premium": 38.11,
-    "lot": 175,
-    "lot_cost": 6669,
-    "below_spot_pct": 0.6,
-    "contracts": 6209.0
-   }
-  },
-  {
-   "symbol": "KARURVYSYA",
-   "close": 325.75,
-   "price_pct": -3.09,
-   "oi_pct": 14.72,
-   "vol_ratio": 3.66,
-   "put": {
-    "expiry": "2026-12-29",
-    "strike": 295.0,
-    "premium": 4.81,
-    "lot": 1550,
-    "lot_cost": 7455,
-    "below_spot_pct": 9.44,
-    "contracts": 50.0
-   }
+   "symbol": "MAHABANK",
+   "close": 94.85,
+   "price_pct": -9.03,
+   "oi_pct": 41.69,
+   "vol_ratio": 7.5,
+   "put": null,
+   "put_note": "premium below Rs 2"
   }
  ],
  "note": null,
  "history": [
+  {
+   "session": "2026-12-16",
+   "symbols": [
+    "MAHABANK"
+   ],
+   "note": null
+  },
   {
    "session": "2026-12-11",
    "symbols": [
@@ -164,17 +148,6 @@
    "session": "2026-11-09",
    "symbols": [
     "JUBLFOOD"
-   ],
-   "note": null
-  },
-  {
-   "session": "2026-11-06",
-   "symbols": [
-    "ASTRAL",
-    "DATAPATTNS",
-    "COROMANDEL",
-    "BRITANNIA",
-    "SYRMA"
    ],
    "note": null
   }
