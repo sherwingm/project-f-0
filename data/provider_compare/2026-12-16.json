@@ -252,6 +252,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.7,
    "upstox_minus_kotak_quote_time_s_median": -28.0
+  },
+  {
+   "at": "10:50:07",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.672,
+   "same_best_bid_pct": 73.3,
+   "same_best_ask_pct": 73.3,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -50.5
   }
  ],
  "top_gaps": [
@@ -368,6 +382,13 @@
    "at": "09:20"
   },
   {
+   "contract": "LT26DEC4350CE",
+   "gap_pct": 0.672,
+   "kotak": 59.5,
+   "upstox": 59.1,
+   "at": "10:50"
+  },
+  {
    "contract": "BSE26DEC4050CE",
    "gap_pct": 0.561,
    "kotak": 115.85,
@@ -387,23 +408,16 @@
    "kotak": 10.05,
    "upstox": 10.1,
    "at": "10:25"
-  },
-  {
-   "contract": "POLICYBZR26DEC1200CE",
-   "gap_pct": 0.49,
-   "kotak": 40.8,
-   "upstox": 41.0,
-   "at": "09:25"
   }
  ],
  "day": {
-  "rounds": 18,
-  "contract_quotes": 540,
+  "rounds": 19,
+  "contract_quotes": 570,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 36.7,
-  "same_best_ask_pct": 33.9,
+  "same_best_ask_pct": 34.5,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -12.25
+  "upstox_minus_kotak_quote_time_s_median": -12.5
  }
 }
