@@ -910,6 +910,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -64.5
+  },
+  {
+   "at": "14:45:18",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.604,
+   "same_best_bid_pct": 43.3,
+   "same_best_ask_pct": 56.7,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.7,
+   "upstox_minus_kotak_quote_time_s_median": -39.5
   }
  ],
  "top_gaps": [
@@ -968,6 +982,13 @@
    "kotak": 4.68,
    "upstox": 4.6,
    "at": "11:55"
+  },
+  {
+   "contract": "PAYTM26DEC1640PE",
+   "gap_pct": 1.604,
+   "kotak": 37.4,
+   "upstox": 36.8,
+   "at": "14:45"
   },
   {
    "contract": "PAYTM26DEC1660PE",
@@ -1040,23 +1061,16 @@
    "at": "13:35"
   },
   {
-   "contract": "CROMPTON26DEC205CE",
-   "gap_pct": 0.951,
-   "kotak": 6.31,
-   "upstox": 6.25,
-   "at": "13:55"
-  },
-  {
-   "contract": "MPHASIS26DEC2450PE",
-   "gap_pct": 0.913,
-   "kotak": 49.3,
-   "upstox": 49.75,
-   "at": "14:35"
+   "contract": "PATANJALI26DEC330CE",
+   "gap_pct": 1.083,
+   "kotak": 13.85,
+   "upstox": 14.0,
+   "at": "14:45"
   }
  ],
  "day": {
-  "rounds": 65,
-  "contract_quotes": 1950,
+  "rounds": 66,
+  "contract_quotes": 1980,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 46.7,
   "same_best_ask_pct": 50.0,
