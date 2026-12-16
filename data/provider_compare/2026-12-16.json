@@ -126,6 +126,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -12.5
+  },
+  {
+   "at": "10:05:05",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.761,
+   "same_best_bid_pct": 30.0,
+   "same_best_ask_pct": 23.3,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -12.5
   }
  ],
  "top_gaps": [
@@ -207,6 +221,13 @@
    "at": "10:00"
   },
   {
+   "contract": "BAJAJ-AUTO26DEC10600CE",
+   "gap_pct": 0.761,
+   "kotak": 177.35,
+   "upstox": 176.0,
+   "at": "10:05"
+  },
+  {
    "contract": "SBIN26DEC1110CE",
    "gap_pct": 0.748,
    "kotak": 20.05,
@@ -256,28 +277,21 @@
    "at": "09:35"
   },
   {
-   "contract": "APOLLOHOSP26DECFUT",
-   "gap_pct": 0.052,
-   "kotak": 9580.0,
-   "upstox": 9585.0,
-   "at": "10:00"
-  },
-  {
-   "contract": "AUBANK26DECFUT",
-   "gap_pct": 0.021,
-   "kotak": 949.5,
-   "upstox": 949.7,
-   "at": "10:00"
+   "contract": "BANKBARODA26DECFUT",
+   "gap_pct": 0.069,
+   "kotak": 291.0,
+   "upstox": 291.2,
+   "at": "10:05"
   }
  ],
  "day": {
-  "rounds": 9,
-  "contract_quotes": 270,
+  "rounds": 10,
+  "contract_quotes": 300,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 33.3,
-  "same_best_ask_pct": 33.3,
+  "same_best_bid_pct": 31.65,
+  "same_best_ask_pct": 31.65,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.7,
-  "upstox_minus_kotak_quote_time_s_median": -8.0
+  "upstox_minus_kotak_quote_time_s_median": -8.75
  }
 }
