@@ -1,6 +1,6 @@
 {
  "recorder": {
-  "run_at": "2026-12-16T12:26:51+05:30",
+  "run_at": "2026-12-17T03:38:44+05:30",
   "session": "2026-12-16",
   "expiry_check": {
    "bse_fo": {
@@ -14,27 +14,27 @@
   },
   "underlyings": {
    "NIFTY": {
-    "spot": 25692.1,
-    "contracts": 204,
-    "rows": 697512,
+    "spot": 25666.7,
+    "contracts": 208,
+    "rows": 76854,
     "expiries": [
      "2026-12-22",
      "2026-12-29"
     ]
    },
    "SENSEX": {
-    "spot": 83630.31,
+    "spot": 83537.32,
     "contracts": 336,
-    "rows": 89090,
+    "rows": 93529,
     "expiries": [
      "2026-12-17",
      "2026-12-24"
     ]
    },
    "BANKNIFTY": {
-    "spot": 63141.3,
-    "contracts": 252,
-    "rows": 55316,
+    "spot": 63250.95,
+    "contracts": 256,
+    "rows": 40579,
     "expiries": [
      "2026-12-29",
      "2027-01-25"
@@ -42,20 +42,12 @@
    }
   },
   "failures": [],
-  "chain_eod_rows": 792,
-  "calls": 1031,
-  "runtime_s": 1875.5,
-  "contracts": 792
+  "chain_eod_rows": 800,
+  "calls": 826,
+  "runtime_s": 1454.5,
+  "contracts": 800
  },
  "recent_runs": [
-  {
-   "run_at": "2026-11-04T02:14:11+05:30",
-   "session": "2026-11-03",
-   "contracts": 724,
-   "calls": 772,
-   "runtime_s": 1350.1,
-   "failures": 0
-  },
   {
    "run_at": "2026-11-05T02:13:32+05:30",
    "session": "2026-11-04",
@@ -287,6 +279,14 @@
    "calls": 1031,
    "runtime_s": 1875.5,
    "failures": 0
+  },
+  {
+   "run_at": "2026-12-17T03:38:44+05:30",
+   "session": "2026-12-16",
+   "contracts": 800,
+   "calls": 826,
+   "runtime_s": 1454.5,
+   "failures": 0
   }
  ],
  "spot_backfill": {
@@ -405,19 +405,19 @@
  "daily_extras": {
   "spot_vix_1m": {
    "NIFTY50": {
-    "rows_added": 224,
+    "rows_added": 376,
     "runtime_s": 1
    },
    "NIFTYBANK": {
-    "rows_added": 224,
+    "rows_added": 376,
     "runtime_s": 2
    },
    "SENSEX": {
-    "rows_added": 224,
+    "rows_added": 376,
     "runtime_s": 2
    },
    "INDIAVIX": {
-    "rows_added": 224,
+    "rows_added": 376,
     "runtime_s": 2,
     "vix_fix": {
      "rows_corrected": 0
@@ -450,32 +450,32 @@
     "days_kept_no_upstox": 1
    },
    "INDIAVIX": {
-    "bar_0915_replaced": 10,
+    "bar_0915_replaced": 12,
     "bar_0915_changed": 0,
     "minutes_added": 0,
-    "days_added": 1,
-    "days_dropped": 1,
+    "days_added": 0,
+    "days_dropped": 0,
     "days_kept_no_upstox": 0
    }
   },
   "options_daily": {
-   "sessions": 0,
+   "sessions": 1,
    "skipped_existing": 0,
-   "unavailable": 1,
-   "rows": 0,
+   "unavailable": 0,
+   "rows": 6559,
    "errors": [],
    "runtime_s": 1
   },
   "day": "2026-12-16",
-  "runtime_s": 23
+  "runtime_s": 25
  },
  "s1_trades_1m": {
-  "run_on": "2026-12-16",
+  "run_on": "2026-12-17",
   "days": {
    "2026-12-09": {
     "positions": 2,
     "stock_rows": 375,
-    "option_rows": 319
+    "option_rows": 320
    },
    "2026-12-10": {
     "positions": 2,
