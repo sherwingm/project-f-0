@@ -546,9 +546,30 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 93.3,
    "upstox_minus_kotak_quote_time_s_median": -10.0
+  },
+  {
+   "at": "12:35:12",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 4.237,
+   "same_best_bid_pct": 33.3,
+   "same_best_ask_pct": 46.7,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 90.0,
+   "upstox_minus_kotak_quote_time_s_median": -19.0
   }
  ],
  "top_gaps": [
+  {
+   "contract": "JSWENERGY26DEC490CE",
+   "gap_pct": 4.237,
+   "kotak": 11.8,
+   "upstox": 12.3,
+   "at": "12:35"
+  },
   {
    "contract": "ABCAPITAL26DEC410PE",
    "gap_pct": 2.703,
@@ -620,6 +641,13 @@
    "at": "09:20"
   },
   {
+   "contract": "JSWENERGY26DEC490PE",
+   "gap_pct": 1.235,
+   "kotak": 8.1,
+   "upstox": 8.0,
+   "at": "12:35"
+  },
+  {
    "contract": "SWIGGY26DEC215CE",
    "gap_pct": 1.159,
    "kotak": 10.35,
@@ -674,30 +702,16 @@
    "kotak": 20.05,
    "upstox": 20.2,
    "at": "09:30"
-  },
-  {
-   "contract": "PFC26DEC315CE",
-   "gap_pct": 0.714,
-   "kotak": 7.0,
-   "upstox": 6.95,
-   "at": "09:20"
-  },
-  {
-   "contract": "LT26DEC4350CE",
-   "gap_pct": 0.672,
-   "kotak": 59.5,
-   "upstox": 59.1,
-   "at": "10:50"
   }
  ],
  "day": {
-  "rounds": 39,
-  "contract_quotes": 1170,
+  "rounds": 40,
+  "contract_quotes": 1200,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 43.3,
-  "same_best_ask_pct": 44.8,
+  "same_best_ask_pct": 45.75,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -19.5
+  "upstox_minus_kotak_quote_time_s_median": -19.25
  }
 }
