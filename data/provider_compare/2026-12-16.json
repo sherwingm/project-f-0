@@ -434,6 +434,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -11.0
+  },
+  {
+   "at": "11:55:10",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.709,
+   "same_best_bid_pct": 60.0,
+   "same_best_ask_pct": 53.3,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.7,
+   "upstox_minus_kotak_quote_time_s_median": -12.0
   }
  ],
  "top_gaps": [
@@ -478,6 +492,13 @@
    "kotak": 11.7,
    "upstox": 11.9,
    "at": "10:30"
+  },
+  {
+   "contract": "BANKINDIA26DEC165PE",
+   "gap_pct": 1.709,
+   "kotak": 4.68,
+   "upstox": 4.6,
+   "at": "11:55"
   },
   {
    "contract": "PAYTM26DEC1660PE",
@@ -569,21 +590,14 @@
    "kotak": 115.85,
    "upstox": 115.2,
    "at": "10:10"
-  },
-  {
-   "contract": "TORNTPHARM26DEC5150CE",
-   "gap_pct": 0.559,
-   "kotak": 89.5,
-   "upstox": 89.0,
-   "at": "09:40"
   }
  ],
  "day": {
-  "rounds": 31,
-  "contract_quotes": 930,
+  "rounds": 32,
+  "contract_quotes": 960,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 36.7,
-  "same_best_ask_pct": 43.3,
+  "same_best_bid_pct": 40.0,
+  "same_best_ask_pct": 44.05,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
   "upstox_minus_kotak_quote_time_s_median": -15.5
