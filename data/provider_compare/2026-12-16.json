@@ -28,6 +28,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -9.5
+  },
+  {
+   "at": "09:30:02",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.13,
+   "same_best_bid_pct": 36.7,
+   "same_best_ask_pct": 50.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.7,
+   "upstox_minus_kotak_quote_time_s_median": -7.5
   }
  ],
  "top_gaps": [
@@ -60,6 +74,20 @@
    "at": "09:25"
   },
   {
+   "contract": "SBIN26DEC1110PE",
+   "gap_pct": 1.13,
+   "kotak": 17.7,
+   "upstox": 17.5,
+   "at": "09:30"
+  },
+  {
+   "contract": "SBIN26DEC1110CE",
+   "gap_pct": 0.748,
+   "kotak": 20.05,
+   "upstox": 20.2,
+   "at": "09:30"
+  },
+  {
    "contract": "PFC26DEC315CE",
    "gap_pct": 0.714,
    "kotak": 7.0,
@@ -86,6 +114,13 @@
    "kotak": 1659.2,
    "upstox": 1659.0,
    "at": "09:20"
+  },
+  {
+   "contract": "RELIANCE26DECFUT",
+   "gap_pct": 0.008,
+   "kotak": 1274.2,
+   "upstox": 1274.1,
+   "at": "09:30"
   },
   {
    "contract": "ONGC26DEC217.5CE",
@@ -149,37 +184,16 @@
    "kotak": 332.45,
    "upstox": 332.45,
    "at": "09:20"
-  },
-  {
-   "contract": "PERSISTENT26DEC6300CE",
-   "gap_pct": 0.0,
-   "kotak": 142.8,
-   "upstox": 142.8,
-   "at": "09:20"
-  },
-  {
-   "contract": "PERSISTENT26DEC6300PE",
-   "gap_pct": 0.0,
-   "kotak": 157.0,
-   "upstox": 157.0,
-   "at": "09:20"
-  },
-  {
-   "contract": "PERSISTENT26DECFUT",
-   "gap_pct": 0.0,
-   "kotak": 6290.0,
-   "upstox": 6290.0,
-   "at": "09:20"
   }
  ],
  "day": {
-  "rounds": 2,
-  "contract_quotes": 60,
+  "rounds": 3,
+  "contract_quotes": 90,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 8.35,
-  "same_best_ask_pct": 16.65,
+  "same_best_bid_pct": 10.0,
+  "same_best_ask_pct": 20.0,
   "volume_ratio_median": 1.0,
-  "oi_same_pct": 98.35,
-  "upstox_minus_kotak_quote_time_s_median": -8.5
+  "oi_same_pct": 96.7,
+  "upstox_minus_kotak_quote_time_s_median": -7.5
  }
 }
