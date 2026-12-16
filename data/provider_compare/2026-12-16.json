@@ -196,6 +196,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.7,
    "upstox_minus_kotak_quote_time_s_median": -12.0
+  },
+  {
+   "at": "10:30:06",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.712,
+   "same_best_bid_pct": 36.7,
+   "same_best_ask_pct": 26.7,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -3.5
   }
  ],
  "top_gaps": [
@@ -226,6 +240,20 @@
    "kotak": 30.7,
    "upstox": 30.1,
    "at": "09:55"
+  },
+  {
+   "contract": "HDFCBANK26DEC870CE",
+   "gap_pct": 1.712,
+   "kotak": 14.6,
+   "upstox": 14.35,
+   "at": "10:30"
+  },
+  {
+   "contract": "HDFCBANK26DEC870PE",
+   "gap_pct": 1.709,
+   "kotak": 11.7,
+   "upstox": 11.9,
+   "at": "10:30"
   },
   {
    "contract": "PAYTM26DEC1660PE",
@@ -324,30 +352,16 @@
    "kotak": 40.8,
    "upstox": 41.0,
    "at": "09:25"
-  },
-  {
-   "contract": "POLYCAB26DEC7500CE",
-   "gap_pct": 0.319,
-   "kotak": 156.6,
-   "upstox": 156.1,
-   "at": "09:25"
-  },
-  {
-   "contract": "ABCAPITAL26DECFUT",
-   "gap_pct": 0.085,
-   "kotak": 411.45,
-   "upstox": 411.8,
-   "at": "09:50"
   }
  ],
  "day": {
-  "rounds": 14,
-  "contract_quotes": 420,
+  "rounds": 15,
+  "contract_quotes": 450,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 33.3,
   "same_best_ask_pct": 33.3,
   "volume_ratio_median": 1.0,
-  "oi_same_pct": 98.35,
-  "upstox_minus_kotak_quote_time_s_median": -10.75
+  "oi_same_pct": 100.0,
+  "upstox_minus_kotak_quote_time_s_median": -9.5
  }
 }
