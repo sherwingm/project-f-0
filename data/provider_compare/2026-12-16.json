@@ -588,6 +588,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 93.3,
    "upstox_minus_kotak_quote_time_s_median": -26.0
+  },
+  {
+   "at": "12:50:13",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.226,
+   "same_best_bid_pct": 53.3,
+   "same_best_ask_pct": 40.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.7,
+   "upstox_minus_kotak_quote_time_s_median": -124.5
   }
  ],
  "top_gaps": [
@@ -676,6 +690,13 @@
    "at": "12:35"
   },
   {
+   "contract": "MOTILALOFS26DEC1260CE",
+   "gap_pct": 1.226,
+   "kotak": 36.7,
+   "upstox": 36.25,
+   "at": "12:50"
+  },
+  {
    "contract": "SWIGGY26DEC215CE",
    "gap_pct": 1.159,
    "kotak": 10.35,
@@ -723,23 +744,16 @@
    "kotak": 177.35,
    "upstox": 176.0,
    "at": "10:05"
-  },
-  {
-   "contract": "SBIN26DEC1110CE",
-   "gap_pct": 0.748,
-   "kotak": 20.05,
-   "upstox": 20.2,
-   "at": "09:30"
   }
  ],
  "day": {
-  "rounds": 42,
-  "contract_quotes": 1260,
+  "rounds": 43,
+  "contract_quotes": 1290,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 45.0,
+  "same_best_bid_pct": 46.7,
   "same_best_ask_pct": 46.7,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -19.25
+  "upstox_minus_kotak_quote_time_s_median": -19.5
  }
 }
