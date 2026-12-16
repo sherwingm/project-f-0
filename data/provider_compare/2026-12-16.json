@@ -42,6 +42,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.7,
    "upstox_minus_kotak_quote_time_s_median": -7.5
+  },
+  {
+   "at": "09:35:03",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.159,
+   "same_best_bid_pct": 43.3,
+   "same_best_ask_pct": 30.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.7,
+   "upstox_minus_kotak_quote_time_s_median": -6.5
   }
  ],
  "top_gaps": [
@@ -65,6 +79,13 @@
    "kotak": 41.0,
    "upstox": 40.45,
    "at": "09:20"
+  },
+  {
+   "contract": "SWIGGY26DEC215CE",
+   "gap_pct": 1.159,
+   "kotak": 10.35,
+   "upstox": 10.23,
+   "at": "09:35"
   },
   {
    "contract": "PNB26DEC145PE",
@@ -107,6 +128,13 @@
    "kotak": 156.6,
    "upstox": 156.1,
    "at": "09:25"
+  },
+  {
+   "contract": "SWIGGY26DECFUT",
+   "gap_pct": 0.069,
+   "kotak": 217.72,
+   "upstox": 217.57,
+   "at": "09:35"
   },
   {
    "contract": "PAYTM26DECFUT",
@@ -170,28 +198,14 @@
    "kotak": 12.25,
    "upstox": 12.25,
    "at": "09:20"
-  },
-  {
-   "contract": "PATANJALI26DEC335PE",
-   "gap_pct": 0.0,
-   "kotak": 14.6,
-   "upstox": 14.6,
-   "at": "09:20"
-  },
-  {
-   "contract": "PATANJALI26DECFUT",
-   "gap_pct": 0.0,
-   "kotak": 332.45,
-   "upstox": 332.45,
-   "at": "09:20"
   }
  ],
  "day": {
-  "rounds": 3,
-  "contract_quotes": 90,
+  "rounds": 4,
+  "contract_quotes": 120,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 10.0,
-  "same_best_ask_pct": 20.0,
+  "same_best_bid_pct": 23.35,
+  "same_best_ask_pct": 25.0,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.7,
   "upstox_minus_kotak_quote_time_s_median": -7.5
