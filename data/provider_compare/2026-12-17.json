@@ -350,6 +350,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.7,
    "upstox_minus_kotak_quote_time_s_median": -28.0
+  },
+  {
+   "at": "11:25:08",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.061,
+   "same_best_bid_pct": 33.3,
+   "same_best_ask_pct": 30.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -18.0
   }
  ],
  "top_gaps": [
@@ -415,6 +429,13 @@
    "kotak": 11.55,
    "upstox": 11.7,
    "at": "09:45"
+  },
+  {
+   "contract": "CDSL26DEC1400CE",
+   "gap_pct": 1.061,
+   "kotak": 33.0,
+   "upstox": 32.65,
+   "at": "11:25"
   },
   {
    "contract": "EICHERMOT26DEC8300CE",
@@ -485,23 +506,16 @@
    "kotak": 20.9,
    "upstox": 21.0,
    "at": "09:25"
-  },
-  {
-   "contract": "DIXON26DEC12500PE",
-   "gap_pct": 0.336,
-   "kotak": 327.75,
-   "upstox": 326.65,
-   "at": "09:45"
   }
  ],
  "day": {
-  "rounds": 25,
-  "contract_quotes": 750,
+  "rounds": 26,
+  "contract_quotes": 780,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 36.7,
   "same_best_ask_pct": 36.7,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -21.0
+  "upstox_minus_kotak_quote_time_s_median": -20.5
  }
 }
