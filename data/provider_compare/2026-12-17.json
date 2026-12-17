@@ -14,15 +14,71 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 90.0,
    "upstox_minus_kotak_quote_time_s_median": -11.0
+  },
+  {
+   "at": "09:25:03",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 6.87,
+   "same_best_bid_pct": 20.0,
+   "same_best_ask_pct": 23.3,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -14.5
   }
  ],
  "top_gaps": [
+  {
+   "contract": "BANKINDIA26DEC165PE",
+   "gap_pct": 6.87,
+   "kotak": 3.93,
+   "upstox": 4.2,
+   "at": "09:25"
+  },
+  {
+   "contract": "BANDHANBNK26DEC152.5CE",
+   "gap_pct": 4.423,
+   "kotak": 4.07,
+   "upstox": 3.89,
+   "at": "09:25"
+  },
+  {
+   "contract": "BANKBARODA26DEC287.5CE",
+   "gap_pct": 2.564,
+   "kotak": 5.85,
+   "upstox": 6.0,
+   "at": "09:25"
+  },
+  {
+   "contract": "BANKINDIA26DEC165CE",
+   "gap_pct": 2.344,
+   "kotak": 5.12,
+   "upstox": 5.24,
+   "at": "09:25"
+  },
   {
    "contract": "APLAPOLLO26DEC1620CE",
    "gap_pct": 1.5,
    "kotak": 40.0,
    "upstox": 39.4,
    "at": "09:20"
+  },
+  {
+   "contract": "AXISBANK26DEC1440CE",
+   "gap_pct": 0.478,
+   "kotak": 20.9,
+   "upstox": 21.0,
+   "at": "09:25"
+  },
+  {
+   "contract": "AUBANK26DECFUT",
+   "gap_pct": 0.073,
+   "kotak": 955.0,
+   "upstox": 954.3,
+   "at": "09:25"
   },
   {
    "contract": "AMBER26DECFUT",
@@ -114,58 +170,16 @@
    "kotak": 393.15,
    "upstox": 393.15,
    "at": "09:20"
-  },
-  {
-   "contract": "APARINDS26DEC15000CE",
-   "gap_pct": 0.0,
-   "kotak": 538.85,
-   "upstox": 538.85,
-   "at": "09:20"
-  },
-  {
-   "contract": "APARINDS26DEC15000PE",
-   "gap_pct": 0.0,
-   "kotak": 491.25,
-   "upstox": 491.25,
-   "at": "09:20"
-  },
-  {
-   "contract": "APARINDS26DECFUT",
-   "gap_pct": 0.0,
-   "kotak": 15033.0,
-   "upstox": 15033.0,
-   "at": "09:20"
-  },
-  {
-   "contract": "APLAPOLLO26DEC1620PE",
-   "gap_pct": 0.0,
-   "kotak": 26.75,
-   "upstox": 26.75,
-   "at": "09:20"
-  },
-  {
-   "contract": "APLAPOLLO26DECFUT",
-   "gap_pct": 0.0,
-   "kotak": 1632.7,
-   "upstox": 1632.7,
-   "at": "09:20"
-  },
-  {
-   "contract": "APOLLOHOSP26DEC9500CE",
-   "gap_pct": 0.0,
-   "kotak": 200.0,
-   "upstox": 200.0,
-   "at": "09:20"
   }
  ],
  "day": {
-  "rounds": 1,
-  "contract_quotes": 30,
+  "rounds": 2,
+  "contract_quotes": 60,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 33.3,
-  "same_best_ask_pct": 37.9,
+  "same_best_bid_pct": 26.65,
+  "same_best_ask_pct": 30.6,
   "volume_ratio_median": 1.0,
-  "oi_same_pct": 90.0,
-  "upstox_minus_kotak_quote_time_s_median": -11.0
+  "oi_same_pct": 95.0,
+  "upstox_minus_kotak_quote_time_s_median": -12.75
  }
 }
