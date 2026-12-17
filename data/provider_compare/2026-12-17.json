@@ -140,6 +140,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -19.5
+  },
+  {
+   "at": "10:10:05",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.842,
+   "same_best_bid_pct": 31.0,
+   "same_best_ask_pct": 34.5,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.7,
+   "upstox_minus_kotak_quote_time_s_median": -21.0
   }
  ],
  "top_gaps": [
@@ -214,6 +228,13 @@
    "at": "09:45"
   },
   {
+   "contract": "LAURUSLABS26DEC2700CE",
+   "gap_pct": 0.842,
+   "kotak": 65.35,
+   "upstox": 65.9,
+   "at": "10:10"
+  },
+  {
    "contract": "HAL26DEC5500PE",
    "gap_pct": 0.83,
    "kotak": 102.45,
@@ -275,23 +296,16 @@
    "kotak": 21.5,
    "upstox": 21.45,
    "at": "10:00"
-  },
-  {
-   "contract": "AUBANK26DECFUT",
-   "gap_pct": 0.073,
-   "kotak": 955.0,
-   "upstox": 954.3,
-   "at": "09:25"
   }
  ],
  "day": {
-  "rounds": 10,
-  "contract_quotes": 300,
+  "rounds": 11,
+  "contract_quotes": 330,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 35.0,
-  "same_best_ask_pct": 35.0,
+  "same_best_bid_pct": 33.3,
+  "same_best_ask_pct": 34.5,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -13.0
+  "upstox_minus_kotak_quote_time_s_median": -14.5
  }
 }
