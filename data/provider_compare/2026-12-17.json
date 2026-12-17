@@ -322,6 +322,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -20.0
+  },
+  {
+   "at": "11:15:07",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.758,
+   "same_best_bid_pct": 43.3,
+   "same_best_ask_pct": 33.3,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.7,
+   "upstox_minus_kotak_quote_time_s_median": -36.5
   }
  ],
  "top_gaps": [
@@ -417,6 +431,13 @@
    "at": "09:55"
   },
   {
+   "contract": "AUROPHARMA26DEC1900CE",
+   "gap_pct": 0.758,
+   "kotak": 33.0,
+   "upstox": 32.75,
+   "at": "11:15"
+  },
+  {
    "contract": "BDL26DEC1140CE",
    "gap_pct": 0.755,
    "kotak": 26.5,
@@ -457,23 +478,16 @@
    "kotak": 327.75,
    "upstox": 326.65,
    "at": "09:45"
-  },
-  {
-   "contract": "BSE26DEC4000CE",
-   "gap_pct": 0.278,
-   "kotak": 90.0,
-   "upstox": 90.25,
-   "at": "09:35"
   }
  ],
  "day": {
-  "rounds": 23,
-  "contract_quotes": 690,
+  "rounds": 24,
+  "contract_quotes": 720,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 36.7,
   "same_best_ask_pct": 36.7,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -20.0
+  "upstox_minus_kotak_quote_time_s_median": -20.5
  }
 }
