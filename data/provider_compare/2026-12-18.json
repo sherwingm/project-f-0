@@ -938,6 +938,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -13.5
+  },
+  {
+   "at": "15:00:19",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.935,
+   "same_best_bid_pct": 46.7,
+   "same_best_ask_pct": 50.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -8.5
   }
  ],
  "top_gaps": [
@@ -1054,6 +1068,13 @@
    "at": "14:55"
   },
   {
+   "contract": "BANKBARODA26DEC300CE",
+   "gap_pct": 0.935,
+   "kotak": 5.35,
+   "upstox": 5.4,
+   "at": "15:00"
+  },
+  {
    "contract": "LTF26DEC270CE",
    "gap_pct": 0.909,
    "kotak": 5.5,
@@ -1073,23 +1094,16 @@
    "kotak": 24.35,
    "upstox": 24.55,
    "at": "10:00"
-  },
-  {
-   "contract": "MARUTI26DEC13500PE",
-   "gap_pct": 0.668,
-   "kotak": 187.25,
-   "upstox": 188.5,
-   "at": "10:25"
   }
  ],
  "day": {
-  "rounds": 67,
-  "contract_quotes": 2010,
+  "rounds": 68,
+  "contract_quotes": 2040,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 46.7,
   "same_best_ask_pct": 43.3,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -25.0
+  "upstox_minus_kotak_quote_time_s_median": -24.5
  }
 }
