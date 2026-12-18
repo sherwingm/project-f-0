@@ -1,27 +1,44 @@
 {
  "rule": "short build-up: price -3 % or more, combined futures OI +10 % or more, volume 1.5x its 20-day average (expiry day and the day after skipped); S2 step 2 decides whether a put is traded",
- "session": "2026-12-17",
- "generated": "2026-12-18T01:03+05:30",
+ "session": "2026-12-18",
+ "generated": "2026-12-19T00:57+05:30",
  "signals": [
   {
-   "symbol": "PATANJALI",
-   "close": 313.0,
-   "price_pct": -5.15,
-   "oi_pct": 12.07,
-   "vol_ratio": 8.39,
+   "symbol": "WAAREEENER",
+   "close": 2119.0,
+   "price_pct": -8.28,
+   "oi_pct": 25.39,
+   "vol_ratio": 13.23,
    "put": {
     "expiry": "2027-01-25",
-    "strike": 270.0,
-    "premium": 5.41,
-    "lot": 1450,
-    "lot_cost": 7844,
-    "below_spot_pct": 13.74,
-    "contracts": 84.0
+    "strike": 1920.0,
+    "premium": 34.75,
+    "lot": 225,
+    "lot_cost": 7819,
+    "below_spot_pct": 9.39,
+    "contracts": 618.0
    }
+  },
+  {
+   "symbol": "RADICO",
+   "close": 4270.0,
+   "price_pct": -3.45,
+   "oi_pct": 13.25,
+   "vol_ratio": 3.4,
+   "put": null,
+   "put_note": "no put with >= 50 contracts and a lot of Rs 600-8,000"
   }
  ],
  "note": null,
  "history": [
+  {
+   "session": "2026-12-18",
+   "symbols": [
+    "WAAREEENER",
+    "RADICO"
+   ],
+   "note": null
+  },
   {
    "session": "2026-12-17",
    "symbols": [
@@ -148,13 +165,6 @@
    "symbols": [
     "PAGEIND",
     "BDL"
-   ],
-   "note": null
-  },
-  {
-   "session": "2026-11-11",
-   "symbols": [
-    "COCHINSHIP"
    ],
    "note": null
   }
