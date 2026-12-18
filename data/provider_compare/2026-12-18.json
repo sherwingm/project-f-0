@@ -168,6 +168,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 93.3,
    "upstox_minus_kotak_quote_time_s_median": -16.5
+  },
+  {
+   "at": "10:20:04",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 2.16,
+   "same_best_bid_pct": 46.7,
+   "same_best_ask_pct": 43.3,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 86.7,
+   "upstox_minus_kotak_quote_time_s_median": -23.5
   }
  ],
  "top_gaps": [
@@ -177,6 +191,13 @@
    "kotak": 25.15,
    "upstox": 24.55,
    "at": "09:35"
+  },
+  {
+   "contract": "LTM26DEC4200PE",
+   "gap_pct": 2.16,
+   "kotak": 78.7,
+   "upstox": 80.4,
+   "at": "10:20"
   },
   {
    "contract": "HINDALCO26DEC930CE",
@@ -298,28 +319,21 @@
    "at": "09:20"
   },
   {
-   "contract": "HINDALCO26DECFUT",
-   "gap_pct": 0.097,
-   "kotak": 927.15,
-   "upstox": 928.05,
-   "at": "10:00"
-  },
-  {
-   "contract": "CUMMINSIND26DECFUT",
-   "gap_pct": 0.075,
-   "kotak": 4283.4,
-   "upstox": 4286.6,
-   "at": "09:45"
+   "contract": "LTM26DECFUT",
+   "gap_pct": 0.135,
+   "kotak": 4223.4,
+   "upstox": 4217.7,
+   "at": "10:20"
   }
  ],
  "day": {
-  "rounds": 12,
-  "contract_quotes": 360,
+  "rounds": 13,
+  "contract_quotes": 390,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 30.0,
-  "same_best_ask_pct": 30.0,
+  "same_best_ask_pct": 33.3,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.7,
-  "upstox_minus_kotak_quote_time_s_median": -13.25
+  "upstox_minus_kotak_quote_time_s_median": -14.0
  }
 }
