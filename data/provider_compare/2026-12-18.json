@@ -336,6 +336,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -15.5
+  },
+  {
+   "at": "11:25:08",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.495,
+   "same_best_bid_pct": 43.3,
+   "same_best_ask_pct": 50.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -23.0
   }
  ],
  "top_gaps": [
@@ -459,6 +473,13 @@
    "at": "09:25"
   },
   {
+   "contract": "BHARTIARTL26DEC2020CE",
+   "gap_pct": 0.495,
+   "kotak": 30.3,
+   "upstox": 30.45,
+   "at": "11:25"
+  },
+  {
    "contract": "HDFCBANK26DEC870PE",
    "gap_pct": 0.467,
    "kotak": 10.7,
@@ -471,23 +492,16 @@
    "kotak": 25.9,
    "upstox": 26.0,
    "at": "09:40"
-  },
-  {
-   "contract": "SBIN26DEC1080CE",
-   "gap_pct": 0.258,
-   "kotak": 19.4,
-   "upstox": 19.45,
-   "at": "10:50"
   }
  ],
  "day": {
-  "rounds": 24,
-  "contract_quotes": 720,
+  "rounds": 25,
+  "contract_quotes": 750,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 40.0,
-  "same_best_ask_pct": 38.35,
+  "same_best_ask_pct": 40.0,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -16.75
+  "upstox_minus_kotak_quote_time_s_median": -17.0
  }
 }
