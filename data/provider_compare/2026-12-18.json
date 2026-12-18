@@ -252,9 +252,30 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -14.0
+  },
+  {
+   "at": "10:55:07",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 3.803,
+   "same_best_bid_pct": 33.3,
+   "same_best_ask_pct": 23.3,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -8.5
   }
  ],
  "top_gaps": [
+  {
+   "contract": "TITAN26DEC4700PE",
+   "gap_pct": 3.803,
+   "kotak": 57.85,
+   "upstox": 55.65,
+   "at": "10:55"
+  },
   {
    "contract": "BDL26DEC1120CE",
    "gap_pct": 2.386,
@@ -387,23 +408,16 @@
    "kotak": 19.4,
    "upstox": 19.45,
    "at": "10:50"
-  },
-  {
-   "contract": "BDL26DECFUT",
-   "gap_pct": 0.196,
-   "kotak": 1120.3,
-   "upstox": 1118.1,
-   "at": "09:35"
   }
  ],
  "day": {
-  "rounds": 18,
-  "contract_quotes": 540,
+  "rounds": 19,
+  "contract_quotes": 570,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 35.0,
-  "same_best_ask_pct": 35.0,
+  "same_best_bid_pct": 33.3,
+  "same_best_ask_pct": 33.3,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -16.75
+  "upstox_minus_kotak_quote_time_s_median": -16.5
  }
 }
