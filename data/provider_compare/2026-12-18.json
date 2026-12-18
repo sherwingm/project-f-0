@@ -924,6 +924,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.7,
    "upstox_minus_kotak_quote_time_s_median": -47.5
+  },
+  {
+   "at": "14:55:17",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.942,
+   "same_best_bid_pct": 36.7,
+   "same_best_ask_pct": 40.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -13.5
   }
  ],
  "top_gaps": [
@@ -1033,6 +1047,13 @@
    "at": "09:30"
   },
   {
+   "contract": "ASIANPAINT26DEC2540PE",
+   "gap_pct": 0.942,
+   "kotak": 31.85,
+   "upstox": 31.55,
+   "at": "14:55"
+  },
+  {
    "contract": "LTF26DEC270CE",
    "gap_pct": 0.909,
    "kotak": 5.5,
@@ -1059,23 +1080,16 @@
    "kotak": 187.25,
    "upstox": 188.5,
    "at": "10:25"
-  },
-  {
-   "contract": "SUNPHARMA26DEC2160CE",
-   "gap_pct": 0.606,
-   "kotak": 33.0,
-   "upstox": 32.8,
-   "at": "12:40"
   }
  ],
  "day": {
-  "rounds": 66,
-  "contract_quotes": 1980,
+  "rounds": 67,
+  "contract_quotes": 2010,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 46.7,
   "same_best_ask_pct": 43.3,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -25.5
+  "upstox_minus_kotak_quote_time_s_median": -25.0
  }
 }
