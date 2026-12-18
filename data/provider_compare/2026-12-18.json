@@ -42,9 +42,30 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.7,
    "upstox_minus_kotak_quote_time_s_median": -11.5
+  },
+  {
+   "at": "09:35:03",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 2.386,
+   "same_best_bid_pct": 20.0,
+   "same_best_ask_pct": 33.3,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.7,
+   "upstox_minus_kotak_quote_time_s_median": -14.0
   }
  ],
  "top_gaps": [
+  {
+   "contract": "BDL26DEC1120CE",
+   "gap_pct": 2.386,
+   "kotak": 25.15,
+   "upstox": 24.55,
+   "at": "09:35"
+  },
   {
    "contract": "ATHERENERG26DEC2160PE",
    "gap_pct": 1.378,
@@ -79,6 +100,13 @@
    "kotak": 41.75,
    "upstox": 41.5,
    "at": "09:25"
+  },
+  {
+   "contract": "BDL26DECFUT",
+   "gap_pct": 0.196,
+   "kotak": 1120.3,
+   "upstox": 1118.1,
+   "at": "09:35"
   },
   {
    "contract": "ADANIPOWER26DEC192.5CE",
@@ -170,30 +198,16 @@
    "kotak": 168.0,
    "upstox": 168.0,
    "at": "09:20"
-  },
-  {
-   "contract": "ACUTAAS26DECFUT",
-   "gap_pct": 0.0,
-   "kotak": 4280.0,
-   "upstox": 4280.0,
-   "at": "09:20"
-  },
-  {
-   "contract": "ADANIENSOL26DEC1340CE",
-   "gap_pct": 0.0,
-   "kotak": 36.0,
-   "upstox": 36.0,
-   "at": "09:20"
   }
  ],
  "day": {
-  "rounds": 3,
-  "contract_quotes": 90,
+  "rounds": 4,
+  "contract_quotes": 120,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 30.0,
-  "same_best_ask_pct": 20.0,
+  "same_best_bid_pct": 28.35,
+  "same_best_ask_pct": 26.65,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.7,
-  "upstox_minus_kotak_quote_time_s_median": -8.0
+  "upstox_minus_kotak_quote_time_s_median": -9.75
  }
 }
