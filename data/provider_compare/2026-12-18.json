@@ -546,6 +546,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -82.5
+  },
+  {
+   "at": "12:40:11",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.606,
+   "same_best_bid_pct": 40.0,
+   "same_best_ask_pct": 40.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -9.5
   }
  ],
  "top_gaps": [
@@ -676,25 +690,25 @@
    "at": "10:25"
   },
   {
+   "contract": "SUNPHARMA26DEC2160CE",
+   "gap_pct": 0.606,
+   "kotak": 33.0,
+   "upstox": 32.8,
+   "at": "12:40"
+  },
+  {
    "contract": "ASIANPAINT26DEC2520PE",
    "gap_pct": 0.599,
    "kotak": 41.75,
    "upstox": 41.5,
    "at": "09:25"
-  },
-  {
-   "contract": "GMRAIRPORT26DEC93CE",
-   "gap_pct": 0.578,
-   "kotak": 1.73,
-   "upstox": 1.72,
-   "at": "11:45"
   }
  ],
  "day": {
-  "rounds": 39,
-  "contract_quotes": 1170,
+  "rounds": 40,
+  "contract_quotes": 1200,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 46.7,
+  "same_best_bid_pct": 45.0,
   "same_best_ask_pct": 43.3,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
