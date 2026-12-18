@@ -210,6 +210,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -30.5
+  },
+  {
+   "at": "10:40:06",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.085,
+   "same_best_bid_pct": 30.0,
+   "same_best_ask_pct": 30.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -23.0
   }
  ],
  "top_gaps": [
@@ -284,6 +298,13 @@
    "at": "09:30"
   },
   {
+   "contract": "PREMIERENE26DEC720PE",
+   "gap_pct": 1.085,
+   "kotak": 23.05,
+   "upstox": 23.3,
+   "at": "10:40"
+  },
+  {
    "contract": "AXISBANK26DEC1420PE",
    "gap_pct": 0.958,
    "kotak": 15.65,
@@ -345,23 +366,16 @@
    "kotak": 94.6,
    "upstox": 94.75,
    "at": "10:00"
-  },
-  {
-   "contract": "ADANIPOWER26DEC192.5CE",
-   "gap_pct": 0.147,
-   "kotak": 6.79,
-   "upstox": 6.8,
-   "at": "09:20"
   }
  ],
  "day": {
-  "rounds": 15,
-  "contract_quotes": 450,
+  "rounds": 16,
+  "contract_quotes": 480,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 30.0,
   "same_best_ask_pct": 33.3,
   "volume_ratio_median": 1.0,
-  "oi_same_pct": 96.7,
-  "upstox_minus_kotak_quote_time_s_median": -16.5
+  "oi_same_pct": 98.35,
+  "upstox_minus_kotak_quote_time_s_median": -16.75
  }
 }
