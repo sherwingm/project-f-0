@@ -476,6 +476,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.7,
    "upstox_minus_kotak_quote_time_s_median": -51.5
+  },
+  {
+   "at": "12:15:10",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.22,
+   "same_best_bid_pct": 33.3,
+   "same_best_ask_pct": 40.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -45.0
   }
  ],
  "top_gaps": [
@@ -541,6 +555,13 @@
    "kotak": 15.9,
    "upstox": 15.7,
    "at": "09:30"
+  },
+  {
+   "contract": "MOTHERSON26DEC167.5CE",
+   "gap_pct": 1.22,
+   "kotak": 4.1,
+   "upstox": 4.15,
+   "at": "12:15"
   },
   {
    "contract": "DATAPATTNS26DEC5100CE",
@@ -611,23 +632,16 @@
    "kotak": 1.73,
    "upstox": 1.72,
    "at": "11:45"
-  },
-  {
-   "contract": "BHARTIARTL26DEC2020CE",
-   "gap_pct": 0.495,
-   "kotak": 30.3,
-   "upstox": 30.45,
-   "at": "11:25"
   }
  ],
  "day": {
-  "rounds": 34,
-  "contract_quotes": 1020,
+  "rounds": 35,
+  "contract_quotes": 1050,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 45.0,
+  "same_best_bid_pct": 43.3,
   "same_best_ask_pct": 43.3,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -20.5
+  "upstox_minus_kotak_quote_time_s_median": -21.0
  }
 }
