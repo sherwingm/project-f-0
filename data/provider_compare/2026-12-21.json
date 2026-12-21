@@ -658,6 +658,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.7,
    "upstox_minus_kotak_quote_time_s_median": -46.5
+  },
+  {
+   "at": "13:20:18",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.745,
+   "same_best_bid_pct": 60.0,
+   "same_best_ask_pct": 46.7,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.7,
+   "upstox_minus_kotak_quote_time_s_median": -31.0
   }
  ],
  "top_gaps": [
@@ -739,6 +753,13 @@
    "at": "09:30"
   },
   {
+   "contract": "LUPIN26DEC2180CE",
+   "gap_pct": 1.745,
+   "kotak": 28.65,
+   "upstox": 28.15,
+   "at": "13:20"
+  },
+  {
    "contract": "ADANIENT26DEC2250PE",
    "gap_pct": 1.724,
    "kotak": 31.9,
@@ -793,23 +814,16 @@
    "kotak": 79.7,
    "upstox": 80.6,
    "at": "13:00"
-  },
-  {
-   "contract": "BDL26DEC1140PE",
-   "gap_pct": 1.108,
-   "kotak": 18.05,
-   "upstox": 17.85,
-   "at": "10:45"
   }
  ],
  "day": {
-  "rounds": 47,
-  "contract_quotes": 1410,
+  "rounds": 48,
+  "contract_quotes": 1440,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 46.7,
   "same_best_ask_pct": 43.3,
   "volume_ratio_median": 1.0,
-  "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -20.0
+  "oi_same_pct": 98.35,
+  "upstox_minus_kotak_quote_time_s_median": -21.25
  }
 }
