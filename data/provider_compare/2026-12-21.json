@@ -350,6 +350,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.7,
    "upstox_minus_kotak_quote_time_s_median": -40.0
+  },
+  {
+   "at": "11:30:14",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 3.673,
+   "same_best_bid_pct": 43.3,
+   "same_best_ask_pct": 53.3,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 93.3,
+   "upstox_minus_kotak_quote_time_s_median": -28.0
   }
  ],
  "top_gaps": [
@@ -361,11 +375,25 @@
    "at": "10:00"
   },
   {
+   "contract": "LT26DEC4300CE",
+   "gap_pct": 3.673,
+   "kotak": 42.2,
+   "upstox": 43.75,
+   "at": "11:30"
+  },
+  {
    "contract": "HAL26DEC5800CE",
    "gap_pct": 3.398,
    "kotak": 117.7,
    "upstox": 113.7,
    "at": "09:20"
+  },
+  {
+   "contract": "LT26DEC4300PE",
+   "gap_pct": 3.21,
+   "kotak": 40.5,
+   "upstox": 39.2,
+   "at": "11:30"
   },
   {
    "contract": "HAVELLS26DEC1080PE",
@@ -478,30 +506,16 @@
    "kotak": 18.35,
    "upstox": 18.2,
    "at": "09:30"
-  },
-  {
-   "contract": "ICICIBANK26DEC1630CE",
-   "gap_pct": 0.813,
-   "kotak": 18.45,
-   "upstox": 18.3,
-   "at": "09:25"
-  },
-  {
-   "contract": "MOTHERSON26DEC165CE",
-   "gap_pct": 0.66,
-   "kotak": 3.03,
-   "upstox": 3.01,
-   "at": "09:45"
   }
  ],
  "day": {
-  "rounds": 25,
-  "contract_quotes": 750,
+  "rounds": 26,
+  "contract_quotes": 780,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 36.7,
-  "same_best_ask_pct": 36.7,
+  "same_best_ask_pct": 38.35,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -14.5
+  "upstox_minus_kotak_quote_time_s_median": -15.0
  }
 }
