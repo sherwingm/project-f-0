@@ -84,6 +84,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.7,
    "upstox_minus_kotak_quote_time_s_median": -2.0
+  },
+  {
+   "at": "09:50:05",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.93,
+   "same_best_bid_pct": 36.7,
+   "same_best_ask_pct": 30.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -14.5
   }
  ],
  "top_gaps": [
@@ -135,6 +149,13 @@
    "kotak": 20.75,
    "upstox": 21.0,
    "at": "09:45"
+  },
+  {
+   "contract": "MPHASIS26DEC2400CE",
+   "gap_pct": 0.93,
+   "kotak": 43.0,
+   "upstox": 43.4,
+   "at": "09:50"
   },
   {
    "contract": "MCX26DEC4100PE",
@@ -193,6 +214,13 @@
    "at": "09:35"
   },
   {
+   "contract": "MPHASIS26DEC2400PE",
+   "gap_pct": 0.556,
+   "kotak": 36.0,
+   "upstox": 35.8,
+   "at": "09:50"
+  },
+  {
    "contract": "INFY26DEC1114PE",
    "gap_pct": 0.261,
    "kotak": 19.15,
@@ -212,30 +240,16 @@
    "kotak": 5325.5,
    "upstox": 5320.0,
    "at": "09:20"
-  },
-  {
-   "contract": "INDUSINDBK26DECFUT",
-   "gap_pct": 0.086,
-   "kotak": 990.55,
-   "upstox": 991.4,
-   "at": "09:30"
-  },
-  {
-   "contract": "KALYANKJIL26DECFUT",
-   "gap_pct": 0.072,
-   "kotak": 694.25,
-   "upstox": 693.75,
-   "at": "09:35"
   }
  ],
  "day": {
-  "rounds": 6,
-  "contract_quotes": 180,
+  "rounds": 7,
+  "contract_quotes": 210,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 31.65,
-  "same_best_ask_pct": 28.35,
+  "same_best_bid_pct": 33.3,
+  "same_best_ask_pct": 30.0,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.7,
-  "upstox_minus_kotak_quote_time_s_median": -11.5
+  "upstox_minus_kotak_quote_time_s_median": -12.0
  }
 }
