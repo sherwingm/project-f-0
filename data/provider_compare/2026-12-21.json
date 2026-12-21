@@ -616,6 +616,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -11.5
+  },
+  {
+   "at": "13:05:18",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.724,
+   "same_best_bid_pct": 30.0,
+   "same_best_ask_pct": 36.7,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 93.3,
+   "upstox_minus_kotak_quote_time_s_median": -18.0
   }
  ],
  "top_gaps": [
@@ -704,6 +718,13 @@
    "at": "10:30"
   },
   {
+   "contract": "ICICIBANK26DEC1630CE",
+   "gap_pct": 1.724,
+   "kotak": 17.4,
+   "upstox": 17.1,
+   "at": "13:05"
+  },
+  {
    "contract": "MOTHERSON26DEC165PE",
    "gap_pct": 1.613,
    "kotak": 3.72,
@@ -751,23 +772,16 @@
    "kotak": 18.05,
    "upstox": 17.85,
    "at": "10:45"
-  },
-  {
-   "contract": "SWIGGY26DEC215PE",
-   "gap_pct": 0.976,
-   "kotak": 7.17,
-   "upstox": 7.24,
-   "at": "10:15"
   }
  ],
  "day": {
-  "rounds": 44,
-  "contract_quotes": 1320,
+  "rounds": 45,
+  "contract_quotes": 1350,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 45.0,
+  "same_best_bid_pct": 43.3,
   "same_best_ask_pct": 43.3,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -19.25
+  "upstox_minus_kotak_quote_time_s_median": -18.5
  }
 }
