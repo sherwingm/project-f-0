@@ -1,36 +1,68 @@
 {
  "rule": "short build-up: price -3 % or more, combined futures OI +10 % or more, volume 1.5x its 20-day average (expiry day and the day after skipped); S2 step 2 decides whether a put is traded",
- "session": "2026-12-18",
- "generated": "2026-12-19T00:57+05:30",
+ "session": "2026-12-21",
+ "generated": "2026-12-22T03:53+05:30",
  "signals": [
   {
-   "symbol": "WAAREEENER",
-   "close": 2119.0,
-   "price_pct": -8.28,
-   "oi_pct": 25.39,
-   "vol_ratio": 13.23,
+   "symbol": "CUB",
+   "close": 193.0,
+   "price_pct": -7.66,
+   "oi_pct": 14.46,
+   "vol_ratio": 3.6,
    "put": {
     "expiry": "2027-01-25",
-    "strike": 1920.0,
-    "premium": 34.75,
-    "lot": 225,
-    "lot_cost": 7819,
-    "below_spot_pct": 9.39,
-    "contracts": 618.0
+    "strike": 170.0,
+    "premium": 3.07,
+    "lot": 2325,
+    "lot_cost": 7138,
+    "below_spot_pct": 11.92,
+    "contracts": 168.0
    }
   },
   {
-   "symbol": "RADICO",
-   "close": 4270.0,
-   "price_pct": -3.45,
-   "oi_pct": 13.25,
-   "vol_ratio": 3.4,
-   "put": null,
-   "put_note": "no put with >= 50 contracts and a lot of Rs 600-8,000"
+   "symbol": "WAAREEENER",
+   "close": 2000.0,
+   "price_pct": -5.62,
+   "oi_pct": 13.02,
+   "vol_ratio": 5.01,
+   "put": {
+    "expiry": "2027-01-25",
+    "strike": 1800.0,
+    "premium": 33.79,
+    "lot": 225,
+    "lot_cost": 7603,
+    "below_spot_pct": 10.0,
+    "contracts": 497.0
+   }
+  },
+  {
+   "symbol": "ADANIENT",
+   "close": 2265.8,
+   "price_pct": -5.03,
+   "oi_pct": 53.01,
+   "vol_ratio": 44.89,
+   "put": {
+    "expiry": "2027-01-25",
+    "strike": 2050.0,
+    "premium": 24.48,
+    "lot": 309,
+    "lot_cost": 7564,
+    "below_spot_pct": 9.52,
+    "contracts": 132.0
+   }
   }
  ],
  "note": null,
  "history": [
+  {
+   "session": "2026-12-21",
+   "symbols": [
+    "CUB",
+    "WAAREEENER",
+    "ADANIENT"
+   ],
+   "note": null
+  },
   {
    "session": "2026-12-18",
    "symbols": [
@@ -158,14 +190,6 @@
   {
    "session": "2026-11-13",
    "symbols": [],
-   "note": null
-  },
-  {
-   "session": "2026-11-12",
-   "symbols": [
-    "PAGEIND",
-    "BDL"
-   ],
    "note": null
   }
  ]
