@@ -238,6 +238,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -15.5
+  },
+  {
+   "at": "10:45:08",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.928,
+   "same_best_bid_pct": 36.7,
+   "same_best_ask_pct": 40.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -14.0
   }
  ],
  "top_gaps": [
@@ -284,6 +298,13 @@
    "at": "09:20"
   },
   {
+   "contract": "BHARTIARTL26DEC2000PE",
+   "gap_pct": 1.928,
+   "kotak": 18.15,
+   "upstox": 17.8,
+   "at": "10:45"
+  },
+  {
    "contract": "INDUSINDBK26DEC990CE",
    "gap_pct": 1.875,
    "kotak": 16.0,
@@ -317,6 +338,13 @@
    "kotak": 20.75,
    "upstox": 21.0,
    "at": "09:45"
+  },
+  {
+   "contract": "BDL26DEC1140PE",
+   "gap_pct": 1.108,
+   "kotak": 18.05,
+   "upstox": 17.85,
+   "at": "10:45"
   },
   {
    "contract": "SWIGGY26DEC215PE",
@@ -366,30 +394,16 @@
    "kotak": 1.56,
    "upstox": 1.55,
    "at": "09:25"
-  },
-  {
-   "contract": "HEROMOTOCO26DEC5300CE",
-   "gap_pct": 0.621,
-   "kotak": 88.55,
-   "upstox": 88.0,
-   "at": "09:20"
-  },
-  {
-   "contract": "HDFCBANK26DEC870PE",
-   "gap_pct": 0.61,
-   "kotak": 8.2,
-   "upstox": 8.25,
-   "at": "09:20"
   }
  ],
  "day": {
-  "rounds": 17,
-  "contract_quotes": 510,
+  "rounds": 18,
+  "contract_quotes": 540,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 36.7,
-  "same_best_ask_pct": 31.0,
+  "same_best_ask_pct": 32.15,
   "volume_ratio_median": 1.0,
-  "oi_same_pct": 96.7,
-  "upstox_minus_kotak_quote_time_s_median": -12.0
+  "oi_same_pct": 98.35,
+  "upstox_minus_kotak_quote_time_s_median": -12.25
  }
 }
