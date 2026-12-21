@@ -112,9 +112,30 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.7,
    "upstox_minus_kotak_quote_time_s_median": -12.5
+  },
+  {
+   "at": "10:00:06",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 3.922,
+   "same_best_bid_pct": 23.3,
+   "same_best_ask_pct": 20.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.7,
+   "upstox_minus_kotak_quote_time_s_median": -11.0
   }
  ],
  "top_gaps": [
+  {
+   "contract": "PIIND26DEC1340PE",
+   "gap_pct": 3.922,
+   "kotak": 28.05,
+   "upstox": 29.15,
+   "at": "10:00"
+  },
   {
    "contract": "HAL26DEC5800CE",
    "gap_pct": 3.398,
@@ -247,23 +268,16 @@
    "kotak": 31.5,
    "upstox": 31.35,
    "at": "09:55"
-  },
-  {
-   "contract": "INFY26DEC1114PE",
-   "gap_pct": 0.261,
-   "kotak": 19.15,
-   "upstox": 19.2,
-   "at": "09:30"
   }
  ],
  "day": {
-  "rounds": 8,
-  "contract_quotes": 240,
+  "rounds": 9,
+  "contract_quotes": 270,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 33.3,
   "same_best_ask_pct": 30.0,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.7,
-  "upstox_minus_kotak_quote_time_s_median": -12.25
+  "upstox_minus_kotak_quote_time_s_median": -12.0
  }
 }
