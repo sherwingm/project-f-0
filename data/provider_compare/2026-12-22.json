@@ -238,6 +238,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -43.0
+  },
+  {
+   "at": "10:45:06",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.527,
+   "same_best_bid_pct": 60.0,
+   "same_best_ask_pct": 46.7,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 93.3,
+   "upstox_minus_kotak_quote_time_s_median": -31.5
   }
  ],
  "top_gaps": [
@@ -296,6 +310,13 @@
    "kotak": 64.5,
    "upstox": 65.5,
    "at": "10:30"
+  },
+  {
+   "contract": "KARURVYSYA26DEC310PE",
+   "gap_pct": 1.527,
+   "kotak": 6.55,
+   "upstox": 6.65,
+   "at": "10:45"
   },
   {
    "contract": "TATASTEEL26DEC162.5CE",
@@ -373,20 +394,13 @@
    "kotak": 7.04,
    "upstox": 7.06,
    "at": "09:35"
-  },
-  {
-   "contract": "PIIND26DECFUT",
-   "gap_pct": 0.114,
-   "kotak": 1314.5,
-   "upstox": 1313.0,
-   "at": "09:25"
   }
  ],
  "day": {
-  "rounds": 17,
-  "contract_quotes": 510,
+  "rounds": 18,
+  "contract_quotes": 540,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 30.0,
+  "same_best_bid_pct": 31.65,
   "same_best_ask_pct": 26.7,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
