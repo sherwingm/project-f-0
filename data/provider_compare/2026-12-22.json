@@ -868,6 +868,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.7,
    "upstox_minus_kotak_quote_time_s_median": -35.0
+  },
+  {
+   "at": "14:30:16",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.818,
+   "same_best_bid_pct": 46.7,
+   "same_best_ask_pct": 43.3,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -31.5
   }
  ],
  "top_gaps": [
@@ -933,6 +947,13 @@
    "kotak": 1.63,
    "upstox": 1.6,
    "at": "13:25"
+  },
+  {
+   "contract": "MAHABANK26DEC85PE",
+   "gap_pct": 1.818,
+   "kotak": 1.65,
+   "upstox": 1.68,
+   "at": "14:30"
   },
   {
    "contract": "HAL26DEC5750CE",
@@ -1003,18 +1024,11 @@
    "kotak": 52.45,
    "upstox": 52.0,
    "at": "09:40"
-  },
-  {
-   "contract": "AXISBANK26DEC1390PE",
-   "gap_pct": 0.833,
-   "kotak": 12.0,
-   "upstox": 11.9,
-   "at": "10:00"
   }
  ],
  "day": {
-  "rounds": 62,
-  "contract_quotes": 1860,
+  "rounds": 63,
+  "contract_quotes": 1890,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 36.7,
   "same_best_ask_pct": 40.0,
