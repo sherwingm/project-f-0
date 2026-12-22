@@ -56,6 +56,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -15.0
+  },
+  {
+   "at": "09:40:03",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.389,
+   "same_best_bid_pct": 23.3,
+   "same_best_ask_pct": 26.7,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.7,
+   "upstox_minus_kotak_quote_time_s_median": -9.5
   }
  ],
  "top_gaps": [
@@ -88,6 +102,13 @@
    "at": "09:20"
   },
   {
+   "contract": "TATASTEEL26DEC162.5CE",
+   "gap_pct": 1.389,
+   "kotak": 1.44,
+   "upstox": 1.42,
+   "at": "09:40"
+  },
+  {
    "contract": "PFC26DEC305PE",
    "gap_pct": 1.25,
    "kotak": 4.0,
@@ -102,11 +123,25 @@
    "at": "09:35"
   },
   {
+   "contract": "TITAN26DEC4800CE",
+   "gap_pct": 0.858,
+   "kotak": 52.45,
+   "upstox": 52.0,
+   "at": "09:40"
+  },
+  {
    "contract": "ONGC26DEC215PE",
    "gap_pct": 0.578,
    "kotak": 1.73,
    "upstox": 1.74,
    "at": "09:20"
+  },
+  {
+   "contract": "TATASTEEL26DEC162.5PE",
+   "gap_pct": 0.373,
+   "kotak": 2.68,
+   "upstox": 2.69,
+   "at": "09:40"
   },
   {
    "contract": "SWIGGY26DEC210PE",
@@ -177,37 +212,16 @@
    "kotak": 7.95,
    "upstox": 7.95,
    "at": "09:20"
-  },
-  {
-   "contract": "PATANJALI26DECFUT",
-   "gap_pct": 0.0,
-   "kotak": 306.6,
-   "upstox": 306.6,
-   "at": "09:20"
-  },
-  {
-   "contract": "PAYTM26DEC1640CE",
-   "gap_pct": 0.0,
-   "kotak": 26.65,
-   "upstox": 26.65,
-   "at": "09:20"
-  },
-  {
-   "contract": "PAYTM26DEC1640PE",
-   "gap_pct": 0.0,
-   "kotak": 26.55,
-   "upstox": 26.55,
-   "at": "09:20"
   }
  ],
  "day": {
-  "rounds": 4,
-  "contract_quotes": 120,
+  "rounds": 5,
+  "contract_quotes": 150,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 23.35,
+  "same_best_bid_pct": 23.3,
   "same_best_ask_pct": 23.3,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.7,
-  "upstox_minus_kotak_quote_time_s_median": -11.75
+  "upstox_minus_kotak_quote_time_s_median": -10.5
  }
 }
