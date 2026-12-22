@@ -42,6 +42,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.7,
    "upstox_minus_kotak_quote_time_s_median": -7.5
+  },
+  {
+   "at": "09:35:03",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.865,
+   "same_best_bid_pct": 33.3,
+   "same_best_ask_pct": 23.3,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -15.0
   }
  ],
  "top_gaps": [
@@ -81,6 +95,13 @@
    "at": "09:20"
   },
   {
+   "contract": "SUPREMEIND26DEC2950PE",
+   "gap_pct": 0.865,
+   "kotak": 40.45,
+   "upstox": 40.1,
+   "at": "09:35"
+  },
+  {
    "contract": "ONGC26DEC215PE",
    "gap_pct": 0.578,
    "kotak": 1.73,
@@ -88,11 +109,25 @@
    "at": "09:20"
   },
   {
+   "contract": "SWIGGY26DEC210PE",
+   "gap_pct": 0.284,
+   "kotak": 7.04,
+   "upstox": 7.06,
+   "at": "09:35"
+  },
+  {
    "contract": "PIIND26DECFUT",
    "gap_pct": 0.114,
    "kotak": 1314.5,
    "upstox": 1313.0,
    "at": "09:25"
+  },
+  {
+   "contract": "SWIGGY26DECFUT",
+   "gap_pct": 0.058,
+   "kotak": 207.87,
+   "upstox": 207.99,
+   "at": "09:35"
   },
   {
    "contract": "SBICARD26DECFUT",
@@ -163,37 +198,16 @@
    "kotak": 26.55,
    "upstox": 26.55,
    "at": "09:20"
-  },
-  {
-   "contract": "PAYTM26DECFUT",
-   "gap_pct": 0.0,
-   "kotak": 1640.0,
-   "upstox": 1640.0,
-   "at": "09:20"
-  },
-  {
-   "contract": "PERSISTENT26DEC6300CE",
-   "gap_pct": 0.0,
-   "kotak": 97.75,
-   "upstox": 97.75,
-   "at": "09:20"
-  },
-  {
-   "contract": "PERSISTENT26DEC6300PE",
-   "gap_pct": 0.0,
-   "kotak": 98.5,
-   "upstox": 98.5,
-   "at": "09:20"
   }
  ],
  "day": {
-  "rounds": 3,
-  "contract_quotes": 90,
+  "rounds": 4,
+  "contract_quotes": 120,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 20.0,
+  "same_best_bid_pct": 23.35,
   "same_best_ask_pct": 23.3,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.7,
-  "upstox_minus_kotak_quote_time_s_median": -10.5
+  "upstox_minus_kotak_quote_time_s_median": -11.75
  }
 }
