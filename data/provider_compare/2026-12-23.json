@@ -840,6 +840,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.7,
    "upstox_minus_kotak_quote_time_s_median": -40.0
+  },
+  {
+   "at": "14:20:20",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.433,
+   "same_best_bid_pct": 53.3,
+   "same_best_ask_pct": 43.3,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.7,
+   "upstox_minus_kotak_quote_time_s_median": -10.5
   }
  ],
  "top_gaps": [
@@ -985,8 +999,8 @@
   }
  ],
  "day": {
-  "rounds": 60,
-  "contract_quotes": 1800,
+  "rounds": 61,
+  "contract_quotes": 1830,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 40.0,
   "same_best_ask_pct": 40.0,
