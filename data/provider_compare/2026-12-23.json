@@ -154,6 +154,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -12.0
+  },
+  {
+   "at": "10:15:06",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 2.453,
+   "same_best_bid_pct": 20.0,
+   "same_best_ask_pct": 17.2,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 90.0,
+   "upstox_minus_kotak_quote_time_s_median": -17.0
   }
  ],
  "top_gaps": [
@@ -184,6 +198,13 @@
    "kotak": 13.85,
    "upstox": 14.45,
    "at": "09:25"
+  },
+  {
+   "contract": "LT26DEC4250CE",
+   "gap_pct": 2.453,
+   "kotak": 34.65,
+   "upstox": 35.5,
+   "at": "10:15"
   },
   {
    "contract": "DLF26DEC780PE",
@@ -289,21 +310,14 @@
    "kotak": 161.0,
    "upstox": 160.7,
    "at": "09:45"
-  },
-  {
-   "contract": "DLF26DECFUT",
-   "gap_pct": 0.095,
-   "kotak": 785.75,
-   "upstox": 786.5,
-   "at": "09:45"
   }
  ],
  "day": {
-  "rounds": 11,
-  "contract_quotes": 330,
+  "rounds": 12,
+  "contract_quotes": 360,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 26.7,
-  "same_best_ask_pct": 23.3,
+  "same_best_bid_pct": 23.35,
+  "same_best_ask_pct": 22.0,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
   "upstox_minus_kotak_quote_time_s_median": -12.0
