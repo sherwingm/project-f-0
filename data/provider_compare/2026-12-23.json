@@ -658,6 +658,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -17.5
+  },
+  {
+   "at": "13:15:17",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 2.12,
+   "same_best_bid_pct": 43.3,
+   "same_best_ask_pct": 43.3,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -27.0
   }
  ],
  "top_gaps": [
@@ -753,6 +767,13 @@
    "at": "09:25"
   },
   {
+   "contract": "CIPLA26DEC1550CE",
+   "gap_pct": 2.12,
+   "kotak": 14.15,
+   "upstox": 13.85,
+   "at": "13:15"
+  },
+  {
    "contract": "ICICIGI26DEC1640CE",
    "gap_pct": 1.946,
    "kotak": 20.55,
@@ -793,23 +814,16 @@
    "kotak": 6.55,
    "upstox": 6.5,
    "at": "09:30"
-  },
-  {
-   "contract": "TVSMOTOR26DEC4250PE",
-   "gap_pct": 0.668,
-   "kotak": 44.9,
-   "upstox": 45.2,
-   "at": "12:45"
   }
  ],
  "day": {
-  "rounds": 47,
-  "contract_quotes": 1410,
+  "rounds": 48,
+  "contract_quotes": 1440,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 36.7,
+  "same_best_bid_pct": 38.35,
   "same_best_ask_pct": 40.0,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -17.5
+  "upstox_minus_kotak_quote_time_s_median": -18.0
  }
 }
