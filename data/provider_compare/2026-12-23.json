@@ -980,6 +980,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -12.5
+  },
+  {
+   "at": "15:10:22",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.639,
+   "same_best_bid_pct": 33.3,
+   "same_best_ask_pct": 33.3,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -17.0
   }
  ],
  "top_gaps": [
@@ -1117,21 +1131,21 @@
    "at": "09:30"
   },
   {
-   "contract": "CAMS26DEC720CE",
-   "gap_pct": 1.498,
-   "kotak": 13.35,
-   "upstox": 13.15,
-   "at": "09:35"
+   "contract": "DABUR26DEC385CE",
+   "gap_pct": 1.639,
+   "kotak": 3.05,
+   "upstox": 3.0,
+   "at": "15:10"
   }
  ],
  "day": {
-  "rounds": 70,
-  "contract_quotes": 2100,
+  "rounds": 71,
+  "contract_quotes": 2130,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 40.0,
   "same_best_ask_pct": 40.0,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -20.5
+  "upstox_minus_kotak_quote_time_s_median": -20.0
  }
 }
