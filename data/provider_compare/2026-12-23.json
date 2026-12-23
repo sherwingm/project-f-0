@@ -140,6 +140,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -14.0
+  },
+  {
+   "at": "10:10:05",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.485,
+   "same_best_bid_pct": 36.7,
+   "same_best_ask_pct": 30.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -12.0
   }
  ],
  "top_gaps": [
@@ -235,6 +249,20 @@
    "at": "09:30"
   },
   {
+   "contract": "LAURUSLABS26DEC2900CE",
+   "gap_pct": 0.485,
+   "kotak": 41.25,
+   "upstox": 41.05,
+   "at": "10:10"
+  },
+  {
+   "contract": "KEI26DEC3600PE",
+   "gap_pct": 0.483,
+   "kotak": 72.5,
+   "upstox": 72.15,
+   "at": "10:10"
+  },
+  {
    "contract": "DIXON26DEC12500PE",
    "gap_pct": 0.429,
    "kotak": 233.35,
@@ -268,30 +296,16 @@
    "kotak": 785.75,
    "upstox": 786.5,
    "at": "09:45"
-  },
-  {
-   "contract": "ITC26DECFUT",
-   "gap_pct": 0.066,
-   "kotak": 303.3,
-   "upstox": 303.1,
-   "at": "10:05"
-  },
-  {
-   "contract": "FEDERALBNK26DECFUT",
-   "gap_pct": 0.045,
-   "kotak": 336.85,
-   "upstox": 336.7,
-   "at": "09:45"
   }
  ],
  "day": {
-  "rounds": 10,
-  "contract_quotes": 300,
+  "rounds": 11,
+  "contract_quotes": 330,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 23.35,
-  "same_best_ask_pct": 22.0,
+  "same_best_bid_pct": 26.7,
+  "same_best_ask_pct": 23.3,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -8.75
+  "upstox_minus_kotak_quote_time_s_median": -12.0
  }
 }
