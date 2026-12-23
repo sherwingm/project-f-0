@@ -378,6 +378,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 93.3,
    "upstox_minus_kotak_quote_time_s_median": -23.5
+  },
+  {
+   "at": "11:35:09",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 8.801,
+   "same_best_bid_pct": 50.0,
+   "same_best_ask_pct": 50.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 93.3,
+   "upstox_minus_kotak_quote_time_s_median": -13.0
   }
  ],
  "top_gaps": [
@@ -387,6 +401,13 @@
    "kotak": 11.2,
    "upstox": 10.0,
    "at": "09:30"
+  },
+  {
+   "contract": "FORCEMOT26DEC26500PE",
+   "gap_pct": 8.801,
+   "kotak": 370.4,
+   "upstox": 403.0,
+   "at": "11:35"
   },
   {
    "contract": "BANKINDIA26DEC165CE",
@@ -513,23 +534,16 @@
    "kotak": 72.5,
    "upstox": 72.15,
    "at": "10:10"
-  },
-  {
-   "contract": "DIXON26DEC12500PE",
-   "gap_pct": 0.429,
-   "kotak": 233.35,
-   "upstox": 232.35,
-   "at": "09:45"
   }
  ],
  "day": {
-  "rounds": 27,
-  "contract_quotes": 810,
+  "rounds": 28,
+  "contract_quotes": 840,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 30.0,
-  "same_best_ask_pct": 23.3,
+  "same_best_ask_pct": 25.0,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -16.0
+  "upstox_minus_kotak_quote_time_s_median": -15.5
  }
 }
