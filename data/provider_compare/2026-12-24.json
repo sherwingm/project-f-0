@@ -518,6 +518,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 93.3,
    "upstox_minus_kotak_quote_time_s_median": -19.0
+  },
+  {
+   "at": "12:25:15",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 3.086,
+   "same_best_bid_pct": 43.3,
+   "same_best_ask_pct": 36.7,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -27.5
   }
  ],
  "top_gaps": [
@@ -548,6 +562,13 @@
    "kotak": 25.05,
    "upstox": 26.15,
    "at": "10:15"
+  },
+  {
+   "contract": "BANKINDIA26DEC165CE",
+   "gap_pct": 3.086,
+   "kotak": 1.62,
+   "upstox": 1.57,
+   "at": "12:25"
   },
   {
    "contract": "KFINTECH26DEC980PE",
@@ -653,23 +674,16 @@
    "kotak": 3.85,
    "upstox": 3.9,
    "at": "09:55"
-  },
-  {
-   "contract": "ULTRACEMCO26DEC11800PE",
-   "gap_pct": 1.299,
-   "kotak": 92.4,
-   "upstox": 93.6,
-   "at": "10:15"
   }
  ],
  "day": {
-  "rounds": 37,
-  "contract_quotes": 1110,
+  "rounds": 38,
+  "contract_quotes": 1140,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 33.3,
+  "same_best_bid_pct": 35.0,
   "same_best_ask_pct": 36.7,
   "volume_ratio_median": 1.0,
-  "oi_same_pct": 96.7,
-  "upstox_minus_kotak_quote_time_s_median": -18.5
+  "oi_same_pct": 98.35,
+  "upstox_minus_kotak_quote_time_s_median": -18.75
  }
 }
