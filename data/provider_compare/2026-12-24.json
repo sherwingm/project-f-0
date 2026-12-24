@@ -952,6 +952,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -13.5
+  },
+  {
+   "at": "15:00:25",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 2.098,
+   "same_best_bid_pct": 43.3,
+   "same_best_ask_pct": 33.3,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.7,
+   "upstox_minus_kotak_quote_time_s_median": -12.0
   }
  ],
  "top_gaps": [
@@ -1047,6 +1061,13 @@
    "at": "12:35"
   },
   {
+   "contract": "LICHSGFIN26DEC570PE",
+   "gap_pct": 2.098,
+   "kotak": 7.15,
+   "upstox": 7.0,
+   "at": "15:00"
+  },
+  {
    "contract": "LT26DEC4250CE",
    "gap_pct": 2.06,
    "kotak": 31.55,
@@ -1087,23 +1108,16 @@
    "kotak": 14.5,
    "upstox": 14.75,
    "at": "09:30"
-  },
-  {
-   "contract": "PAYTM26DEC1620PE",
-   "gap_pct": 1.661,
-   "kotak": 27.1,
-   "upstox": 26.65,
-   "at": "09:50"
   }
  ],
  "day": {
-  "rounds": 68,
-  "contract_quotes": 2040,
+  "rounds": 69,
+  "contract_quotes": 2070,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 40.0,
   "same_best_ask_pct": 40.0,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -21.5
+  "upstox_minus_kotak_quote_time_s_median": -21.0
  }
 }
