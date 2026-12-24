@@ -266,6 +266,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -27.5
+  },
+  {
+   "at": "10:55:10",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 1.828,
+   "same_best_bid_pct": 26.7,
+   "same_best_ask_pct": 23.3,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -15.5
   }
  ],
  "top_gaps": [
@@ -354,6 +368,13 @@
    "at": "09:40"
   },
   {
+   "contract": "ENRIN26DEC3350PE",
+   "gap_pct": 1.828,
+   "kotak": 38.3,
+   "upstox": 39.0,
+   "at": "10:55"
+  },
+  {
    "contract": "JSWSTEEL26DEC1320CE",
    "gap_pct": 1.724,
    "kotak": 14.5,
@@ -401,23 +422,16 @@
    "kotak": 36.45,
    "upstox": 36.05,
    "at": "09:45"
-  },
-  {
-   "contract": "LUPIN26DEC2120PE",
-   "gap_pct": 1.082,
-   "kotak": 23.1,
-   "upstox": 23.35,
-   "at": "09:35"
   }
  ],
  "day": {
-  "rounds": 19,
-  "contract_quotes": 570,
+  "rounds": 20,
+  "contract_quotes": 600,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 30.0,
+  "same_best_bid_pct": 28.35,
   "same_best_ask_pct": 30.0,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.7,
-  "upstox_minus_kotak_quote_time_s_median": -17.5
+  "upstox_minus_kotak_quote_time_s_median": -16.5
  }
 }
