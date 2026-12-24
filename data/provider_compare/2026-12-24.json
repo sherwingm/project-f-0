@@ -42,6 +42,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 80.0,
    "upstox_minus_kotak_quote_time_s_median": 0.5
+  },
+  {
+   "at": "09:35:03",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 2.06,
+   "same_best_bid_pct": 33.3,
+   "same_best_ask_pct": 36.7,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.7,
+   "upstox_minus_kotak_quote_time_s_median": -12.0
   }
  ],
  "top_gaps": [
@@ -81,6 +95,13 @@
    "at": "09:25"
   },
   {
+   "contract": "LT26DEC4250CE",
+   "gap_pct": 2.06,
+   "kotak": 31.55,
+   "upstox": 32.2,
+   "at": "09:35"
+  },
+  {
    "contract": "JSWSTEEL26DEC1320CE",
    "gap_pct": 1.724,
    "kotak": 14.5,
@@ -95,6 +116,13 @@
    "at": "09:30"
   },
   {
+   "contract": "LUPIN26DEC2120PE",
+   "gap_pct": 1.082,
+   "kotak": 23.1,
+   "upstox": 23.35,
+   "at": "09:35"
+  },
+  {
    "contract": "JINDALSTEL26DEC1080PE",
    "gap_pct": 0.971,
    "kotak": 10.3,
@@ -107,6 +135,13 @@
    "kotak": 10.5,
    "upstox": 10.6,
    "at": "09:20"
+  },
+  {
+   "contract": "LT26DEC4250PE",
+   "gap_pct": 0.448,
+   "kotak": 22.3,
+   "upstox": 22.2,
+   "at": "09:35"
   },
   {
    "contract": "KAYNES26DECFUT",
@@ -163,37 +198,16 @@
    "kotak": 979.45,
    "upstox": 979.85,
    "at": "09:30"
-  },
-  {
-   "contract": "JIOFIN26DECFUT",
-   "gap_pct": 0.015,
-   "kotak": 204.2,
-   "upstox": 204.23,
-   "at": "09:30"
-  },
-  {
-   "contract": "KALYANKJIL26DECFUT",
-   "gap_pct": 0.014,
-   "kotak": 721.3,
-   "upstox": 721.4,
-   "at": "09:30"
-  },
-  {
-   "contract": "HINDPETRO26DEC395CE",
-   "gap_pct": 0.0,
-   "kotak": 3.6,
-   "upstox": 3.6,
-   "at": "09:20"
   }
  ],
  "day": {
-  "rounds": 3,
-  "contract_quotes": 90,
+  "rounds": 4,
+  "contract_quotes": 120,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 10.0,
-  "same_best_ask_pct": 23.3,
+  "same_best_bid_pct": 13.35,
+  "same_best_ask_pct": 23.7,
   "volume_ratio_median": 1.0,
-  "oi_same_pct": 93.3,
-  "upstox_minus_kotak_quote_time_s_median": -2.0
+  "oi_same_pct": 95.0,
+  "upstox_minus_kotak_quote_time_s_median": -3.0
  }
 }
