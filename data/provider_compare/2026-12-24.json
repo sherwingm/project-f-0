@@ -196,6 +196,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -7.5
+  },
+  {
+   "at": "10:30:08",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 2.941,
+   "same_best_bid_pct": 30.0,
+   "same_best_ask_pct": 30.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 90.0,
+   "upstox_minus_kotak_quote_time_s_median": -18.5
   }
  ],
  "top_gaps": [
@@ -240,6 +254,13 @@
    "kotak": 24.6,
    "upstox": 23.85,
    "at": "09:55"
+  },
+  {
+   "contract": "ADANIPOWER26DEC192.5PE",
+   "gap_pct": 2.941,
+   "kotak": 3.06,
+   "upstox": 2.97,
+   "at": "10:30"
   },
   {
    "contract": "JIOFIN26DEC205CE",
@@ -331,23 +352,16 @@
    "kotak": 23.1,
    "upstox": 23.35,
    "at": "09:35"
-  },
-  {
-   "contract": "TRENT26DEC3200PE",
-   "gap_pct": 0.975,
-   "kotak": 25.65,
-   "upstox": 25.9,
-   "at": "10:15"
   }
  ],
  "day": {
-  "rounds": 14,
-  "contract_quotes": 420,
+  "rounds": 15,
+  "contract_quotes": 450,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 23.3,
-  "same_best_ask_pct": 25.4,
+  "same_best_ask_pct": 26.7,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.7,
-  "upstox_minus_kotak_quote_time_s_median": -12.75
+  "upstox_minus_kotak_quote_time_s_median": -13.5
  }
 }
