@@ -994,6 +994,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.7,
    "upstox_minus_kotak_quote_time_s_median": -40.0
+  },
+  {
+   "at": "15:15:26",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 2.778,
+   "same_best_bid_pct": 30.0,
+   "same_best_ask_pct": 53.3,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.7,
+   "upstox_minus_kotak_quote_time_s_median": -10.5
   }
  ],
  "top_gaps": [
@@ -1061,6 +1075,13 @@
    "at": "09:30"
   },
   {
+   "contract": "NMDC26DEC65PE",
+   "gap_pct": 2.778,
+   "kotak": 0.36,
+   "upstox": 0.37,
+   "at": "15:15"
+  },
+  {
    "contract": "PIIND26DEC1280CE",
    "gap_pct": 2.74,
    "kotak": 14.6,
@@ -1080,6 +1101,13 @@
    "kotak": 78.6,
    "upstox": 76.55,
    "at": "10:15"
+  },
+  {
+   "contract": "OFSS26DEC9500CE",
+   "gap_pct": 2.263,
+   "kotak": 72.9,
+   "upstox": 74.55,
+   "at": "15:15"
   },
   {
    "contract": "COFORGE26DEC2220PE",
@@ -1122,30 +1150,16 @@
    "kotak": 89.9,
    "upstox": 88.25,
    "at": "13:30"
-  },
-  {
-   "contract": "ENRIN26DEC3350PE",
-   "gap_pct": 1.828,
-   "kotak": 38.3,
-   "upstox": 39.0,
-   "at": "10:55"
-  },
-  {
-   "contract": "JSWSTEEL26DEC1320CE",
-   "gap_pct": 1.724,
-   "kotak": 14.5,
-   "upstox": 14.75,
-   "at": "09:30"
   }
  ],
  "day": {
-  "rounds": 71,
-  "contract_quotes": 2130,
+  "rounds": 72,
+  "contract_quotes": 2160,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 40.0,
   "same_best_ask_pct": 40.0,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -22.0
+  "upstox_minus_kotak_quote_time_s_median": -21.5
  }
 }
