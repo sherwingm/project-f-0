@@ -5,7 +5,7 @@
    "2026-12-24"
   ],
   "as_of_label": "Thu 24 Dec 2026",
-  "generated_at_ist": "2026-12-25 01:57 IST",
+  "generated_at_ist": "2026-12-26 01:54 IST",
   "universe_size": 218,
   "stocks_with_data": 218,
   "missing_symbols": [],
@@ -20375,7 +20375,7 @@
   "fade": {
    "rules": "S1 v12 results-day fade, paper only: on the first full session after a results filing, strong numbers (net profit YoY > +10 %, QoQ > 0, revenue YoY > 0) -> buy a put; weak numbers (net profit YoY < -10 %, QoQ < 0) -> buy a call. 1 lot at the live ask, Rs 600-8,000, walking away from the money from the strike nearest the live price, any time 09:15-15:20. Sold at the best bid once it is at or below 0.80 x entry from 09:16 (-20 % stop); once the bid reaches 1.10 x entry a trailing stop sells at the first bid 2 % below the highest bid since; else at 15:20 the same day.",
    "session": "2026-12-28",
-   "made_at": "2026-12-25T01:57:34+05:30",
+   "made_at": "2026-12-26T01:54:08+05:30",
    "signals": [],
    "skipped": [],
    "history": [
@@ -27033,7 +27033,7 @@
    "signals": {
     "rule": "short build-up: price -3 % or more, combined futures OI +10 % or more, volume 1.5x its 20-day average (expiry day and the day after skipped); S2 step 2 decides whether a put is traded",
     "session": "2026-12-24",
-    "generated": "2026-12-25T01:57+05:30",
+    "generated": "2026-12-26T01:53+05:30",
     "signals": [],
     "note": null,
     "history": [
@@ -27462,54 +27462,54 @@
    "counts": {
     "insider": 14265,
     "block_deal": 3164,
-    "results_date": 3117,
+    "results_date": 3118,
     "results": 3075,
-    "capacity": 2642,
+    "capacity": 2643,
     "ban": 1882,
     "bulk_deal": 1687,
     "rating": 1222,
-    "order_win": 1181,
+    "order_win": 1182,
     "analyst_view": 83
    },
    "sources": {
     "nse_ann": {
-     "last_success": "2026-12-25T01:54:07+05:30",
+     "last_success": "2026-12-26T01:51:00+05:30",
      "error": null
     },
     "bse_ann": {
-     "last_success": "2026-12-25T01:55:10+05:30",
+     "last_success": "2026-12-26T01:52:03+05:30",
      "error": null
     },
     "nse_block": {
-     "last_success": "2026-12-25T01:55:10+05:30",
+     "last_success": "2026-12-26T01:52:04+05:30",
      "error": null
     },
     "nse_bulk": {
-     "last_success": "2026-12-25T01:55:11+05:30",
+     "last_success": "2026-12-26T01:52:04+05:30",
      "error": null
     },
     "nse_ban": {
-     "last_success": "2026-12-25T01:56:20+05:30",
+     "last_success": "2026-12-26T01:53:12+05:30",
      "error": null
     },
     "nse_pit": {
-     "last_success": "2026-12-25T01:55:13+05:30",
+     "last_success": "2026-12-26T01:52:06+05:30",
      "error": null
     },
     "rss:et_markets": {
-     "last_success": "2026-12-25T01:55:15+05:30",
+     "last_success": "2026-12-26T01:52:07+05:30",
      "error": null
     },
     "nse_bm": {
-     "last_success": "2026-12-25T01:55:15+05:30",
+     "last_success": "2026-12-26T01:52:07+05:30",
      "error": null
     },
     "rss:moneycontrol": {
-     "last_success": "2026-12-25T01:56:18+05:30",
+     "last_success": "2026-12-26T01:53:11+05:30",
      "error": null
     },
     "rss:business_standard": {
-     "last_success": "2026-12-25T01:56:19+05:30",
+     "last_success": "2026-12-26T01:53:11+05:30",
      "error": null
     }
    }
@@ -103927,7 +103927,14 @@
    "events": {
     "today": [],
     "last_10": [],
-    "upcoming": [],
+    "upcoming": [
+     {
+      "type": "order_win",
+      "date": "2026-12-25",
+      "sessions": 1,
+      "subject": "Eternal Limited has informed the exchange regarding the order received from Deputy Commissioner of State Tax, Pune, Maharashtra."
+     }
+    ],
     "analyst_view": [],
     "flags": {}
    },
@@ -195993,7 +196000,14 @@
       "source": "nse_ann"
      }
     ],
-    "upcoming": [],
+    "upcoming": [
+     {
+      "type": "capacity",
+      "date": "2026-12-25",
+      "sessions": 1,
+      "subject": "NTPC Limited has informed the Exchange about declaration of commercial operation of second part capacity of 6.3 MW of Jamjodhpur Wind Energy Project, Jamnagar, Gujarat of NTPC Renewable Energy Limited, a stepdown subsidiary of NTPC Limited."
+     }
+    ],
     "analyst_view": [],
     "flags": {
      "capacity": "minor"
