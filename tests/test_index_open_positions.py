@@ -12,13 +12,14 @@ PAGE = Path(__file__).resolve().parents[1] / 'templates' / 'index_trading.html'
 
 def render(data):
     page = PAGE.read_text(encoding='utf-8')
-    function = page[page.index('  function openPositionsSection()'):page.index('\n  function g1Section()')]
+    function = page[page.index('  const sources = ['):page.index('\n  function g1Section()')]
     script = r'''
 const D = JSON.parse(process.argv[1]);
 const esc = t => String(t ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const num = (v, dp=0) => v == null ? '—' : Number(v).toFixed(dp);
 const day = d => d || '—';
 const hm = d => d || '—';
+const sg = v => v == null ? '—' : String(v);
 ''' + function + '\nprocess.stdout.write(openPositionsSection());'
     return subprocess.check_output([NODE, '-e', script, json.dumps(data)], text=True, encoding='utf-8')
 

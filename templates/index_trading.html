@@ -83,6 +83,10 @@ code { font-family:"JetBrains Mono",monospace; font-size:12px; }
 .sb .pt b { display:block; font-size:12.5px; }
 .chip { display:inline-block; background:var(--bull-soft); color:var(--bull); border-radius:6px; padding:1px 6px; margin:1px 2px 1px 0; font:600 10.5px Inter,sans-serif; }
 .pill.band { background:var(--surface); border:1px solid var(--line-strong); color:var(--ink); }
+.index-controls { display:flex; gap:6px; flex-wrap:wrap; margin:10px 0; }
+.index-controls button, .index-controls select { color:var(--ink); background:var(--surface); border:1px solid var(--line-strong); border-radius:8px; padding:6px 9px; font:inherit; }
+.index-controls button[aria-pressed="true"] { border-color:var(--accent); color:var(--accent); }
+.dayrow td { background:var(--panel); text-align:left; }
 </style>
 </head>
 <body>
@@ -94,7 +98,7 @@ code { font-family:"JetBrains Mono",monospace; font-size:12px; }
   <a class="tlink" href="/s2" id="s2Link">S2 →</a>
   <button class="tbtn" type="button" id="theme" title="Light / dark" aria-label="Switch light or dark theme">◐</button>
 </header>
-<main id="main"></main>
+<main><div id="strategyControls" class="index-controls" role="group" aria-label="Index strategy"></div><div id="main"></div></main>
 <footer class="disclaimer" role="note"><div><b>Read before using.</b> Data collection and research. The G1, XP and Near Tighty pods are <b>paper only</b> (no real order is ever sent), and nothing on this page can place an order. F&amp;O trading carries high risk including potential loss beyond capital invested.</div></footer>
 <script>
 (() => {
@@ -142,36 +146,105 @@ code { font-family:"JetBrains Mono",monospace; font-size:12px; }
       `<tr><td>${esc(t.pod.split(" ")[0])} · ${esc(b.band)}</td><td>${num(b.n)}</td><td>${b.up100 == null ? "—" : pc(b.up100 * 100, 0)}</td><td>${sg(b.mean)}</td><td>${sg(b.median)}</td><td>${sg(b.booked)}</td></tr>`).join("")).join("")}</tbody></table></div>`;
   }
 
-  function openPositionsSection() {
-    let h = `<h2>All open positions <small>index strategies · paper</small></h2>`;
-    if (!D.loaded) return h + `<p class="empty">Loading open positions…</p>`;
-    const sources = [
+  const sources = [
       { key: "g1", name: "G1 / G1-F", index: "NIFTY", side: "PE" },
       { key: "g1c", name: "G1-C", index: "NIFTY", side: "CE" },
       { key: "xp", name: "XP", index: "NIFTY", side: "CE + PE" },
       { key: "nt", name: "Near Tighty · NIFTY", index: "NIFTY", side: "PE" },
       { key: "nts", name: "Near Tighty · SENSEX", index: "SENSEX", side: "PE" },
-    ];
+  ];
+
+  const tabs = [["all", "All strategies"], ["g1f", "G1-F"], ["g1", "G1"], ["g1c", "G1-C"],
+    ["xp", "XP"], ["nt", "Near Tighty NIFTY"], ["nts", "Near Tighty SENSEX"]];
+  let selected = "all", resultFilter = "all", groupBy = "none";
+  function selectedSources() {
+    return sources.filter(s => selected === "all" || s.key === (selected === "g1f" ? "g1" : selected));
+  }
+  function belongs(source, trade) {
+    return selected !== "g1f" || (source.key === "g1" && !trade.g1f_skip);
+  }
+  function updateTabs() {
+    $("#strategyControls").innerHTML = tabs.map(([key, label]) =>
+      `<button type="button" data-strategy="${key}" aria-pressed="${key === selected}">${label}</button>`).join("");
+  }
+  function openPositionsSection() {
+    let h = `<h2>All open positions <small>index strategies · paper</small></h2>`;
+    if (!D.loaded) return h + `<p class="empty">Loading open positions…</p>`;
     const unavailable = [], rows = [];
     const money = value => value == null ? "—" : `₹${num(value, 2)}`;
-    for (const source of sources) {
+    for (const source of selectedSources()) {
       const data = D[source.key];
       if (!data || data.error) { unavailable.push(source.name); continue; }
       const o = data.open;
-      if (!o) continue;
-      let name = source.name, paid = o.paid;
+      if (!o || !belongs(source, o)) continue;
+      let name = source.key === "g1" && selected === "g1f" ? "G1-F" : source.name, paid = o.paid;
       if (source.key === "g1" && o.g1f_skip) name = "G1 · G1-F skipped";
       if (source.key === "xp") {
         paid = o.paid_sum;
         if (o.target) name = "XP · shadow hold";
       }
       const pnl = o.unrealised_rs;
-      rows.push(`<tr><td><b>${esc(name)}</b></td><td>${esc(source.index)} ${day(o.expiry)} ${num(o.strike)} ${esc(source.side)} × ${num(o.qty)}</td><td>${hm(o.bought_at)}</td><td>${money(paid)}</td><td>${money(o.mark)}</td><td>${money(o.max_bid)}</td><td class="${pnl == null ? "flat" : pnl < 0 ? "down" : "up"}">${money(pnl)}</td></tr>`);
+      const peak = paid > 0 && o.max_bid != null ? (o.max_bid / paid - 1) * 100 : null;
+      const value = o.mark == null || o.qty == null ? null : o.mark * o.qty;
+      const exit = source.key === "xp" ? (o.target ? "15:15 shadow exit" : "+20% target or 15:15") :
+        `Stop ${money(paid == null ? null : paid / 2)} · next ${source.key.startsWith("nt") ? "open" : "close"}`;
+      rows.push(`<tr><td><b>${esc(name)}</b></td><td>${esc(source.index)} ${day(o.expiry)} ${num(o.strike)} ${esc(source.side)} × ${num(o.qty)}</td><td>${hm(o.bought_at)}</td><td>${money(paid)}</td><td>${money(o.mark)}</td><td>${money(o.max_bid)} <small>${sg(peak)}</small></td><td>${money(value)}</td><td class="${pnl == null ? "flat" : pnl < 0 ? "down" : "up"}">${money(pnl)}</td><td>${exit}</td></tr>`);
     }
-    if (rows.length) h += `<div class="tw"><table><thead><tr><th>Strategy</th><th>Position</th><th>Bought</th><th>Paid</th><th>Bid now</th><th>Best bid</th><th>Unrealised</th></tr></thead><tbody>${rows.join("")}</tbody></table></div>`;
-    else h += `<p class="empty">${unavailable.length ? "No open positions reported by the available strategies." : "No open index positions."}</p>`;
+    if (rows.length) h += `<div class="tw"><table><thead><tr><th>Strategy</th><th>Position</th><th>Bought</th><th>Paid</th><th>Bid now</th><th>Best bid / Max up</th><th>Value at bid</th><th>If sold now</th><th>Exit rule</th></tr></thead><tbody>${rows.join("")}</tbody></table></div>`;
+    else h += `<p class="empty">${unavailable.length ? "No open positions reported by the available strategies." : selected === "all" ? "No open index positions." : "No open positions for this strategy."}</p>`;
     if (unavailable.length) h += `<p class="note">Position data unavailable: ${unavailable.map(esc).join(", ")}.</p>`;
     return h;
+  }
+
+  function closedDashboard() {
+    if (!D.loaded) return "";
+    const trades = selectedSources().flatMap(source => {
+      const data = D[source.key];
+      if (!data || data.error) return [];
+      return (data.trades || []).filter(t => belongs(source, t) && (source.key !== "xp" || t.primary))
+        .map(t => {
+          const close = t.primary || t;
+          const xp = source.key === "xp";
+          return { name: source.key === "g1" ? (t.g1f_skip ? "G1" : selected === "g1f" ? "G1-F" : source.name) : source.name,
+            contract: `${source.index} ${day(t.expiry)} ${num(t.strike)} ${source.side}`,
+            bought: t.bought_at || t.day, sold: xp ? close.at : t.sold_at, reason: xp ? close.exit : t.reason,
+            peak: t.max_up_pct, paid: xp ? t.paid_sum : t.paid, exit: xp ? close.sold_sum : t.sold,
+            net: close.net_rs, pct: close.net_pct };
+        });
+    });
+    const peaks = trades.map(t => t.peak).filter(Number.isFinite).sort((a, b) => a - b);
+    const booked = trades.filter(t => Number.isFinite(t.net));
+    const wins = booked.filter(t => t.net > 0).length;
+    const net = rows => {
+      const known = rows.filter(t => Number.isFinite(t.net));
+      return known.length ? known.reduce((sum, t) => sum + t.net, 0) : null;
+    };
+    const rs = v => v == null ? "—" : `₹${num(v, 2)}`;
+    const tile = (label, value) => `<div><small>${label}</small><b>${value}</b></div>`;
+    const avg = peaks.length ? peaks.reduce((sum, value) => sum + value, 0) / peaks.length : null;
+    const median = peaks.length ? (peaks[(peaks.length - 1) >> 1] + peaks[peaks.length >> 1]) / 2 : null;
+    const summary = `<h2>Performance <small>closed paper trades · ${peaks.length} with a recorded peak</small></h2><div class="kv">${[50, 100, 200].map(level =>
+      tile(`Reached +${level}%`, peaks.length ? pc(100 * peaks.filter(value => value >= level).length / peaks.length) : "—")).join("")}${tile("Average max up", sg(avg))}
+      ${tile("Median max up", sg(median))}${tile("Booked net", rs(net(booked)))}${tile("Win rate", booked.length ? pc(100 * wins / booked.length) : "—")}</div>`;
+    const dateKey = t => String(groupBy === "sold" ? t.sold || "" : t.bought || "").slice(0, 10);
+    const rows = trades.filter(t => resultFilter === "all" || (Number.isFinite(t.net) && (resultFilter === "win" ? t.net > 0 : t.net < 0)))
+      .sort((a, b) => dateKey(b).localeCompare(dateKey(a)) || String(b.bought || "").localeCompare(String(a.bought || "")));
+    const groups = new Map();
+    for (const row of rows) {
+      const key = groupBy === "none" ? "" : dateKey(row) || "unknown";
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key).push(row);
+    }
+    const controls = [["result", resultFilter, [["all","All results"],["win","Won"],["loss","Lost"]]],
+      ["group", groupBy, [["none","No grouping"],["bought","By buy day"],["sold","By sell day"]]]]
+      .map(([id, current, choices]) => `<select data-history="${id}" aria-label="${id === "result" ? "Trade result" : "Group trades"}">${choices.map(([value, label]) =>
+        `<option value="${value}"${value === current ? " selected" : ""}>${label}</option>`).join("")}</select>`).join("");
+    const items = Array.from(groups, ([key, group]) => (key ? `<tr class="dayrow"><td colspan="9"><b>${key === "unknown" ? "Date unavailable" : day(key)}</b> · ${group.length} trades · ${rs(net(group))}</td></tr>` : "") +
+      group.map(t => `<tr><td><b>${esc(t.name)}</b></td><td>${t.contract}</td><td>${hm(t.bought)}</td><td>${rs(t.paid)}</td><td>${rs(t.exit)}</td><td>${hm(t.sold)} <small>${esc(t.reason)}</small></td>
+      <td>${sg(t.peak)}</td><td class="${t.net == null ? "flat" : t.net < 0 ? "down" : "up"}">${rs(t.net)}</td><td>${sg(t.pct)}</td></tr>`).join("")).join("");
+    return summary + `<h2>Closed trades <small>${rows.length} of ${trades.length}</small></h2><div class="index-controls">${controls}</div>` +
+      (rows.length ? `<div class="tw"><table><thead><tr><th>Strategy</th><th>Contract</th><th>Bought</th><th>Paid</th><th>Sold</th><th>Exit</th><th>Max up</th><th>Net ₹</th><th>Net %</th></tr></thead><tbody>${items}</tbody></table></div>` :
+        `<p class="empty">${trades.length ? "No trades match this filter." : "No closed trades reported."}</p>`);
   }
 
   function g1Section() {
@@ -182,13 +255,13 @@ code { font-family:"JetBrains Mono",monospace; font-size:12px; }
     h += `<p class="note">Opening range 09:15-09:29 · first close outside it from 09:30 to 13:00 · only a close below the low trades · ATM put of the nearest weekly, 1 lot (${num(g.lot)}), bought at the ask the minute after · sold at the bid at 50 % of the price paid, else at the next session's close (15:29). <b>G1-F</b> counts the same trade only when the day-1 gap is under +0.3 %, the range is not 0.5-0.8 % wide and VIX is under 17.</p>`;
     const td = g.today;
     h += `<div class="kv"><div><small>Today</small><b>${esc(td ? td.status : "no session yet")}</b></div>${td && td.hi ? `<div><small>Opening range</small><b>${num(td.lo, 2)} – ${num(td.hi, 2)}</b></div>` : ""}${td && td.signal ? `<div><small>Signal</small><b>${esc(td.signal)} · gap ${td.gap_pct == null ? "—" : num(td.gap_pct, 2) + " %"} · width ${num(td.width_pct, 2)} % · VIX ${td.vix == null ? "—" : num(td.vix, 2)}</b></div>` : ""}</div>`;
-    const o = g.open;
+    const o = g.open && belongs({key: "g1"}, g.open) ? g.open : null;
     const sbSrc = td && td.score != null ? td : (o && o.score != null ? o : null);
     h += scoreBoard(sbSrc, g.score_meta, sbSrc ? `signal ${sbSrc.signal || ""}${sbSrc.day ? " on " + day(sbSrc.day) : ""}` : "");
     h += `<h2>Open position</h2>` + (o ? `<div class="tw"><table><thead><tr><th>Bought</th><th>Contract</th><th>Paid (ask)</th><th>Bid now</th><th>Best bid</th><th>Unrealised</th><th>Stop at</th><th>G1-F</th></tr></thead><tbody>
       <tr><td>${hm(o.bought_at)}</td><td><b>NIFTY ${day(o.expiry)} ${num(o.strike)} PE</b> × ${num(o.qty)}</td><td>₹${num(o.paid, 2)}</td><td>₹${num(o.mark, 2)}</td><td>₹${num(o.max_bid, 2)}</td><td class="${o.unrealised_rs < 0 ? "down" : "up"}">₹${num(o.unrealised_rs)}</td><td>₹${num(o.paid * 0.5, 2)}</td><td>${o.g1f_skip ? `<small>skips: ${esc(o.g1f_skip)}</small>` : "counts"}</td></tr></tbody></table></div>`
       : `<p class="empty">None.</p>`);
-    const tr = g.trades || [];
+    const tr = (g.trades || []).filter(t => belongs({key: "g1"}, t));
     h += `<h2>Trades <small>${tr.length} closed</small></h2>` + (tr.length ? `<div class="tw"><table><thead><tr><th>Day</th><th>Contract</th><th>Paid</th><th>Sold</th><th>Exit</th><th>Net ₹</th><th>Net %</th><th>Max up</th><th>Score</th><th>Strong points</th><th>G1-F</th></tr></thead><tbody>${tr.map(t =>
       `<tr><td>${day(t.day)} ${esc(t.signal)}</td><td>${day(t.expiry)} ${num(t.strike)} PE</td><td>₹${num(t.paid, 2)}</td><td>₹${num(t.sold, 2)}</td><td>${hm(t.sold_at)} <small>${esc(t.reason)}</small></td><td class="${t.net_rs < 0 ? "down" : "up"}">₹${num(t.net_rs)}</td><td>${sg(t.net_pct)}</td><td>${sg(t.max_up_pct)}</td><td>${t.score == null ? "—" : `<b>${num(t.score)}/7</b> <small>${esc(t.score_band)}</small>`}</td><td style="text-align:left;white-space:normal;min-width:150px">${chips(t, g.score_meta)}</td><td>${t.g1f_skip ? `<small>skips</small>` : "counts"}</td></tr>`).join("")}</tbody></table></div>`
       : `<p class="empty">No closed trade yet. The first possible entry is the first session the server runs this code.</p>`);
@@ -260,11 +333,17 @@ code { font-family:"JetBrains Mono",monospace; font-size:12px; }
       <p class="lead">Minute and daily data for NIFTY, SENSEX and BANKNIFTY options, index spot and India VIX, and the index pods' paper trades. Main: <b>G1-F</b>, the NIFTY downside opening-range put held overnight with three skip filters (G1 is the same trade without them, kept as the baseline). Also: <b>XP</b>, a forward log of the NIFTY expiry-day straddle, and <b>Near Tighty</b> (NIFTY and SENSEX), the same downside put traded only 1-3 sessions before expiry.</p>
       <div class="banner"><b>Paper only.</b> G1 and Near Tighty trade on the live bid / ask, each in its own paper ledger; no real order is sent, and the S1 account is separate. Large data files live on the repository's <code>index-data</code> branch.</div>`;
     h += openPositionsSection();
-    h += g1Section();
-    h += g1cSection();
-    h += xpSection();
-    h += ntSection(D.nt, "NIFTY");
-    h += ntSection(D.nts, "SENSEX");
+    if (selected === "all" && D.loaded) {
+      h += `<h2>Today</h2><div class="kv">${sources.map(source => {
+        const data = D[source.key];
+        const status = !data || data.error ? "Unavailable" : data.today?.status || "No session reported";
+        return `<div><small>${source.name}</small><b>${esc(status)}</b></div>`;
+      }).join("")}</div>`;
+    }
+    h += closedDashboard();
+    const details = { g1: g1Section, g1f: g1Section, g1c: g1cSection, xp: xpSection,
+      nt: () => ntSection(D.nt, "NIFTY"), nts: () => ntSection(D.nts, "SENSEX") };
+    if (selected !== "all") h += details[selected]();
     if (!D.loaded) { $("#main").innerHTML = h + `<p class="empty">Loading…</p>`; return; }
     const tk = [...(((D.g1 || {}).tracks) || []), ...(((D.xp || {}).tracks) || []), ...(((D.g1c || {}).tracks) || []), ...(((D.nt || {}).tracks) || []), ...(((D.nts || {}).tracks) || [])];
     h += `<h2>Pods <small>index strategies, paper results</small></h2>
@@ -282,8 +361,27 @@ code { font-family:"JetBrains Mono",monospace; font-size:12px; }
           `<tr><td><b>${esc(k)}</b></td><td>${num(v.spot, 2)}</td><td>${num(v.contracts)}</td><td>${num(v.rows)}</td><td>${(v.expiries || []).map(day).join(", ") || "—"}</td></tr>`).join("")}</tbody></table></div>
         ${(rec.failures || []).length ? `<details><summary>Failures (${rec.failures.length})</summary><p class="note">${rec.failures.slice(0, 20).map(esc).join("<br>")}</p></details>` : ""}`;
     }
+    const historyControl = document.activeElement?.dataset.history;
     $("#main").innerHTML = h;
+    if (historyControl) $("#main").querySelector(`[data-history="${historyControl}"]`)?.focus({preventScroll: true});
   }
+  $("#strategyControls").addEventListener("click", event => {
+    const button = event.target.closest("[data-strategy]");
+    if (!button) return;
+    selected = button.dataset.strategy;
+    updateTabs();
+    $("#strategyControls").querySelector('[aria-pressed="true"]').focus();
+    render();
+  });
+  $("#main").addEventListener("change", event => {
+    const { history } = event.target.dataset;
+    if (history === "result") resultFilter = event.target.value;
+    else if (history === "group") groupBy = event.target.value;
+    else return;
+    render();
+    $("#main").querySelector(`[data-history="${history}"]`).focus();
+  });
+  updateTabs();
   render();
   const load = () => Promise.all([get("/api/index/status"), get("/api/index/g1"), get("/api/index/xp"), get("/api/index/nt"), get("/api/index/nt_sensex"), get("/api/index/g1c")])
     .then(([s, g, x, n, ns, gc]) => { D = { loaded: true, status: s, g1: g, xp: x, nt: n, nts: ns, g1c: gc }; render(); });
