@@ -60,6 +60,10 @@ def _fetch(provider, key):
     result = {"status": "Candles unavailable"}
     try:
         result = estimate(provider, *key)
+        if "pct" in result:
+            # The dashboard can first request a signal after exit, even for a replay
+            # of a previously cached estimate following a process restart.
+            result = {**result, "computed_at": datetime.now(IST).isoformat()}
     except Exception:
         logging.getLogger(__name__).warning("G1-F forecast unavailable for %s", key[0])
     finally:

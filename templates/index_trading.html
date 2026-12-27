@@ -167,11 +167,31 @@ code { font-family:"JetBrains Mono",monospace; font-size:12px; }
     $("#strategyControls").innerHTML = tabs.map(([key, label]) =>
       `<button type="button" data-strategy="${key}" aria-pressed="${key === selected}">${label}</button>`).join("");
   }
+  function forecastTiming(t) {
+    const at = Date.parse(t.eh?.computed_at);
+    if (!Number.isFinite(at)) return "Time unknown";
+    if (at >= Date.parse(t.sold_at)) return "Reconstructed";
+    if (at >= Date.parse(t.bought_at)) return "During trade";
+    return t.bought_at ? "Before entry" : "Signal estimate";
+  }
+  function bidPeak(t) {
+    // The paper ledger rounds max_up_pct to one decimal. Test the actual bid before rounding.
+    if (Number.isFinite(t.max_bid) && Number.isFinite(t.paid) && t.paid > 0)
+      return 100 * (t.max_bid - t.paid) / t.paid;
+    return t.max_up_pct;
+  }
+  function bidResult(peak) {
+    if (!Number.isFinite(peak)) return "—";
+    const hit = peak >= 50 - 1e-9;
+    const label = Math.abs(peak - 50) < 0.05 && Math.abs(peak - 50) > 1e-9
+      ? (hit ? "&gt;50%" : "&lt;50%") : sg(peak);
+    return `${label}<br><small>${hit ? "Hit +50%" : "Missed +50%"}</small>`;
+  }
   function signalScore(source, trade) {
     if (source.key !== "g1") return "—";
     const eh = !trade.g1f_skip && trade.eh;
     const forecast = !eh ? "" : Number.isFinite(eh.pct)
-      ? `<b>+50% est. ${pc(eh.pct)}</b><br>` : `<small>${esc(eh.status)}</small><br>`;
+      ? `<b>${pc(eh.pct)}</b> <small>${forecastTiming(trade)}</small><br>` : `<small>${esc(eh.status)}</small><br>`;
     if (trade.score == null) return forecast || "—";
     const missing = trade.score_missing?.length || 0;
     return `${forecast}<b>${num(trade.score)}/7</b> <small>${esc(trade.score_band || "")}${missing ? " · " + missing + " missing" : ""}</small>`;
@@ -199,7 +219,7 @@ code { font-family:"JetBrains Mono",monospace; font-size:12px; }
         `Stop ${money(paid == null ? null : paid / 2)} · next ${source.key.startsWith("nt") ? "open" : "close"}`;
       rows.push(`<tr><td><b>${esc(name)}</b></td><td>${esc(source.index)} ${day(o.expiry)} ${num(o.strike)} ${esc(source.side)} × ${num(o.qty)}</td><td>${hm(o.bought_at)}</td><td>${money(paid)}</td><td>${money(o.mark)}</td><td>${money(o.max_bid)} <small>${sg(peak)}</small></td><td>${money(value)}</td><td class="${pnl == null ? "flat" : pnl < 0 ? "down" : "up"}">${money(pnl)}</td><td>${signalScore(source, o)}</td><td>${exit}</td></tr>`);
     }
-    if (rows.length) h += `<div class="tw"><table><thead><tr><th>Strategy</th><th>Position</th><th>Bought</th><th>Paid</th><th>Bid now</th><th>Best bid / Max up</th><th>Value at bid</th><th>If sold now</th><th>G1-F estimate · G1 score</th><th>Exit rule</th></tr></thead><tbody>${rows.join("")}</tbody></table></div>`;
+    if (rows.length) h += `<div class="tw"><table><thead><tr><th>Strategy</th><th>Position</th><th>Bought</th><th>Paid</th><th>Bid now</th><th>Best bid / Max up</th><th>Value at bid</th><th>If sold now</th><th>G1-F +50% forecast · G1 score</th><th>Exit rule</th></tr></thead><tbody>${rows.join("")}</tbody></table></div>`;
     else h += `<p class="empty">${unavailable.length ? "No open positions reported by the available strategies." : selected === "all" ? "No open index positions." : "No open positions for this strategy."}</p>`;
     if (unavailable.length) h += `<p class="note">Position data unavailable: ${unavailable.map(esc).join(", ")}.</p>`;
     return h;
@@ -217,11 +237,11 @@ code { font-family:"JetBrains Mono",monospace; font-size:12px; }
           return { name: source.key === "g1" ? (t.g1f_skip ? "G1" : selected === "g1f" ? "G1-F" : source.name) : source.name,
             contract: `${source.index} ${day(t.expiry)} ${num(t.strike)} ${source.side}`,
             bought: t.bought_at || t.day, sold: xp ? close.at : t.sold_at, reason: xp ? close.exit : t.reason,
-            score: signalScore(source, t),
+            score: signalScore(source, t), eligible: source.key === "g1" && !t.g1f_skip,
             // XP continues recording bids after its first target hit. Only the exit bid belongs to the primary peak.
             peak: xp && (t.target || close.exit === "+20 % target")
               ? (t.paid_sum > 0 && Number.isFinite(close.sold_sum) ? Math.round((close.sold_sum / t.paid_sum - 1) * 1000) / 10 : null)
-              : t.max_up_pct, paid: xp ? t.paid_sum : t.paid, exit: xp ? close.sold_sum : t.sold,
+              : source.key === "g1" ? bidPeak(t) : t.max_up_pct, paid: xp ? t.paid_sum : t.paid, exit: xp ? close.sold_sum : t.sold,
             net: close.net_rs, pct: close.net_pct };
         });
     });
@@ -249,7 +269,7 @@ code { font-family:"JetBrains Mono",monospace; font-size:12px; }
       <div class="kv">${tile("Closed", trades.length)}${tile("Win rate", booked.length ? pc(100 * wins / booked.length) : "—")}
       ${tile("Average net", sg(meanNet))}${tile("Booked net", rs(net(booked)))}${tile("Open", open.length)}${tile("Open MTM", rs(mtm))}</div>
       <h2>Performance <small>closed paper trades · ${peaks.length} with a recorded peak</small></h2><div class="kv">${[50, 100, 200].map(level =>
-      tile(`Reached +${level}%`, peaks.length ? pc(100 * peaks.filter(value => value >= level).length / peaks.length) : "—")).join("")}${tile("Average max up", sg(avg))}
+      tile(`Reached +${level}%`, peaks.length ? pc(100 * peaks.filter(value => value >= level - 1e-9).length / peaks.length) : "—")).join("")}${tile("Average max up", sg(avg))}
       ${tile("Median max up", sg(median))}</div>`;
     const dateKey = t => String(groupBy === "sold" ? t.sold || "" : t.bought || "").slice(0, 10);
     const rows = trades.filter(t => resultFilter === "all" || (Number.isFinite(t.net) && (resultFilter === "win" ? t.net > 0 : t.net < 0)))
@@ -264,19 +284,30 @@ code { font-family:"JetBrains Mono",monospace; font-size:12px; }
       ["group", groupBy, [["none","No grouping"],["bought","By buy day"],["sold","By sell day"]]]]
       .map(([id, current, choices]) => `<select data-history="${id}" aria-label="${id === "result" ? "Trade result" : "Group trades"}">${choices.map(([value, label]) =>
         `<option value="${value}"${value === current ? " selected" : ""}>${label}</option>`).join("")}</select>`).join("");
+    const comparison = trades.some(t => t.eligible)
+      ? `<p class="note">G1-F estimates use expiry and heavyweight moves through the signal minute. The model was trained on minute closes. Hit or miss uses the highest recorded paper bid, regardless of booked profit. Reconstructed estimates were calculated after exit.</p>` : "";
     const items = Array.from(groups, ([key, group]) => (key ? `<tr class="dayrow"><td colspan="10"><b>${key === "unknown" ? "Date unavailable" : day(key)}</b> · ${group.length} trades · ${rs(net(group))}</td></tr>` : "") +
-      group.map(t => `<tr><td><b>${esc(t.name)}</b></td><td>${t.contract}</td><td>${hm(t.bought)}</td><td>${rs(t.paid)}</td><td>${rs(t.exit)}</td><td>${hm(t.sold)} <small>${esc(t.reason)}</small></td>
-      <td>${t.score}</td><td>${sg(t.peak)}</td><td class="${t.net == null ? "flat" : t.net < 0 ? "down" : "up"}">${rs(t.net)}</td><td>${sg(t.pct)}</td></tr>`).join("")).join("");
-    return summary + `<h2>Closed trades <small>${rows.length} of ${trades.length}</small></h2><div class="index-controls">${controls}</div>` +
-      (rows.length ? `<div class="tw"><table><thead><tr><th>Strategy</th><th>Contract</th><th>Bought</th><th>Paid</th><th>Sold</th><th>Exit</th><th>G1-F estimate · G1 score</th><th>Max up</th><th>Net ₹</th><th>Net %</th></tr></thead><tbody>${items}</tbody></table></div>` :
+      group.map(t => `<tr><td><b>${esc(t.name)}</b></td><td>${t.contract}</td><td>${hm(t.bought)}</td><td>${t.score}</td><td>${t.eligible ? bidResult(t.peak) : sg(t.peak)}</td><td>${rs(t.paid)}</td><td>${rs(t.exit)}</td><td>${hm(t.sold)} <small>${esc(t.reason)}</small></td>
+      <td class="${t.net == null ? "flat" : t.net < 0 ? "down" : "up"}">${rs(t.net)}</td><td>${sg(t.pct)}</td></tr>`).join("")).join("");
+    return summary + `<h2>Closed trades <small>${rows.length} of ${trades.length}</small></h2><div class="index-controls">${controls}</div>${comparison}` +
+      (rows.length ? `<div class="tw"><table><thead><tr><th>Strategy</th><th>Contract</th><th>Bought</th><th>G1-F +50% forecast · G1 score</th><th>Actual max up</th><th>Paid</th><th>Sold</th><th>Exit</th><th>Net ₹</th><th>Net %</th></tr></thead><tbody>${items}</tbody></table></div>` :
         `<p class="empty">${trades.length ? "No trades match this filter." : "No closed trades reported."}</p>`);
   }
 
+  function latestForecast(g) {
+    // Prefer a trade over the matching day summary, which has no entry/exit timestamps.
+    const rows = [g.open, ...(g.trades || [])].filter(r => r && !r.g1f_skip && r.eh);
+    const td = g.today;
+    if (td?.eh && !td.g1f_skip)
+      return rows.find(r => r.day === td.day && r.signal === td.signal) || td;
+    return rows[0];
+  }
   function forecastPanel(row) {
     if (!row || row.g1f_skip || !row.eh) return "";
     const e = row.eh;
     const details = Number.isFinite(e.pct) ? `<div class="kv">
-      <div><small>Estimated chance of +50%</small><b>${pc(e.pct)}</b></div>
+      <div><small>Estimated chance of +50% · ${forecastTiming(row)}</small><b>${pc(e.pct)}</b></div>
+      ${row.sold_at ? `<div><small>Actual max up · paper bid</small><b>${bidResult(bidPeak(row))}</b></div><div><small>Booked return</small><b>${sg(row.net_pct)}</b></div>` : ""}
       <div><small>Calendar days to expiry</small><b>${num(e.days)}</b></div>
       <div><small>Heavyweights down</small><b>${num(e.down)} of ${num(e.n)}</b></div>
       <div><small>Mean move since open</small><b>${pc(e.mean_pct, 3)}</b></div></div>`
@@ -295,15 +326,15 @@ code { font-family:"JetBrains Mono",monospace; font-size:12px; }
     h += `<div class="kv"><div><small>Today</small><b>${esc(td ? td.status : "no session yet")}</b></div>${td && td.hi ? `<div><small>Opening range</small><b>${num(td.lo, 2)} – ${num(td.hi, 2)}</b></div>` : ""}${td && td.signal ? `<div><small>Signal</small><b>${esc(td.signal)} · gap ${td.gap_pct == null ? "—" : num(td.gap_pct, 2) + " %"} · width ${num(td.width_pct, 2)} % · VIX ${td.vix == null ? "—" : num(td.vix, 2)}</b></div>` : ""}</div>`;
     const o = g.open && belongs({key: "g1"}, g.open) ? g.open : null;
     const sbSrc = td && td.score != null && belongs({key: "g1"}, td) ? td : (o && o.score != null ? o : null);
-    const latest = [td, o, ...(g.trades || [])].find(r => r && !r.g1f_skip && r.eh);
+    const latest = latestForecast(g);
     h += forecastPanel(latest);
     h += scoreBoard(sbSrc, g.score_meta, sbSrc ? `signal ${sbSrc.signal || ""}${sbSrc.day ? " on " + day(sbSrc.day) : ""}` : "");
     h += `<h2>Open position</h2>` + (o ? `<div class="tw"><table><thead><tr><th>Bought</th><th>Contract</th><th>Paid (ask)</th><th>Bid now</th><th>Best bid</th><th>Unrealised</th><th>Stop at</th><th>G1-F</th></tr></thead><tbody>
       <tr><td>${hm(o.bought_at)}</td><td><b>NIFTY ${day(o.expiry)} ${num(o.strike)} PE</b> × ${num(o.qty)}</td><td>₹${num(o.paid, 2)}</td><td>₹${num(o.mark, 2)}</td><td>₹${num(o.max_bid, 2)}</td><td class="${o.unrealised_rs < 0 ? "down" : "up"}">₹${num(o.unrealised_rs)}</td><td>₹${num(o.paid * 0.5, 2)}</td><td>${o.g1f_skip ? `<small>skips: ${esc(o.g1f_skip)}</small>` : "counts"}</td></tr></tbody></table></div>`
       : `<p class="empty">None.</p>`);
     const tr = (g.trades || []).filter(t => belongs({key: "g1"}, t));
-    h += `<h2>Trades <small>${tr.length} closed</small></h2>` + (tr.length ? `<div class="tw"><table><thead><tr><th>Day</th><th>Contract</th><th>Paid</th><th>Sold</th><th>Exit</th><th>Net ₹</th><th>Net %</th><th>Max up</th><th>Score</th><th>Strong points</th><th>G1-F</th></tr></thead><tbody>${tr.map(t =>
-      `<tr><td>${day(t.day)} ${esc(t.signal)}</td><td>${day(t.expiry)} ${num(t.strike)} PE</td><td>₹${num(t.paid, 2)}</td><td>₹${num(t.sold, 2)}</td><td>${hm(t.sold_at)} <small>${esc(t.reason)}</small></td><td class="${t.net_rs < 0 ? "down" : "up"}">₹${num(t.net_rs)}</td><td>${sg(t.net_pct)}</td><td>${sg(t.max_up_pct)}</td><td>${signalScore({key: "g1"}, t)}</td><td style="text-align:left;white-space:normal;min-width:150px">${chips(t, g.score_meta)}</td><td>${t.g1f_skip ? `<small>skips</small>` : "counts"}</td></tr>`).join("")}</tbody></table></div>`
+    h += `<h2>Trades <small>${tr.length} closed</small></h2>` + (tr.length ? `<div class="tw"><table><thead><tr><th>Day</th><th>Contract</th><th>Paid</th><th>Sold</th><th>Exit</th><th>Net ₹</th><th>Net %</th><th>G1-F +50% forecast · G1 score</th><th>Actual max up</th><th>Strong points</th><th>G1-F</th></tr></thead><tbody>${tr.map(t =>
+      `<tr><td>${day(t.day)} ${esc(t.signal)}</td><td>${day(t.expiry)} ${num(t.strike)} PE</td><td>₹${num(t.paid, 2)}</td><td>₹${num(t.sold, 2)}</td><td>${hm(t.sold_at)} <small>${esc(t.reason)}</small></td><td class="${t.net_rs < 0 ? "down" : "up"}">₹${num(t.net_rs)}</td><td>${sg(t.net_pct)}</td><td>${signalScore({key: "g1"}, t)}</td><td>${t.g1f_skip ? sg(t.max_up_pct) : bidResult(bidPeak(t))}</td><td style="text-align:left;white-space:normal;min-width:150px">${chips(t, g.score_meta)}</td><td>${t.g1f_skip ? `<small>skips</small>` : "counts"}</td></tr>`).join("")}</tbody></table></div>`
       : `<p class="empty">No closed trade yet. The first possible entry is the first session the server runs this code.</p>`);
     h += bandTable((g.tracks || []).filter(t => t.pod === (selected === "g1f" ? "G1-F (main)" : "G1 (baseline)")));
     return h;
@@ -381,7 +412,7 @@ code { font-family:"JetBrains Mono",monospace; font-size:12px; }
       }).join("")}</div>`;
     }
     if (selected === "all" && D.g1) {
-      h += forecastPanel([D.g1.today, D.g1.open].find(r => r && !r.g1f_skip && r.eh));
+      h += forecastPanel(latestForecast(D.g1));
     }
     h += closedDashboard();
     const details = { g1: g1Section, g1f: g1Section, g1c: g1cSection, xp: xpSection,

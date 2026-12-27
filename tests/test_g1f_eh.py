@@ -100,4 +100,5 @@ def test_api_skips_filtered_trades_and_caches_candles(monkeypatch):
             break
         eh.time.sleep(.01)
     assert second[1]["eh"]["pct"] == 41.5
+    assert eh.datetime.fromisoformat(second[1]["eh"]["computed_at"]).tzinfo is not None
     assert calls == [("2026-11-02", "09:32", "2026-11-03")]
