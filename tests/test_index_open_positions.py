@@ -79,3 +79,13 @@ def test_primary_scores_exclude_shadow_hold_and_count_g1_once():
     assert '2 of 2' in html and '50.0 %' in html and '+5.0 %' in html
     assert '₹100.00' in html and '₹50.00' in html and '₹550.00' not in html
     assert '+21.0 %' in html and '+150.0 %' not in html
+
+@pytest.mark.skipif(NODE is None, reason='node is not installed')
+def test_g1f_forecast_separate_from_original_points():
+    row = dict(day='2026-11-02', signal='09:32', score=3,
+               eh=dict(pct=42.3, days=1, down=5, n=8, mean_pct=-.15))
+    data = dict(loaded=True, g1=dict(trades=[row]))
+    html = render(data, 'g1Section() + closedDashboard()', 'g1f')
+    assert '42.3 %' in html and '3/7' in html and '5 of 8' in html
+    row['g1f_skip'] = 'VIX'
+    assert '42.3 %' not in render(data, 'g1Section() + closedDashboard()', 'g1')

@@ -83,7 +83,12 @@ def _g1():
 @router.get("/g1")
 def g1():
     """S3 G1 / G1-F live paper ledger (server/g1_live.py): open position, today's status, trades, both tracks."""
-    return _g1() or {"error": "G1 paper is not running on this server (it needs the Upstox stream)"}
+    from server import g1f_eh
+    from server.app import state
+    view = _g1()
+    if not view:
+        return {"error": "G1 paper is not running on this server (it needs the Upstox stream)"}
+    return g1f_eh.enrich(view, state.g1)
 
 
 def _g1c():
