@@ -137,7 +137,7 @@ code { font-family:"JetBrains Mono",monospace; font-size:12px; }
       <div class="stat"><div><small>Percentile vs history</small><b>${r.score_pctile == null ? "—" : num(r.score_pctile, 0)}</b></div><div><small>Running average</small><b>${pc(r.score_avg_pct, 0)}</b></div><div><small>Strong points</small><b>${num(on.size)} of 7</b></div></div>
       <p style="margin:0 0 8px;font-size:12.5px"><b>Strong:</b> ${strong.length ? esc(strong.join(" · ")) : "none"}</p>
       <div class="pts">${(meta || []).map(m => { const v = inp[m.key]; const s = on.has(m.key);
-        return `<div class="pt ${s ? "on" : "off"}"><b>${s ? "✓" : "✗"} ${esc(m.label)}</b>${esc(m.rule)}<br><small>now: ${miss.has(m.key) || v == null ? "no data" : esc((INPUT_FMT[m.key] || String)(v))}</small></div>`; }).join("")}</div></div>`;
+        return `<div class="pt ${s ? "on" : "off"}"><b>${miss.has(m.key) ? "—" : s ? "✓" : "✗"} ${esc(m.label)}</b>${esc(m.rule)}<br><small>now: ${miss.has(m.key) || v == null ? "no data" : esc((INPUT_FMT[m.key] || String)(v))}</small></div>`; }).join("")}</div></div>`;
   }
   function bandTable(tracks) {
     const rows = (tracks || []).filter(t => (t.bands || []).some(b => b.n));
@@ -167,6 +167,11 @@ code { font-family:"JetBrains Mono",monospace; font-size:12px; }
     $("#strategyControls").innerHTML = tabs.map(([key, label]) =>
       `<button type="button" data-strategy="${key}" aria-pressed="${key === selected}">${label}</button>`).join("");
   }
+  function signalScore(source, trade) {
+    if (source.key !== "g1" || trade.score == null) return "—";
+    const missing = trade.score_missing?.length || 0;
+    return `<b>${num(trade.score)}/7</b> <small>${esc(trade.score_band || "")}${missing ? " · " + missing + " missing" : ""}</small>`;
+  }
   function openPositionsSection() {
     let h = `<h2>All open positions <small>index strategies · paper</small></h2>`;
     if (!D.loaded) return h + `<p class="empty">Loading open positions…</p>`;
@@ -188,9 +193,9 @@ code { font-family:"JetBrains Mono",monospace; font-size:12px; }
       const value = o.mark == null || o.qty == null ? null : o.mark * o.qty;
       const exit = source.key === "xp" ? (o.target ? "15:15 shadow exit" : "+20% target or 15:15") :
         `Stop ${money(paid == null ? null : paid / 2)} · next ${source.key.startsWith("nt") ? "open" : "close"}`;
-      rows.push(`<tr><td><b>${esc(name)}</b></td><td>${esc(source.index)} ${day(o.expiry)} ${num(o.strike)} ${esc(source.side)} × ${num(o.qty)}</td><td>${hm(o.bought_at)}</td><td>${money(paid)}</td><td>${money(o.mark)}</td><td>${money(o.max_bid)} <small>${sg(peak)}</small></td><td>${money(value)}</td><td class="${pnl == null ? "flat" : pnl < 0 ? "down" : "up"}">${money(pnl)}</td><td>${exit}</td></tr>`);
+      rows.push(`<tr><td><b>${esc(name)}</b></td><td>${esc(source.index)} ${day(o.expiry)} ${num(o.strike)} ${esc(source.side)} × ${num(o.qty)}</td><td>${hm(o.bought_at)}</td><td>${money(paid)}</td><td>${money(o.mark)}</td><td>${money(o.max_bid)} <small>${sg(peak)}</small></td><td>${money(value)}</td><td class="${pnl == null ? "flat" : pnl < 0 ? "down" : "up"}">${money(pnl)}</td><td>${signalScore(source, o)}</td><td>${exit}</td></tr>`);
     }
-    if (rows.length) h += `<div class="tw"><table><thead><tr><th>Strategy</th><th>Position</th><th>Bought</th><th>Paid</th><th>Bid now</th><th>Best bid / Max up</th><th>Value at bid</th><th>If sold now</th><th>Exit rule</th></tr></thead><tbody>${rows.join("")}</tbody></table></div>`;
+    if (rows.length) h += `<div class="tw"><table><thead><tr><th>Strategy</th><th>Position</th><th>Bought</th><th>Paid</th><th>Bid now</th><th>Best bid / Max up</th><th>Value at bid</th><th>If sold now</th><th>Signal score</th><th>Exit rule</th></tr></thead><tbody>${rows.join("")}</tbody></table></div>`;
     else h += `<p class="empty">${unavailable.length ? "No open positions reported by the available strategies." : selected === "all" ? "No open index positions." : "No open positions for this strategy."}</p>`;
     if (unavailable.length) h += `<p class="note">Position data unavailable: ${unavailable.map(esc).join(", ")}.</p>`;
     return h;
@@ -208,7 +213,11 @@ code { font-family:"JetBrains Mono",monospace; font-size:12px; }
           return { name: source.key === "g1" ? (t.g1f_skip ? "G1" : selected === "g1f" ? "G1-F" : source.name) : source.name,
             contract: `${source.index} ${day(t.expiry)} ${num(t.strike)} ${source.side}`,
             bought: t.bought_at || t.day, sold: xp ? close.at : t.sold_at, reason: xp ? close.exit : t.reason,
-            peak: t.max_up_pct, paid: xp ? t.paid_sum : t.paid, exit: xp ? close.sold_sum : t.sold,
+            score: signalScore(source, t),
+            // XP continues recording bids after its first target hit. Only the exit bid belongs to the primary peak.
+            peak: xp && (t.target || close.exit === "+20 % target")
+              ? (t.paid_sum > 0 && Number.isFinite(close.sold_sum) ? Math.round((close.sold_sum / t.paid_sum - 1) * 1000) / 10 : null)
+              : t.max_up_pct, paid: xp ? t.paid_sum : t.paid, exit: xp ? close.sold_sum : t.sold,
             net: close.net_rs, pct: close.net_pct };
         });
     });
@@ -223,9 +232,21 @@ code { font-family:"JetBrains Mono",monospace; font-size:12px; }
     const tile = (label, value) => `<div><small>${label}</small><b>${value}</b></div>`;
     const avg = peaks.length ? peaks.reduce((sum, value) => sum + value, 0) / peaks.length : null;
     const median = peaks.length ? (peaks[(peaks.length - 1) >> 1] + peaks[peaks.length >> 1]) / 2 : null;
-    const summary = `<h2>Performance <small>closed paper trades · ${peaks.length} with a recorded peak</small></h2><div class="kv">${[50, 100, 200].map(level =>
+    const open = selectedSources().flatMap(source => {
+      const data = D[source.key], o = data?.open;
+      return !data?.error && o && belongs(source, o) && !(source.key === "xp" && o.target) ? [o] : [];
+    });
+    const partial = selectedSources().some(s => !D[s.key] || D[s.key].error);
+    const mtm = open.length && open.every(o => Number.isFinite(o.unrealised_rs))
+      ? open.reduce((total, o) => total + o.unrealised_rs, 0) : null;
+    const returns = booked.map(t => t.pct).filter(Number.isFinite);
+    const meanNet = returns.length ? returns.reduce((a,b) => a + b, 0) / returns.length : null;
+    const summary = `<h2>Scoreboard <small>${partial ? "Partial data · " : ""}${selected === "all" || selected === "xp" ? "XP results post after the shadow hold ends" : "Paper trades"}${selected === "all" ? " · G1 trades counted once" : ""}</small></h2>
+      <div class="kv">${tile("Closed", trades.length)}${tile("Win rate", booked.length ? pc(100 * wins / booked.length) : "—")}
+      ${tile("Average net", sg(meanNet))}${tile("Booked net", rs(net(booked)))}${tile("Open", open.length)}${tile("Open MTM", rs(mtm))}</div>
+      <h2>Performance <small>closed paper trades · ${peaks.length} with a recorded peak</small></h2><div class="kv">${[50, 100, 200].map(level =>
       tile(`Reached +${level}%`, peaks.length ? pc(100 * peaks.filter(value => value >= level).length / peaks.length) : "—")).join("")}${tile("Average max up", sg(avg))}
-      ${tile("Median max up", sg(median))}${tile("Booked net", rs(net(booked)))}${tile("Win rate", booked.length ? pc(100 * wins / booked.length) : "—")}</div>`;
+      ${tile("Median max up", sg(median))}</div>`;
     const dateKey = t => String(groupBy === "sold" ? t.sold || "" : t.bought || "").slice(0, 10);
     const rows = trades.filter(t => resultFilter === "all" || (Number.isFinite(t.net) && (resultFilter === "win" ? t.net > 0 : t.net < 0)))
       .sort((a, b) => dateKey(b).localeCompare(dateKey(a)) || String(b.bought || "").localeCompare(String(a.bought || "")));
@@ -239,11 +260,11 @@ code { font-family:"JetBrains Mono",monospace; font-size:12px; }
       ["group", groupBy, [["none","No grouping"],["bought","By buy day"],["sold","By sell day"]]]]
       .map(([id, current, choices]) => `<select data-history="${id}" aria-label="${id === "result" ? "Trade result" : "Group trades"}">${choices.map(([value, label]) =>
         `<option value="${value}"${value === current ? " selected" : ""}>${label}</option>`).join("")}</select>`).join("");
-    const items = Array.from(groups, ([key, group]) => (key ? `<tr class="dayrow"><td colspan="9"><b>${key === "unknown" ? "Date unavailable" : day(key)}</b> · ${group.length} trades · ${rs(net(group))}</td></tr>` : "") +
+    const items = Array.from(groups, ([key, group]) => (key ? `<tr class="dayrow"><td colspan="10"><b>${key === "unknown" ? "Date unavailable" : day(key)}</b> · ${group.length} trades · ${rs(net(group))}</td></tr>` : "") +
       group.map(t => `<tr><td><b>${esc(t.name)}</b></td><td>${t.contract}</td><td>${hm(t.bought)}</td><td>${rs(t.paid)}</td><td>${rs(t.exit)}</td><td>${hm(t.sold)} <small>${esc(t.reason)}</small></td>
-      <td>${sg(t.peak)}</td><td class="${t.net == null ? "flat" : t.net < 0 ? "down" : "up"}">${rs(t.net)}</td><td>${sg(t.pct)}</td></tr>`).join("")).join("");
+      <td>${t.score}</td><td>${sg(t.peak)}</td><td class="${t.net == null ? "flat" : t.net < 0 ? "down" : "up"}">${rs(t.net)}</td><td>${sg(t.pct)}</td></tr>`).join("")).join("");
     return summary + `<h2>Closed trades <small>${rows.length} of ${trades.length}</small></h2><div class="index-controls">${controls}</div>` +
-      (rows.length ? `<div class="tw"><table><thead><tr><th>Strategy</th><th>Contract</th><th>Bought</th><th>Paid</th><th>Sold</th><th>Exit</th><th>Max up</th><th>Net ₹</th><th>Net %</th></tr></thead><tbody>${items}</tbody></table></div>` :
+      (rows.length ? `<div class="tw"><table><thead><tr><th>Strategy</th><th>Contract</th><th>Bought</th><th>Paid</th><th>Sold</th><th>Exit</th><th>Signal score</th><th>Max up</th><th>Net ₹</th><th>Net %</th></tr></thead><tbody>${items}</tbody></table></div>` :
         `<p class="empty">${trades.length ? "No trades match this filter." : "No closed trades reported."}</p>`);
   }
 
@@ -256,7 +277,7 @@ code { font-family:"JetBrains Mono",monospace; font-size:12px; }
     const td = g.today;
     h += `<div class="kv"><div><small>Today</small><b>${esc(td ? td.status : "no session yet")}</b></div>${td && td.hi ? `<div><small>Opening range</small><b>${num(td.lo, 2)} – ${num(td.hi, 2)}</b></div>` : ""}${td && td.signal ? `<div><small>Signal</small><b>${esc(td.signal)} · gap ${td.gap_pct == null ? "—" : num(td.gap_pct, 2) + " %"} · width ${num(td.width_pct, 2)} % · VIX ${td.vix == null ? "—" : num(td.vix, 2)}</b></div>` : ""}</div>`;
     const o = g.open && belongs({key: "g1"}, g.open) ? g.open : null;
-    const sbSrc = td && td.score != null ? td : (o && o.score != null ? o : null);
+    const sbSrc = td && td.score != null && belongs({key: "g1"}, td) ? td : (o && o.score != null ? o : null);
     h += scoreBoard(sbSrc, g.score_meta, sbSrc ? `signal ${sbSrc.signal || ""}${sbSrc.day ? " on " + day(sbSrc.day) : ""}` : "");
     h += `<h2>Open position</h2>` + (o ? `<div class="tw"><table><thead><tr><th>Bought</th><th>Contract</th><th>Paid (ask)</th><th>Bid now</th><th>Best bid</th><th>Unrealised</th><th>Stop at</th><th>G1-F</th></tr></thead><tbody>
       <tr><td>${hm(o.bought_at)}</td><td><b>NIFTY ${day(o.expiry)} ${num(o.strike)} PE</b> × ${num(o.qty)}</td><td>₹${num(o.paid, 2)}</td><td>₹${num(o.mark, 2)}</td><td>₹${num(o.max_bid, 2)}</td><td class="${o.unrealised_rs < 0 ? "down" : "up"}">₹${num(o.unrealised_rs)}</td><td>₹${num(o.paid * 0.5, 2)}</td><td>${o.g1f_skip ? `<small>skips: ${esc(o.g1f_skip)}</small>` : "counts"}</td></tr></tbody></table></div>`
@@ -265,7 +286,7 @@ code { font-family:"JetBrains Mono",monospace; font-size:12px; }
     h += `<h2>Trades <small>${tr.length} closed</small></h2>` + (tr.length ? `<div class="tw"><table><thead><tr><th>Day</th><th>Contract</th><th>Paid</th><th>Sold</th><th>Exit</th><th>Net ₹</th><th>Net %</th><th>Max up</th><th>Score</th><th>Strong points</th><th>G1-F</th></tr></thead><tbody>${tr.map(t =>
       `<tr><td>${day(t.day)} ${esc(t.signal)}</td><td>${day(t.expiry)} ${num(t.strike)} PE</td><td>₹${num(t.paid, 2)}</td><td>₹${num(t.sold, 2)}</td><td>${hm(t.sold_at)} <small>${esc(t.reason)}</small></td><td class="${t.net_rs < 0 ? "down" : "up"}">₹${num(t.net_rs)}</td><td>${sg(t.net_pct)}</td><td>${sg(t.max_up_pct)}</td><td>${t.score == null ? "—" : `<b>${num(t.score)}/7</b> <small>${esc(t.score_band)}</small>`}</td><td style="text-align:left;white-space:normal;min-width:150px">${chips(t, g.score_meta)}</td><td>${t.g1f_skip ? `<small>skips</small>` : "counts"}</td></tr>`).join("")}</tbody></table></div>`
       : `<p class="empty">No closed trade yet. The first possible entry is the first session the server runs this code.</p>`);
-    h += bandTable(g.tracks);
+    h += bandTable((g.tracks || []).filter(t => t.pod === (selected === "g1f" ? "G1-F (main)" : "G1 (baseline)")));
     return h;
   }
 
@@ -276,12 +297,12 @@ code { font-family:"JetBrains Mono",monospace; font-size:12px; }
     if (!x || x.error) return h + `<p class="empty">${esc((x || {}).error || "Not reporting.")}</p>`;
     h += `<p class="note">NIFTY expiry days only · ATM CE + PE of today's expiry (strike from the first print at 09:15), 1 lot each (${num(x.lot)}), bought at the asks of the 09:16 minute · sold at the bids at +20 % on the pair, else at 15:15 · hold-to-15:15 logged alongside · verdict at 40 expiry days. A log only: no order is sent.</p>`;
     const td = x.today, s = x.summary || {};
-    h += `<div class="kv"><div><small>Today</small><b>${esc(td ? td.status : "no session yet")}</b></div><div><small>Days logged</small><b>${num(s.days)} / ${num(s.gate_at)}</b></div><div><small>+20 % exit avg</small><b>${sg(s.primary_mean_pct)}</b></div><div><small>Hold 15:15 avg</small><b>${sg(s.hold_mean_pct)}</b></div><div><small>Max up mean / median</small><b>${sg(s.max_up_mean)} / ${sg(s.max_up_median)}</b></div><div><small>≥ +100 %</small><b>${pc(s.max_up_100_share == null ? null : s.max_up_100_share * 100, 0)}</b></div></div>`;
+    h += `<div class="kv"><div><small>Today</small><b>${esc(td ? td.status : "no session yet")}</b></div><div><small>Days logged</small><b>${num(s.days)} / ${num(s.gate_at)}</b></div><div><small>+20 % exit avg</small><b>${sg(s.primary_mean_pct)}</b></div><div><small>Hold 15:15 avg</small><b>${sg(s.hold_mean_pct)}</b></div><div><small>Full-session max up mean / median</small><b>${sg(s.max_up_mean)} / ${sg(s.max_up_median)}</b></div><div><small>Full-session ≥ +100 %</small><b>${pc(s.max_up_100_share == null ? null : s.max_up_100_share * 100, 0)}</b></div></div>`;
     const o = x.open;
     if (o) h += `<div class="tw" style="margin-top:8px"><table><thead><tr><th>Bought</th><th>Straddle</th><th>Paid</th><th>Bids now</th><th>Best</th><th>Unrealised</th><th>Target</th></tr></thead><tbody>
       <tr><td>${hm(o.bought_at)}</td><td><b>${day(o.expiry)} ${num(o.strike)}</b> × ${num(o.qty)}</td><td>₹${num(o.paid_sum, 2)}</td><td>₹${num(o.mark, 2)}</td><td>₹${num(o.max_bid, 2)}</td><td class="${o.unrealised_rs < 0 ? "down" : "up"}">₹${num(o.unrealised_rs)}</td><td>${o.target ? "hit " + hm(o.target.at) : "₹" + num(o.paid_sum * 1.2, 2)}</td></tr></tbody></table></div>`;
     const tr = (x.trades || []).filter(t => t.primary);
-    h += tr.length ? `<div class="tw" style="margin-top:8px"><table><thead><tr><th>Expiry</th><th>Paid</th><th>+20 % exit</th><th>Net %</th><th>Hold 15:15</th><th>Max up</th></tr></thead><tbody>${tr.map(t =>
+    h += tr.length ? `<div class="tw" style="margin-top:8px"><table><thead><tr><th>Expiry</th><th>Paid</th><th>+20 % exit</th><th>Net %</th><th>Hold 15:15</th><th>Full-session max up</th></tr></thead><tbody>${tr.map(t =>
       `<tr><td>${day(t.day)} ${num(t.strike)}</td><td>₹${num(t.paid_sum, 2)}</td><td>${hm(t.primary.at)} <small>${t.primary.exit === "15:15" ? "time exit" : esc(t.primary.exit)}</small></td><td>${sg(t.primary.net_pct)}</td><td>${sg(t.hold_1515.net_pct)}</td><td>${sg(t.max_up_pct)}</td></tr>`).join("")}</tbody></table></div>`
       : `<p class="empty">No expiry day logged yet. The first is the next NIFTY expiry.</p>`;
     return h;

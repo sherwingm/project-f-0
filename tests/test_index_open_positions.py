@@ -10,17 +10,16 @@ NODE = shutil.which('node')
 PAGE = Path(__file__).resolve().parents[1] / 'templates' / 'index_trading.html'
 
 
-def render(data):
+def render(data, view='openPositionsSection()', strategy='all'):
     page = PAGE.read_text(encoding='utf-8')
-    function = page[page.index('  const sources = ['):page.index('\n  function g1Section()')]
+    function = page[page.index('  const pc ='):page.index('\n  function xpSection()')]
     script = r'''
 const D = JSON.parse(process.argv[1]);
 const esc = t => String(t ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const num = (v, dp=0) => v == null ? '—' : Number(v).toFixed(dp);
 const day = d => d || '—';
-const hm = d => d || '—';
-const sg = v => v == null ? '—' : String(v);
-''' + function + '\nprocess.stdout.write(openPositionsSection());'
+
+''' + function + '\nselected = ' + json.dumps(strategy) + '; process.stdout.write(' + view + ');'
     return subprocess.check_output([NODE, '-e', script, json.dumps(data)], text=True, encoding='utf-8')
 
 
@@ -55,3 +54,28 @@ def test_g1f_skipped_and_missing_mark_not_displayed_as_zero():
                        nt={'open': None}, nts={'open': None}))
     assert 'G1 · G1-F skipped' in html
     assert '₹—' not in html and html.count('—') >= 3
+
+@pytest.mark.skipif(NODE is None, reason='node is not installed')
+def test_filtered_signal_and_baseline_bands_do_not_leak():
+    skipped = dict(score=6, signal='09:40', g1f_skip='VIX', net_rs=100)
+    tracks = [dict(pod=name, bands=[dict(n=1, band='low')])
+              for name in ('G1-F (main)', 'G1 (baseline)')]
+    data = dict(loaded=True, g1=dict(today=skipped, trades=[skipped, dict(score=0, net_rs=-10)], tracks=tracks))
+    html = render(data, 'g1Section() + closedDashboard()', 'g1f')
+    assert '6/7' not in html and '0/7' in html
+    assert 'G1 (baseline)' not in html and 'G1-F (main)' in html
+    assert '1 of 1' in html and '₹-10.00' in html
+    assert '6/7' in render(data, 'g1Section()', 'g1')
+
+
+@pytest.mark.skipif(NODE is None, reason='node is not installed')
+def test_primary_scores_exclude_shadow_hold_and_count_g1_once():
+    trade = dict(paid_sum=100, target={'at': '10:00'}, max_up_pct=150,
+                 primary=dict(sold_sum=121, net_rs=200, net_pct=20))
+    data = dict(loaded=True, xp={'open': dict(target={'at': '11:00'}, unrealised_rs=500), 'trades': [trade]},
+                g1={'open': dict(unrealised_rs=50), 'trades': [dict(net_rs=-100, net_pct=-10)]},
+                g1c={}, nt={}, nts={})
+    html = render(data, 'closedDashboard()')
+    assert '2 of 2' in html and '50.0 %' in html and '+5.0 %' in html
+    assert '₹100.00' in html and '₹50.00' in html and '₹550.00' not in html
+    assert '+21.0 %' in html and '+150.0 %' not in html
