@@ -280,6 +280,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -7.0
+  },
+  {
+   "at": "11:00:07",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 5.858,
+   "same_best_bid_pct": 60.0,
+   "same_best_ask_pct": 53.3,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -32.5
   }
  ],
  "top_gaps": [
@@ -303,6 +317,13 @@
    "kotak": 56.85,
    "upstox": 50.95,
    "at": "10:20"
+  },
+  {
+   "contract": "TRENT26DEC3200PE",
+   "gap_pct": 5.858,
+   "kotak": 11.95,
+   "upstox": 11.25,
+   "at": "11:00"
   },
   {
    "contract": "NYKAA26DEC380CE",
@@ -415,20 +436,13 @@
    "kotak": 42.85,
    "upstox": 43.7,
    "at": "09:30"
-  },
-  {
-   "contract": "HDFCBANK26DEC850CE",
-   "gap_pct": 1.504,
-   "kotak": 6.65,
-   "upstox": 6.55,
-   "at": "10:00"
   }
  ],
  "day": {
-  "rounds": 20,
-  "contract_quotes": 600,
+  "rounds": 21,
+  "contract_quotes": 630,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 30.5,
+  "same_best_bid_pct": 31.0,
   "same_best_ask_pct": 30.0,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.7,
