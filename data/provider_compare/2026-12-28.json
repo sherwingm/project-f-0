@@ -14,6 +14,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 90.0,
    "upstox_minus_kotak_quote_time_s_median": -5.5
+  },
+  {
+   "at": "09:25:03",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.062,
+   "same_best_bid_pct": 31.0,
+   "same_best_ask_pct": 24.1,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 86.7,
+   "upstox_minus_kotak_quote_time_s_median": -13.5
   }
  ],
  "top_gaps": [
@@ -32,11 +46,25 @@
    "at": "09:20"
   },
   {
+   "contract": "ASTRAL26DECFUT",
+   "gap_pct": 0.062,
+   "kotak": 1127.7,
+   "upstox": 1127.0,
+   "at": "09:25"
+  },
+  {
    "contract": "ADANIPOWER26DECFUT",
    "gap_pct": 0.032,
    "kotak": 188.96,
    "upstox": 189.02,
    "at": "09:20"
+  },
+  {
+   "contract": "AMBUJACEM26DECFUT",
+   "gap_pct": 0.031,
+   "kotak": 323.4,
+   "upstox": 323.3,
+   "at": "09:25"
   },
   {
    "contract": "360ONE26DEC1220CE",
@@ -142,30 +170,16 @@
    "kotak": 1238.6,
    "upstox": 1238.6,
    "at": "09:20"
-  },
-  {
-   "contract": "ADANIENT26DEC2250PE",
-   "gap_pct": 0.0,
-   "kotak": 7.0,
-   "upstox": 7.0,
-   "at": "09:20"
-  },
-  {
-   "contract": "ADANIENT26DECFUT",
-   "gap_pct": 0.0,
-   "kotak": 2262.0,
-   "upstox": 2262.0,
-   "at": "09:20"
   }
  ],
  "day": {
-  "rounds": 1,
-  "contract_quotes": 30,
+  "rounds": 2,
+  "contract_quotes": 60,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 16.7,
-  "same_best_ask_pct": 31.0,
+  "same_best_bid_pct": 23.85,
+  "same_best_ask_pct": 27.55,
   "volume_ratio_median": 1.0,
-  "oi_same_pct": 90.0,
-  "upstox_minus_kotak_quote_time_s_median": -5.5
+  "oi_same_pct": 88.35,
+  "upstox_minus_kotak_quote_time_s_median": -9.5
  }
 }
