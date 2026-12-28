@@ -392,6 +392,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.7,
    "upstox_minus_kotak_quote_time_s_median": -12.0
+  },
+  {
+   "at": "11:40:10",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 7.631,
+   "same_best_bid_pct": 40.0,
+   "same_best_ask_pct": 33.3,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -32.0
   }
  ],
  "top_gaps": [
@@ -415,6 +429,13 @@
    "kotak": 56.85,
    "upstox": 50.95,
    "at": "10:20"
+  },
+  {
+   "contract": "EICHERMOT26DEC8400CE",
+   "gap_pct": 7.631,
+   "kotak": 49.8,
+   "upstox": 46.0,
+   "at": "11:40"
   },
   {
    "contract": "TRENT26DEC3200PE",
@@ -527,20 +548,13 @@
    "kotak": 3.25,
    "upstox": 3.15,
    "at": "10:15"
-  },
-  {
-   "contract": "PRESTIGE26DEC1660CE",
-   "gap_pct": 2.913,
-   "kotak": 10.3,
-   "upstox": 10.0,
-   "at": "10:45"
   }
  ],
  "day": {
-  "rounds": 28,
-  "contract_quotes": 840,
+  "rounds": 29,
+  "contract_quotes": 870,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 35.0,
+  "same_best_bid_pct": 36.7,
   "same_best_ask_pct": 30.0,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.7,
