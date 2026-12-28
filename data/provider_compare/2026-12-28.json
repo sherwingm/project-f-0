@@ -112,6 +112,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -24.0
+  },
+  {
+   "at": "10:00:05",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 3.448,
+   "same_best_bid_pct": 13.3,
+   "same_best_ask_pct": 23.3,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": 0.5
   }
  ],
  "top_gaps": [
@@ -144,6 +158,13 @@
    "at": "09:30"
   },
   {
+   "contract": "HDFCBANK26DEC850PE",
+   "gap_pct": 3.448,
+   "kotak": 2.9,
+   "upstox": 3.0,
+   "at": "10:00"
+  },
+  {
    "contract": "DATAPATTNS26DEC5200PE",
    "gap_pct": 3.422,
    "kotak": 59.9,
@@ -156,6 +177,13 @@
    "kotak": 151.75,
    "upstox": 146.7,
    "at": "09:50"
+  },
+  {
+   "contract": "HINDZINC26DEC530CE",
+   "gap_pct": 2.703,
+   "kotak": 1.85,
+   "upstox": 1.9,
+   "at": "10:00"
   },
   {
    "contract": "COCHINSHIP26DEC1060PE",
@@ -172,11 +200,25 @@
    "at": "09:30"
   },
   {
+   "contract": "HDFCBANK26DEC850CE",
+   "gap_pct": 1.504,
+   "kotak": 6.65,
+   "upstox": 6.55,
+   "at": "10:00"
+  },
+  {
    "contract": "COLPAL26DEC1600PE",
    "gap_pct": 1.376,
    "kotak": 10.9,
    "upstox": 11.05,
    "at": "09:45"
+  },
+  {
+   "contract": "HINDALCO26DEC910CE",
+   "gap_pct": 1.176,
+   "kotak": 4.25,
+   "upstox": 4.3,
+   "at": "10:00"
   },
   {
    "contract": "DATAPATTNS26DEC5200CE",
@@ -200,6 +242,13 @@
    "at": "09:30"
   },
   {
+   "contract": "HDFCBANK26DECFUT",
+   "gap_pct": 0.094,
+   "kotak": 854.45,
+   "upstox": 853.65,
+   "at": "10:00"
+  },
+  {
    "contract": "CHOLAFIN26DECFUT",
    "gap_pct": 0.092,
    "kotak": 1740.9,
@@ -219,51 +268,16 @@
    "kotak": 1127.7,
    "upstox": 1127.0,
    "at": "09:25"
-  },
-  {
-   "contract": "CONCOR26DECFUT",
-   "gap_pct": 0.05,
-   "kotak": 397.3,
-   "upstox": 397.5,
-   "at": "09:45"
-  },
-  {
-   "contract": "DRREDDY26DECFUT",
-   "gap_pct": 0.045,
-   "kotak": 1347.6,
-   "upstox": 1347.0,
-   "at": "09:50"
-  },
-  {
-   "contract": "ADANIPOWER26DECFUT",
-   "gap_pct": 0.032,
-   "kotak": 188.96,
-   "upstox": 189.02,
-   "at": "09:20"
-  },
-  {
-   "contract": "AMBUJACEM26DECFUT",
-   "gap_pct": 0.031,
-   "kotak": 323.4,
-   "upstox": 323.3,
-   "at": "09:25"
-  },
-  {
-   "contract": "DATAPATTNS26DECFUT",
-   "gap_pct": 0.031,
-   "kotak": 5192.5,
-   "upstox": 5194.1,
-   "at": "09:45"
   }
  ],
  "day": {
-  "rounds": 8,
-  "contract_quotes": 240,
+  "rounds": 9,
+  "contract_quotes": 270,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 26.65,
+  "same_best_bid_pct": 23.3,
   "same_best_ask_pct": 23.3,
   "volume_ratio_median": 1.0,
-  "oi_same_pct": 98.35,
-  "upstox_minus_kotak_quote_time_s_median": -9.25
+  "oi_same_pct": 100.0,
+  "upstox_minus_kotak_quote_time_s_median": -9.0
  }
 }
