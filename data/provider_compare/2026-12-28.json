@@ -448,6 +448,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -20.0
+  },
+  {
+   "at": "12:00:10",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 7.143,
+   "same_best_bid_pct": 50.0,
+   "same_best_ask_pct": 56.7,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -41.5
   }
  ],
  "top_gaps": [
@@ -478,6 +492,20 @@
    "kotak": 49.8,
    "upstox": 46.0,
    "at": "11:40"
+  },
+  {
+   "contract": "ITC26DEC295CE",
+   "gap_pct": 7.143,
+   "kotak": 2.1,
+   "upstox": 1.95,
+   "at": "12:00"
+  },
+  {
+   "contract": "ITC26DEC295PE",
+   "gap_pct": 6.061,
+   "kotak": 1.65,
+   "upstox": 1.75,
+   "at": "12:00"
   },
   {
    "contract": "TRENT26DEC3200PE",
@@ -576,30 +604,16 @@
    "kotak": 1.45,
    "upstox": 1.5,
    "at": "10:35"
-  },
-  {
-   "contract": "DATAPATTNS26DEC5200PE",
-   "gap_pct": 3.422,
-   "kotak": 59.9,
-   "upstox": 61.95,
-   "at": "09:45"
-  },
-  {
-   "contract": "DIXON26DEC12250PE",
-   "gap_pct": 3.328,
-   "kotak": 151.75,
-   "upstox": 146.7,
-   "at": "09:50"
   }
  ],
  "day": {
-  "rounds": 32,
-  "contract_quotes": 960,
+  "rounds": 33,
+  "contract_quotes": 990,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 36.7,
-  "same_best_ask_pct": 32.15,
+  "same_best_ask_pct": 33.3,
   "volume_ratio_median": 1.0,
-  "oi_same_pct": 98.35,
-  "upstox_minus_kotak_quote_time_s_median": -13.75
+  "oi_same_pct": 100.0,
+  "upstox_minus_kotak_quote_time_s_median": -14.0
  }
 }
