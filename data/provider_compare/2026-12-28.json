@@ -336,6 +336,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.7,
    "upstox_minus_kotak_quote_time_s_median": -6.0
+  },
+  {
+   "at": "11:20:08",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 4.545,
+   "same_best_bid_pct": 56.7,
+   "same_best_ask_pct": 40.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -12.0
   }
  ],
  "top_gaps": [
@@ -387,6 +401,13 @@
    "kotak": 3.15,
    "upstox": 3.3,
    "at": "10:10"
+  },
+  {
+   "contract": "AUROPHARMA26DEC1920CE",
+   "gap_pct": 4.545,
+   "kotak": 11.0,
+   "upstox": 11.5,
+   "at": "11:20"
   },
   {
    "contract": "PHOENIXLTD26DEC2300CE",
@@ -471,20 +492,13 @@
    "kotak": 1.85,
    "upstox": 1.9,
    "at": "10:00"
-  },
-  {
-   "contract": "COCHINSHIP26DEC1060PE",
-   "gap_pct": 2.083,
-   "kotak": 4.8,
-   "upstox": 4.7,
-   "at": "09:40"
   }
  ],
  "day": {
-  "rounds": 24,
-  "contract_quotes": 720,
+  "rounds": 25,
+  "contract_quotes": 750,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 30.5,
+  "same_best_bid_pct": 31.0,
   "same_best_ask_pct": 30.0,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.7,
