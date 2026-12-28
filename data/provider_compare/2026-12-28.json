@@ -238,6 +238,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.7,
    "upstox_minus_kotak_quote_time_s_median": -33.0
+  },
+  {
+   "at": "10:45:07",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 2.913,
+   "same_best_bid_pct": 50.0,
+   "same_best_ask_pct": 60.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -15.0
   }
  ],
  "top_gaps": [
@@ -347,6 +361,13 @@
    "at": "10:15"
   },
   {
+   "contract": "PRESTIGE26DEC1660CE",
+   "gap_pct": 2.913,
+   "kotak": 10.3,
+   "upstox": 10.0,
+   "at": "10:45"
+  },
+  {
    "contract": "HINDZINC26DEC530CE",
    "gap_pct": 2.703,
    "kotak": 1.85,
@@ -373,21 +394,14 @@
    "kotak": 6.65,
    "upstox": 6.55,
    "at": "10:00"
-  },
-  {
-   "contract": "COLPAL26DEC1600PE",
-   "gap_pct": 1.376,
-   "kotak": 10.9,
-   "upstox": 11.05,
-   "at": "09:45"
   }
  ],
  "day": {
-  "rounds": 17,
-  "contract_quotes": 510,
+  "rounds": 18,
+  "contract_quotes": 540,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 30.0,
-  "same_best_ask_pct": 26.7,
+  "same_best_ask_pct": 28.35,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.7,
   "upstox_minus_kotak_quote_time_s_median": -13.5
