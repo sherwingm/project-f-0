@@ -140,6 +140,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.7,
    "upstox_minus_kotak_quote_time_s_median": -23.5
+  },
+  {
+   "at": "10:10:05",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 4.762,
+   "same_best_bid_pct": 43.3,
+   "same_best_ask_pct": 30.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.7,
+   "upstox_minus_kotak_quote_time_s_median": -23.5
   }
  ],
  "top_gaps": [
@@ -149,6 +163,13 @@
    "kotak": 7.15,
    "upstox": 4.35,
    "at": "09:40"
+  },
+  {
+   "contract": "JSWENERGY26DEC470PE",
+   "gap_pct": 4.762,
+   "kotak": 3.15,
+   "upstox": 3.3,
+   "at": "10:10"
   },
   {
    "contract": "DIXON26DEC12250CE",
@@ -275,23 +296,16 @@
    "kotak": 1053.3,
    "upstox": 1052.5,
    "at": "09:20"
-  },
-  {
-   "contract": "ASTRAL26DECFUT",
-   "gap_pct": 0.062,
-   "kotak": 1127.7,
-   "upstox": 1127.0,
-   "at": "09:25"
   }
  ],
  "day": {
-  "rounds": 10,
-  "contract_quotes": 300,
+  "rounds": 11,
+  "contract_quotes": 330,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 26.65,
+  "same_best_bid_pct": 30.0,
   "same_best_ask_pct": 23.3,
   "volume_ratio_median": 1.0,
-  "oi_same_pct": 98.35,
-  "upstox_minus_kotak_quote_time_s_median": -9.25
+  "oi_same_pct": 96.7,
+  "upstox_minus_kotak_quote_time_s_median": -9.5
  }
 }
