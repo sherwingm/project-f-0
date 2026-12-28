@@ -224,6 +224,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 93.3,
    "upstox_minus_kotak_quote_time_s_median": -30.0
+  },
+  {
+   "at": "10:40:07",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 4.334,
+   "same_best_bid_pct": 20.0,
+   "same_best_ask_pct": 30.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 96.7,
+   "upstox_minus_kotak_quote_time_s_median": -33.0
   }
  ],
  "top_gaps": [
@@ -268,6 +282,13 @@
    "kotak": 3.15,
    "upstox": 3.3,
    "at": "10:10"
+  },
+  {
+   "contract": "PHOENIXLTD26DEC2300CE",
+   "gap_pct": 4.334,
+   "kotak": 16.15,
+   "upstox": 15.45,
+   "at": "10:40"
   },
   {
    "contract": "DIXON26DEC12250CE",
@@ -359,23 +380,16 @@
    "kotak": 10.9,
    "upstox": 11.05,
    "at": "09:45"
-  },
-  {
-   "contract": "LTF26DEC270PE",
-   "gap_pct": 1.316,
-   "kotak": 3.8,
-   "upstox": 3.75,
-   "at": "10:20"
   }
  ],
  "day": {
-  "rounds": 16,
-  "contract_quotes": 480,
+  "rounds": 17,
+  "contract_quotes": 510,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 30.0,
-  "same_best_ask_pct": 25.4,
+  "same_best_ask_pct": 26.7,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 96.7,
-  "upstox_minus_kotak_quote_time_s_median": -11.5
+  "upstox_minus_kotak_quote_time_s_median": -13.5
  }
 }
