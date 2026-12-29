@@ -188,14 +188,19 @@ code { font-family:"JetBrains Mono",monospace; font-size:12px; }
         paid = o.paid_sum;
         if (o.target) name = "XP · shadow hold";
       }
+      const legs = source.key === "xp" && o.paid?.CE != null && o.paid?.PE != null
+        ? `<br><small>CE ${money(o.paid.CE)} + PE ${money(o.paid.PE)}</small>` : "";
+      const entry = `<b>${money(paid)}</b>${legs}`;
+      const premium = paid == null || o.qty == null ? "" : `<br><small>Lot cost ${money(paid * o.qty)} before fees</small>`;
+      const spot = o.spot == null ? "" : `<br><small>Index at entry ${num(o.spot, 2)}</small>`;
       const pnl = o.unrealised_rs;
       const peak = paid > 0 && o.max_bid != null ? (o.max_bid / paid - 1) * 100 : null;
       const value = o.mark == null || o.qty == null ? null : o.mark * o.qty;
       const exit = source.key === "xp" ? (o.target ? "15:15 shadow exit" : "+20% target or 15:15") :
         `Stop ${money(paid == null ? null : paid / 2)} · next ${source.key.startsWith("nt") ? "open" : "close"}`;
-      rows.push(`<tr><td><b>${esc(name)}</b></td><td>${esc(source.index)} ${day(o.expiry)} ${num(o.strike)} ${esc(source.side)} × ${num(o.qty)}</td><td>${hm(o.bought_at)}</td><td>${money(paid)}</td><td>${money(o.mark)}</td><td>${money(o.max_bid)} <small>${sg(peak)}</small></td><td>${money(value)}</td><td class="${pnl == null ? "flat" : pnl < 0 ? "down" : "up"}">${money(pnl)}</td><td>${signalScore(source, o)}</td><td>${exit}</td></tr>`);
+      rows.push(`<tr><td><b>${esc(name)}</b></td><td>${esc(source.index)} ${day(o.expiry)} ${num(o.strike)} ${esc(source.side)} × ${num(o.qty)}${spot}</td><td>${entry}${premium}</td><td>${hm(o.bought_at)}</td><td>${money(o.mark)}</td><td>${money(o.max_bid)} <small>${sg(peak)}</small></td><td>${money(value)}</td><td class="${pnl == null ? "flat" : pnl < 0 ? "down" : "up"}">${money(pnl)}</td><td>${signalScore(source, o)}</td><td>${exit}</td></tr>`);
     }
-    if (rows.length) h += `<div class="tw"><table><thead><tr><th>Strategy</th><th>Position</th><th>Bought</th><th>Paid</th><th>Bid now</th><th>Best bid / Max up</th><th>Value at bid</th><th>If sold now</th><th>G1-F +50% forecast</th><th>Exit rule</th></tr></thead><tbody>${rows.join("")}</tbody></table></div>`;
+    if (rows.length) h += `<div class="tw"><table><thead><tr><th>Strategy</th><th>Position</th><th>Buy price</th><th>Buy time</th><th>Bid now</th><th>Best bid / Max up</th><th>Value at bid</th><th>If sold now</th><th>G1-F +50% forecast</th><th>Exit rule</th></tr></thead><tbody>${rows.join("")}</tbody></table></div>`;
     else h += `<p class="empty">${unavailable.length ? "No open positions reported by the available strategies." : selected === "all" ? "No open index positions." : "No open positions for this strategy."}</p>`;
     if (unavailable.length) h += `<p class="note">Position data unavailable: ${unavailable.map(esc).join(", ")}.</p>`;
     return h;

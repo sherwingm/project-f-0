@@ -120,3 +120,15 @@ def test_unscored_strategy_and_g1f_skip_have_no_forecast_or_result_labels():
     html = render(data, 'closedDashboard()')
     assert '2/7' not in html and '+55.0 %' in html
     assert '59.5 %' not in html and 'Hit +50%' not in html and 'Missed +50%' not in html
+
+
+@pytest.mark.skipif(NODE is None, reason='node is not installed')
+def test_open_buy_prices_include_lot_and_straddle_legs():
+    call = dict(qty=65, paid=199.15, spot=25412.5)
+    xp = dict(qty=65, paid_sum=125.80, paid=dict(CE=32.30, PE=93.50), open_px=25300)
+    html = render(dict(loaded=True, g1c={'open': call}, xp={'open': xp}))
+    assert '<th>Buy price</th><th>Buy time</th>' in html
+    assert '₹199.15' in html and 'Lot cost ₹12944.75 before fees' in html
+    assert '₹125.80' in html and 'CE ₹32.30 + PE ₹93.50' in html
+    assert 'Lot cost ₹8177.00 before fees' in html
+    assert 'Index at entry 25412.50' in html and '25300' not in html
