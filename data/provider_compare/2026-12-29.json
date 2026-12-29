@@ -210,6 +210,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -23.0
+  },
+  {
+   "at": "10:33:12",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.067,
+   "same_best_bid_pct": 50.0,
+   "same_best_ask_pct": 43.3,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -26.0
   }
  ],
  "top_gaps": [
@@ -284,6 +298,13 @@
    "at": "10:03"
   },
   {
+   "contract": "GLENMARK26DECFUT",
+   "gap_pct": 0.067,
+   "kotak": 3300.0,
+   "upstox": 3302.2,
+   "at": "10:33"
+  },
+  {
    "contract": "MANAPPURAM26DECFUT",
    "gap_pct": 0.06,
    "kotak": 248.15,
@@ -345,20 +366,13 @@
    "kotak": 296.3,
    "upstox": 296.25,
    "at": "09:30"
-  },
-  {
-   "contract": "INDUSTOWER26DECFUT",
-   "gap_pct": 0.014,
-   "kotak": 358.85,
-   "upstox": 358.9,
-   "at": "09:30"
   }
  ],
  "day": {
-  "rounds": 15,
-  "contract_quotes": 450,
+  "rounds": 16,
+  "contract_quotes": 480,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 40.0,
+  "same_best_bid_pct": 40.7,
   "same_best_ask_pct": 41.4,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
