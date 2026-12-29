@@ -812,9 +812,30 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -48.5
+  },
+  {
+   "at": "14:08:21",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 26.667,
+   "same_best_bid_pct": 41.7,
+   "same_best_ask_pct": 70.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -62.0
   }
  ],
  "top_gaps": [
+  {
+   "contract": "ETERNAL26DEC410CE",
+   "gap_pct": 26.667,
+   "kotak": 0.75,
+   "upstox": 0.55,
+   "at": "14:08"
+  },
   {
    "contract": "HINDUNILVR26DEC2120PE",
    "gap_pct": 12.5,
@@ -947,23 +968,16 @@
    "kotak": 248.15,
    "upstox": 248.0,
    "at": "09:45"
-  },
-  {
-   "contract": "INOXWIND26DECFUT",
-   "gap_pct": 0.058,
-   "kotak": 51.6,
-   "upstox": 51.57,
-   "at": "09:30"
   }
  ],
  "day": {
-  "rounds": 58,
-  "contract_quotes": 1740,
+  "rounds": 59,
+  "contract_quotes": 1770,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 55.6,
+  "same_best_bid_pct": 55.2,
   "same_best_ask_pct": 53.3,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -34.5
+  "upstox_minus_kotak_quote_time_s_median": -35.0
  }
 }
