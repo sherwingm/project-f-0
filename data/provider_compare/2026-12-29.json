@@ -28,6 +28,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 93.3,
    "upstox_minus_kotak_quote_time_s_median": -12.0
+  },
+  {
+   "at": "09:30:02",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.058,
+   "same_best_bid_pct": 33.3,
+   "same_best_ask_pct": 23.3,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -3.0
   }
  ],
  "top_gaps": [
@@ -67,11 +81,46 @@
    "at": "09:20"
   },
   {
+   "contract": "INOXWIND26DECFUT",
+   "gap_pct": 0.058,
+   "kotak": 51.6,
+   "upstox": 51.57,
+   "at": "09:30"
+  },
+  {
+   "contract": "IOC26DECFUT",
+   "gap_pct": 0.055,
+   "kotak": 146.45,
+   "upstox": 146.53,
+   "at": "09:30"
+  },
+  {
    "contract": "HCLTECH26DECFUT",
    "gap_pct": 0.05,
    "kotak": 1399.8,
    "upstox": 1400.5,
    "at": "09:20"
+  },
+  {
+   "contract": "INFY26DECFUT",
+   "gap_pct": 0.028,
+   "kotak": 1081.5,
+   "upstox": 1081.8,
+   "at": "09:30"
+  },
+  {
+   "contract": "ITC26DECFUT",
+   "gap_pct": 0.017,
+   "kotak": 296.3,
+   "upstox": 296.25,
+   "at": "09:30"
+  },
+  {
+   "contract": "INDUSTOWER26DECFUT",
+   "gap_pct": 0.014,
+   "kotak": 358.85,
+   "upstox": 358.9,
+   "at": "09:30"
   },
   {
    "contract": "HDFCBANK26DECFUT",
@@ -135,51 +184,16 @@
    "kotak": 7.05,
    "upstox": 7.05,
    "at": "09:20"
-  },
-  {
-   "contract": "HAVELLS26DEC1020PE",
-   "gap_pct": 0.0,
-   "kotak": 3.9,
-   "upstox": 3.9,
-   "at": "09:20"
-  },
-  {
-   "contract": "HAVELLS26DECFUT",
-   "gap_pct": 0.0,
-   "kotak": 1023.6,
-   "upstox": 1023.6,
-   "at": "09:20"
-  },
-  {
-   "contract": "HCLTECH26DEC1400CE",
-   "gap_pct": 0.0,
-   "kotak": 8.35,
-   "upstox": 8.35,
-   "at": "09:20"
-  },
-  {
-   "contract": "HCLTECH26DEC1400PE",
-   "gap_pct": 0.0,
-   "kotak": 8.2,
-   "upstox": 8.2,
-   "at": "09:20"
-  },
-  {
-   "contract": "HDFCAMC26DEC2640CE",
-   "gap_pct": 0.0,
-   "kotak": 11.75,
-   "upstox": 11.75,
-   "at": "09:20"
   }
  ],
  "day": {
-  "rounds": 2,
-  "contract_quotes": 60,
+  "rounds": 3,
+  "contract_quotes": 90,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 35.8,
-  "same_best_ask_pct": 25.7,
+  "same_best_bid_pct": 33.3,
+  "same_best_ask_pct": 23.3,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 93.3,
-  "upstox_minus_kotak_quote_time_s_median": -9.5
+  "upstox_minus_kotak_quote_time_s_median": -7.0
  }
 }
