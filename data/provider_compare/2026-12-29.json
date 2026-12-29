@@ -476,6 +476,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 96.7,
    "upstox_minus_kotak_quote_time_s_median": -26.5
+  },
+  {
+   "at": "12:08:16",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 10.0,
+   "same_best_bid_pct": 80.0,
+   "same_best_ask_pct": 76.7,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -35.0
   }
  ],
  "top_gaps": [
@@ -485,6 +499,13 @@
    "kotak": 1.2,
    "upstox": 1.35,
    "at": "09:25"
+  },
+  {
+   "contract": "COFORGE26DEC2220PE",
+   "gap_pct": 10.0,
+   "kotak": 1.0,
+   "upstox": 0.9,
+   "at": "12:08"
   },
   {
    "contract": "HAL26DEC5500PE",
@@ -611,23 +632,16 @@
    "kotak": 1848.0,
    "upstox": 1848.4,
    "at": "09:45"
-  },
-  {
-   "contract": "MOTHERSON26DECFUT",
-   "gap_pct": 0.018,
-   "kotak": 168.98,
-   "upstox": 168.95,
-   "at": "09:45"
   }
  ],
  "day": {
-  "rounds": 34,
-  "contract_quotes": 1020,
+  "rounds": 35,
+  "contract_quotes": 1050,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 49.15,
+  "same_best_bid_pct": 50.0,
   "same_best_ask_pct": 46.7,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -28.25
+  "upstox_minus_kotak_quote_time_s_median": -28.5
  }
 }
