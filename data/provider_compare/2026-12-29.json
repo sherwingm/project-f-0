@@ -350,6 +350,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -30.5
+  },
+  {
+   "at": "11:23:14",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.073,
+   "same_best_bid_pct": 62.1,
+   "same_best_ask_pct": 63.3,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -64.0
   }
  ],
  "top_gaps": [
@@ -424,6 +438,13 @@
    "at": "10:03"
   },
   {
+   "contract": "RBLBANK26DECFUT",
+   "gap_pct": 0.073,
+   "kotak": 413.05,
+   "upstox": 413.35,
+   "at": "11:23"
+  },
+  {
    "contract": "GLENMARK26DECFUT",
    "gap_pct": 0.067,
    "kotak": 3300.0,
@@ -485,23 +506,16 @@
    "kotak": 218.07,
    "upstox": 218.11,
    "at": "10:23"
-  },
-  {
-   "contract": "ITC26DECFUT",
-   "gap_pct": 0.017,
-   "kotak": 296.3,
-   "upstox": 296.25,
-   "at": "09:30"
   }
  ],
  "day": {
-  "rounds": 25,
-  "contract_quotes": 750,
+  "rounds": 26,
+  "contract_quotes": 780,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 43.3,
+  "same_best_bid_pct": 45.0,
   "same_best_ask_pct": 46.7,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -26.0
+  "upstox_minus_kotak_quote_time_s_median": -26.5
  }
 }
