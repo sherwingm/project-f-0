@@ -504,6 +504,20 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -57.0
+  },
+  {
+   "at": "12:18:17",
+   "contracts": 30,
+   "on_both": 30,
+   "missing_kotak": [],
+   "missing_upstox": [],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.124,
+   "same_best_bid_pct": 56.7,
+   "same_best_ask_pct": 55.2,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -68.5
   }
  ],
  "top_gaps": [
@@ -585,6 +599,13 @@
    "at": "10:03"
   },
   {
+   "contract": "EICHERMOT26DECFUT",
+   "gap_pct": 0.124,
+   "kotak": 8439.5,
+   "upstox": 8429.0,
+   "at": "12:18"
+  },
+  {
    "contract": "RBLBANK26DECFUT",
    "gap_pct": 0.073,
    "kotak": 413.05,
@@ -639,23 +660,16 @@
    "kotak": 1081.5,
    "upstox": 1081.8,
    "at": "09:30"
-  },
-  {
-   "contract": "MAZDOCK26DECFUT",
-   "gap_pct": 0.022,
-   "kotak": 1848.0,
-   "upstox": 1848.4,
-   "at": "09:45"
   }
  ],
  "day": {
-  "rounds": 36,
-  "contract_quotes": 1080,
+  "rounds": 37,
+  "contract_quotes": 1110,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 50.0,
   "same_best_ask_pct": 46.7,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -29.5
+  "upstox_minus_kotak_quote_time_s_median": -30.5
  }
 }
