@@ -132,3 +132,17 @@ def test_open_buy_prices_include_lot_and_straddle_legs():
     assert '₹125.80' in html and 'CE ₹32.30 + PE ₹93.50' in html
     assert 'Lot cost ₹8177.00 before fees' in html
     assert 'Index at entry 25412.50' in html and '25300' not in html
+
+
+@pytest.mark.skipif(NODE is None, reason='node is not installed')
+def test_reconstructed_het_only_matches_exact_closed_g1f_trade():
+    trade = dict(day="2026-12-15", signal="09:30", expiry="2026-12-22",
+                 sold_at="2026-12-16T15:29:00+05:30", net_rs=9305.1, net_pct=76.99, max_up_pct=88)
+    data = dict(loaded=True,g1=dict(trades=[trade]))
+    html = render(data, "scoreHistory()", "g1f")
+    assert "56.7 %" in html and "Reconstructed" in html and "88.0 %" in html and "9305.10" in html
+    assert "56.7 %" in render(data, "closedDashboard()", "g1f")
+    for changes in [dict(signal="09:31"), dict(expiry="2026-12-23"), dict(g1f_skip="gap"),
+                    dict(sold_at=None), dict(het=dict(pct=44))]:
+        data["g1"]["trades"] = [{**trade, **changes}]
+        assert "56.7 %" not in render(data, "scoreHistory()", "g1f")

@@ -145,7 +145,31 @@ code { font-family:"JetBrains Mono",monospace; font-size:12px; }
     $("#strategyControls").innerHTML = tabs.map(([key, label]) =>
       `<button type="button" data-strategy="${key}" aria-pressed="${key === selected}">${label}</button>`).join("");
   }
+  // Frozen HET replay from Upstox signal candles. Only fill missing closed paper forecasts.
+  const historicalHET = {
+    "2026-11-18|09:39|2026-11-23": {"model":"HET","pct":60.4,"days":5,"down":3,"n":8,"mean_pct":-0.036,"theta":-16.98,"decay_pct":-10.29,"strike":25250,"call":183,"put":173.9,"computed_at":"2026-12-29T10:34:18.480668+05:30"},
+    "2026-11-27|10:29|2026-12-01": {"model":"HET","pct":50.6,"days":4,"down":6,"n":8,"mean_pct":-0.577,"theta":-19.23,"decay_pct":-12.18,"strike":25800,"call":155.85,"put":168.55,"computed_at":"2026-12-29T10:34:22.101723+05:30"},
+    "2026-12-15|09:30|2026-12-22": {"model":"HET","pct":56.7,"days":7,"down":6,"n":8,"mean_pct":-0.418,"theta":-14.11,"decay_pct":-7.81,"strike":25950,"call":224.7,"put":187.5,"computed_at":"2026-12-29T10:34:25.631217+05:30"},
+    "2026-12-17|09:32|2026-12-22": {"model":"HET","pct":55.4,"days":5,"down":6,"n":8,"mean_pct":-0.418,"theta":-16.22,"decay_pct":-10.37,"strike":25500,"call":176.65,"put":164.7,"computed_at":"2026-12-29T10:34:29.218485+05:30"},
+    "2026-12-24|09:44|2026-12-29": {"model":"HET","pct":54.1,"days":5,"down":8,"n":8,"mean_pct":-0.626,"theta":-11.57,"decay_pct":-11.61,"strike":25400,"call":141.5,"put":104.85,"computed_at":"2026-12-29T10:34:32.795735+05:30"},
+  };
+  function withHistory(t) {
+    if (!t || t.g1f_skip || t.het || !t.sold_at) return t;
+    const replay = historicalHET[[t.day, t.signal, t.expiry].join("|")];
+    return replay ? {...t, het: {...replay, reconstructed: true}} : t;
+  }
+  function scoreHistory() {
+    const rows = (D.g1?.trades || []).filter(t => !t.g1f_skip && t.sold_at).map(withHistory);
+    if (!rows.length) return "";
+    return `<h2>G1-F · Score and outcome <small>${rows.length} closed paper trades</small></h2>
+      <p class="note">HET estimates the chance of a +50% minute close using heavyweight moves, expiry and time decay. Reconstructed scores were calculated after exit. Actual max up uses the best recorded bid.</p>
+      <div class="tw"><table><thead><tr><th>Signal (IST)</th><th>HET score</th><th>Actual max up</th><th>Net ₹</th><th>Net %</th><th>Stocks down</th><th>24h decay estimate</th></tr></thead><tbody>${rows.map(t =>
+        `<tr><td>${day(t.day)} ${esc(t.signal)}</td><td>${signalScore({key:"g1"}, t)}</td><td>${bidResult(bidPeak(t))}</td>
+        <td class="${t.net_rs < 0 ? 'down' : 'up'}">${t.net_rs == null ? "—" : "₹" + num(t.net_rs, 2)}</td><td>${sg(t.net_pct)}</td>
+        <td>${t.het?.n ? num(t.het.down) + " of " + num(t.het.n) : "—"}</td><td>${pc(t.het?.decay_pct, 2)}</td></tr>`).join("")}</tbody></table></div>`;
+  }
   function forecastTiming(t) {
+    if (t.het?.reconstructed) return "Reconstructed";
     const at = Date.parse(t.het?.computed_at);
     if (!Number.isFinite(at)) return "Time unknown";
     if (at >= Date.parse(t.sold_at)) return "Reconstructed";
@@ -167,6 +191,7 @@ code { font-family:"JetBrains Mono",monospace; font-size:12px; }
   }
   function signalScore(source, trade) {
     if (source.key !== "g1") return "—";
+    trade = withHistory(trade);
     const eh = !trade.g1f_skip && trade.het;
     const forecast = !eh ? "" : Number.isFinite(eh.pct)
       ? `<b>${pc(eh.pct)}</b> <small>${forecastTiming(trade)}</small><br>` : `<small>${esc(eh.status)}</small><br>`;
@@ -394,6 +419,7 @@ code { font-family:"JetBrains Mono",monospace; font-size:12px; }
     if (selected === "all" && D.g1) {
       h += forecastPanel(latestForecast(D.g1));
     }
+    if (selected === "g1f") h += scoreHistory();
     h += closedDashboard();
     const details = { g1: g1Section, g1f: g1Section, g1c: g1cSection, xp: xpSection,
       nt: () => ntSection(D.nt, "NIFTY"), nts: () => ntSection(D.nts, "SENSEX") };
