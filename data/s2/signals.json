@@ -1,27 +1,15 @@
 {
  "rule": "short build-up: price -3 % or more, combined futures OI +10 % or more, volume 1.5x its 20-day average (expiry day and the day after skipped); S2 step 2 decides whether a put is traded",
- "session": "2026-12-28",
- "generated": "2026-12-29T05:36+05:30",
- "signals": [
-  {
-   "symbol": "SYRMA",
-   "close": 1623.9,
-   "price_pct": -3.51,
-   "oi_pct": 13.07,
-   "vol_ratio": 2.99,
-   "put": {
-    "expiry": "2027-01-25",
-    "strike": 1400.0,
-    "premium": 18.33,
-    "lot": 325,
-    "lot_cost": 5957,
-    "below_spot_pct": 13.79,
-    "contracts": 445.0
-   }
-  }
- ],
- "note": null,
+ "session": "2026-12-29",
+ "generated": "2026-12-30T03:17+05:30",
+ "signals": [],
+ "note": "expiry or rollover session: the combined OI jumps, so no signals are read today",
  "history": [
+  {
+   "session": "2026-12-29",
+   "symbols": [],
+   "note": "expiry or rollover session: the combined OI jumps, so no signals are read today"
+  },
   {
    "session": "2026-12-28",
    "symbols": [
@@ -149,11 +137,6 @@
   },
   {
    "session": "2026-11-20",
-   "symbols": [],
-   "note": null
-  },
-  {
-   "session": "2026-11-19",
    "symbols": [],
    "note": null
   }
