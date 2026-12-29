@@ -124,28 +124,6 @@ code { font-family:"JetBrains Mono",monospace; font-size:12px; }
   const sg = v => v == null ? "—" : `<span class="${v < 0 ? "down" : "up"}">${v > 0 ? "+" : ""}${num(v, 1)} %</span>`;
   const hm = s => s ? `${day(s.slice(0, 10))} ${s.slice(11, 19)}` : "—";
 
-  const INPUT_FMT = { depth: v => num(v, 3) + " %", time: v => num(v, 0) + " min", width: v => num(v, 2) + " %", gap: v => (v > 0 ? "+" : "") + num(v, 2) + " %",
-    vix: v => num(v, 2), prev5: v => (v > 0 ? "+" : "") + num(v, 2) + " %", ema20: v => (v > 0 ? "+" : "") + num(v, 2) + " %" };
-  const chips = (r, meta) => r && r.score != null ? (r.score_items || []).map(k => `<span class="chip">${esc(((meta || []).find(m => m.key === k) || {}).short || k)}</span>`).join("") || `<small>none</small>` : "—";
-  function scoreBoard(r, meta, title) {
-    if (!r || r.score == null) return "";
-    const on = new Set(r.score_items || []), miss = new Set(r.score_missing || []), inp = r.score_inputs || {};
-    const strong = (meta || []).filter(m => on.has(m.key)).map(m => m.label);
-    return `<h2>Original breakout score <small>${esc(title)} · record only, it changes no rule</small></h2><div class="sb">
-      <div style="display:flex;align-items:baseline;gap:10px;flex-wrap:wrap"><span class="big">${num(r.score)}/7</span><span>${pc(r.score_pct, 0)}</span><span class="pill band">${esc(r.score_band)}</span></div>
-      <div class="bar">${[0, 1, 2, 3, 4, 5, 6].map(i => `<i class="${i < r.score ? "on" : ""}"></i>`).join("")}</div>
-      <div class="stat"><div><small>Percentile vs history</small><b>${r.score_pctile == null ? "—" : num(r.score_pctile, 0)}</b></div><div><small>Running average</small><b>${pc(r.score_avg_pct, 0)}</b></div><div><small>Strong points</small><b>${num(on.size)} of 7</b></div></div>
-      <p style="margin:0 0 8px;font-size:12.5px"><b>Strong:</b> ${strong.length ? esc(strong.join(" · ")) : "none"}</p>
-      <div class="pts">${(meta || []).map(m => { const v = inp[m.key]; const s = on.has(m.key);
-        return `<div class="pt ${s ? "on" : "off"}"><b>${miss.has(m.key) ? "—" : s ? "✓" : "✗"} ${esc(m.label)}</b>${esc(m.rule)}<br><small>at signal: ${miss.has(m.key) || v == null ? "no data" : esc((INPUT_FMT[m.key] || String)(v))}</small></div>`; }).join("")}</div></div>`;
-  }
-  function bandTable(tracks) {
-    const rows = (tracks || []).filter(t => (t.bands || []).some(b => b.n));
-    if (!rows.length) return `<p class="note">Score by band: shown here once closed trades carry a score. Judged at 30 trades, max up first.</p>`;
-    return `<h2>Max up by score band <small>closed trades · max up first, then booked · judged at 30 trades · record only</small></h2><div class="tw"><table><thead><tr><th>Track · band</th><th>Trades</th><th>Max up ≥ +100 %</th><th>Max up avg</th><th>Max up median</th><th>Booked avg</th></tr></thead><tbody>${rows.map(t => t.bands.map(b =>
-      `<tr><td>${esc(t.pod.split(" ")[0])} · ${esc(b.band)}</td><td>${num(b.n)}</td><td>${b.up100 == null ? "—" : pc(b.up100 * 100, 0)}</td><td>${sg(b.mean)}</td><td>${sg(b.median)}</td><td>${sg(b.booked)}</td></tr>`).join("")).join("")}</tbody></table></div>`;
-  }
-
   const sources = [
       { key: "g1", name: "G1 / G1-F", index: "NIFTY", side: "PE" },
       { key: "g1c", name: "G1-C", index: "NIFTY", side: "CE" },
@@ -168,7 +146,7 @@ code { font-family:"JetBrains Mono",monospace; font-size:12px; }
       `<button type="button" data-strategy="${key}" aria-pressed="${key === selected}">${label}</button>`).join("");
   }
   function forecastTiming(t) {
-    const at = Date.parse(t.eh?.computed_at);
+    const at = Date.parse(t.het?.computed_at);
     if (!Number.isFinite(at)) return "Time unknown";
     if (at >= Date.parse(t.sold_at)) return "Reconstructed";
     if (at >= Date.parse(t.bought_at)) return "During trade";
@@ -189,12 +167,10 @@ code { font-family:"JetBrains Mono",monospace; font-size:12px; }
   }
   function signalScore(source, trade) {
     if (source.key !== "g1") return "—";
-    const eh = !trade.g1f_skip && trade.eh;
+    const eh = !trade.g1f_skip && trade.het;
     const forecast = !eh ? "" : Number.isFinite(eh.pct)
       ? `<b>${pc(eh.pct)}</b> <small>${forecastTiming(trade)}</small><br>` : `<small>${esc(eh.status)}</small><br>`;
-    if (trade.score == null) return forecast || "—";
-    const missing = trade.score_missing?.length || 0;
-    return `${forecast}<b>${num(trade.score)}/7</b> <small>${esc(trade.score_band || "")}${missing ? " · " + missing + " missing" : ""}</small>`;
+    return forecast || "—";
   }
   function openPositionsSection() {
     let h = `<h2>All open positions <small>index strategies · paper</small></h2>`;
@@ -219,7 +195,7 @@ code { font-family:"JetBrains Mono",monospace; font-size:12px; }
         `Stop ${money(paid == null ? null : paid / 2)} · next ${source.key.startsWith("nt") ? "open" : "close"}`;
       rows.push(`<tr><td><b>${esc(name)}</b></td><td>${esc(source.index)} ${day(o.expiry)} ${num(o.strike)} ${esc(source.side)} × ${num(o.qty)}</td><td>${hm(o.bought_at)}</td><td>${money(paid)}</td><td>${money(o.mark)}</td><td>${money(o.max_bid)} <small>${sg(peak)}</small></td><td>${money(value)}</td><td class="${pnl == null ? "flat" : pnl < 0 ? "down" : "up"}">${money(pnl)}</td><td>${signalScore(source, o)}</td><td>${exit}</td></tr>`);
     }
-    if (rows.length) h += `<div class="tw"><table><thead><tr><th>Strategy</th><th>Position</th><th>Bought</th><th>Paid</th><th>Bid now</th><th>Best bid / Max up</th><th>Value at bid</th><th>If sold now</th><th>G1-F +50% forecast · G1 score</th><th>Exit rule</th></tr></thead><tbody>${rows.join("")}</tbody></table></div>`;
+    if (rows.length) h += `<div class="tw"><table><thead><tr><th>Strategy</th><th>Position</th><th>Bought</th><th>Paid</th><th>Bid now</th><th>Best bid / Max up</th><th>Value at bid</th><th>If sold now</th><th>G1-F +50% forecast</th><th>Exit rule</th></tr></thead><tbody>${rows.join("")}</tbody></table></div>`;
     else h += `<p class="empty">${unavailable.length ? "No open positions reported by the available strategies." : selected === "all" ? "No open index positions." : "No open positions for this strategy."}</p>`;
     if (unavailable.length) h += `<p class="note">Position data unavailable: ${unavailable.map(esc).join(", ")}.</p>`;
     return h;
@@ -285,58 +261,57 @@ code { font-family:"JetBrains Mono",monospace; font-size:12px; }
       .map(([id, current, choices]) => `<select data-history="${id}" aria-label="${id === "result" ? "Trade result" : "Group trades"}">${choices.map(([value, label]) =>
         `<option value="${value}"${value === current ? " selected" : ""}>${label}</option>`).join("")}</select>`).join("");
     const comparison = trades.some(t => t.eligible)
-      ? `<p class="note">G1-F estimates use expiry and heavyweight moves through the signal minute. The model was trained on minute closes. Hit or miss uses the highest recorded paper bid, regardless of booked profit. Reconstructed estimates were calculated after exit.</p>` : "";
+      ? `<p class="note">G1-F estimates use expiry, time decay and heavyweight moves through the signal minute. The model was trained on minute closes. Hit or miss uses the highest recorded paper bid, regardless of booked profit. The six-stock indicator is informational.</p>` : "";
     const items = Array.from(groups, ([key, group]) => (key ? `<tr class="dayrow"><td colspan="10"><b>${key === "unknown" ? "Date unavailable" : day(key)}</b> · ${group.length} trades · ${rs(net(group))}</td></tr>` : "") +
       group.map(t => `<tr><td><b>${esc(t.name)}</b></td><td>${t.contract}</td><td>${hm(t.bought)}</td><td>${t.score}</td><td>${t.eligible ? bidResult(t.peak) : sg(t.peak)}</td><td>${rs(t.paid)}</td><td>${rs(t.exit)}</td><td>${hm(t.sold)} <small>${esc(t.reason)}</small></td>
       <td class="${t.net == null ? "flat" : t.net < 0 ? "down" : "up"}">${rs(t.net)}</td><td>${sg(t.pct)}</td></tr>`).join("")).join("");
     return summary + `<h2>Closed trades <small>${rows.length} of ${trades.length}</small></h2><div class="index-controls">${controls}</div>${comparison}` +
-      (rows.length ? `<div class="tw"><table><thead><tr><th>Strategy</th><th>Contract</th><th>Bought</th><th>G1-F +50% forecast · G1 score</th><th>Actual max up</th><th>Paid</th><th>Sold</th><th>Exit</th><th>Net ₹</th><th>Net %</th></tr></thead><tbody>${items}</tbody></table></div>` :
+      (rows.length ? `<div class="tw"><table><thead><tr><th>Strategy</th><th>Contract</th><th>Bought</th><th>G1-F +50% forecast</th><th>Actual max up</th><th>Paid</th><th>Sold</th><th>Exit</th><th>Net ₹</th><th>Net %</th></tr></thead><tbody>${items}</tbody></table></div>` :
         `<p class="empty">${trades.length ? "No trades match this filter." : "No closed trades reported."}</p>`);
   }
 
   function latestForecast(g) {
     // Prefer a trade over the matching day summary, which has no entry/exit timestamps.
-    const rows = [g.open, ...(g.trades || [])].filter(r => r && !r.g1f_skip && r.eh);
+    const rows = [g.open, ...(g.trades || [])].filter(r => r && !r.g1f_skip && r.het);
     const td = g.today;
-    if (td?.eh && !td.g1f_skip)
+    if (td?.signal && td.g1f_skip) return null;
+    if (td?.het && !td.g1f_skip)
       return rows.find(r => r.day === td.day && r.signal === td.signal) || td;
     return rows[0];
   }
   function forecastPanel(row) {
-    if (!row || row.g1f_skip || !row.eh) return "";
-    const e = row.eh;
+    if (!row || row.g1f_skip || !row.het) return "";
+    const e = row.het;
     const details = Number.isFinite(e.pct) ? `<div class="kv">
       <div><small>Estimated chance of +50% · ${forecastTiming(row)}</small><b>${pc(e.pct)}</b></div>
       ${row.sold_at ? `<div><small>Actual max up · paper bid</small><b>${bidResult(bidPeak(row))}</b></div><div><small>Booked return</small><b>${sg(row.net_pct)}</b></div>` : ""}
       <div><small>Calendar days to expiry</small><b>${num(e.days)}</b></div>
-      <div><small>Heavyweights down</small><b>${num(e.down)} of ${num(e.n)}</b></div>
+      <div><small>Heavyweights down</small><b>${num(e.down)} of ${num(e.n)} · ${e.down >= 6 ? "6+ falling" : "below 6"}</b></div>
+      <div><small>Modelled 24h decay</small><b>${pc(e.decay_pct)}</b></div>
       <div><small>Mean move since open</small><b>${pc(e.mean_pct, 3)}</b></div></div>`
       : `<p class="empty">${esc(e.status)}</p>`;
-    return `<h2>G1-F · Experimental forecast <small>${day(row.day)} · ${esc(row.signal)} IST</small></h2>${details}
-      <p class="note">Estimates whether a minute closes 50% above entry before or at exit. Uses expiry and up to eight NIFTY stocks through the signal minute. Fit on 154 historical signals. Predictive improvement is unconfirmed. No effect on trades.</p>`;
+    return `<h2>G1-F · Heavyweights, expiry and time decay <small>${day(row.day)} · ${esc(row.signal)} IST</small></h2>${details}
+      <p class="note">Estimates whether a minute closes 50% above entry before or at exit. Uses expiry, time decay and up to eight NIFTY stocks through the signal minute. Fit on 154 historical signals. Predictive improvement is unconfirmed. No effect on trades.</p>`;
   }
 
   function g1Section() {
     const g = D.g1;
-    let h = `<h2>G1-F (main) · NIFTY downside ORB put, held overnight <small>G1 = same trade without the skip filters · paper · rules: ${esc((g || {}).page || "strategies/S3_G1_put_overnight.md")}</small></h2>`;
+    let h = `<h2>G1-F (main) · NIFTY downside ORB put, held overnight <small>G1 also excludes one-day expiries · paper · rules: ${esc((g || {}).page || "strategies/S3_G1_put_overnight.md")}</small></h2>`;
     if (!D.loaded) return h + `<p class="empty">Loading…</p>`;
     if (!g || g.error) return h + `<p class="empty">${esc((g || {}).error || "Not reporting.")}</p>`;
-    h += `<p class="note">Opening range 09:15-09:29 · first close outside it from 09:30 to 13:00 · only a close below the low trades · ATM put of the nearest weekly, 1 lot (${num(g.lot)}), bought at the ask the minute after · sold at the bid at 50 % of the price paid, else at the next session's close (15:29). <b>G1-F</b> counts the same trade only when the day-1 gap is under +0.3 %, the range is not 0.5-0.8 % wide and VIX is under 17.</p>`;
+    h += `<p class="note">Opening range 09:15-09:29 · first close outside it from 09:30 to 13:00 · only a close below the low trades · ATM put of the nearest weekly, skipping one calendar day to expiry without rolling, 1 lot (${num(g.lot)}), bought at the ask the minute after · sold at the bid at 50 % of the price paid, else at the next session's close (15:29). <b>G1-F</b> counts the same trade only when the day-1 gap is under +0.3 %, the range is not 0.5-0.8 % wide and VIX is under 17.</p>`;
     const td = g.today;
     h += `<div class="kv"><div><small>Today</small><b>${esc(td ? td.status : "no session yet")}</b></div>${td && td.hi ? `<div><small>Opening range</small><b>${num(td.lo, 2)} – ${num(td.hi, 2)}</b></div>` : ""}${td && td.signal ? `<div><small>Signal</small><b>${esc(td.signal)} · gap ${td.gap_pct == null ? "—" : num(td.gap_pct, 2) + " %"} · width ${num(td.width_pct, 2)} % · VIX ${td.vix == null ? "—" : num(td.vix, 2)}</b></div>` : ""}</div>`;
     const o = g.open && belongs({key: "g1"}, g.open) ? g.open : null;
-    const sbSrc = td && td.score != null && belongs({key: "g1"}, td) ? td : (o && o.score != null ? o : null);
     const latest = latestForecast(g);
     h += forecastPanel(latest);
-    h += scoreBoard(sbSrc, g.score_meta, sbSrc ? `signal ${sbSrc.signal || ""}${sbSrc.day ? " on " + day(sbSrc.day) : ""}` : "");
     h += `<h2>Open position</h2>` + (o ? `<div class="tw"><table><thead><tr><th>Bought</th><th>Contract</th><th>Paid (ask)</th><th>Bid now</th><th>Best bid</th><th>Unrealised</th><th>Stop at</th><th>G1-F</th></tr></thead><tbody>
       <tr><td>${hm(o.bought_at)}</td><td><b>NIFTY ${day(o.expiry)} ${num(o.strike)} PE</b> × ${num(o.qty)}</td><td>₹${num(o.paid, 2)}</td><td>₹${num(o.mark, 2)}</td><td>₹${num(o.max_bid, 2)}</td><td class="${o.unrealised_rs < 0 ? "down" : "up"}">₹${num(o.unrealised_rs)}</td><td>₹${num(o.paid * 0.5, 2)}</td><td>${o.g1f_skip ? `<small>skips: ${esc(o.g1f_skip)}</small>` : "counts"}</td></tr></tbody></table></div>`
       : `<p class="empty">None.</p>`);
     const tr = (g.trades || []).filter(t => belongs({key: "g1"}, t));
-    h += `<h2>Trades <small>${tr.length} closed</small></h2>` + (tr.length ? `<div class="tw"><table><thead><tr><th>Day</th><th>Contract</th><th>Paid</th><th>Sold</th><th>Exit</th><th>Net ₹</th><th>Net %</th><th>G1-F +50% forecast · G1 score</th><th>Actual max up</th><th>Strong points</th><th>G1-F</th></tr></thead><tbody>${tr.map(t =>
-      `<tr><td>${day(t.day)} ${esc(t.signal)}</td><td>${day(t.expiry)} ${num(t.strike)} PE</td><td>₹${num(t.paid, 2)}</td><td>₹${num(t.sold, 2)}</td><td>${hm(t.sold_at)} <small>${esc(t.reason)}</small></td><td class="${t.net_rs < 0 ? "down" : "up"}">₹${num(t.net_rs)}</td><td>${sg(t.net_pct)}</td><td>${signalScore({key: "g1"}, t)}</td><td>${t.g1f_skip ? sg(t.max_up_pct) : bidResult(bidPeak(t))}</td><td style="text-align:left;white-space:normal;min-width:150px">${chips(t, g.score_meta)}</td><td>${t.g1f_skip ? `<small>skips</small>` : "counts"}</td></tr>`).join("")}</tbody></table></div>`
+    h += `<h2>Trades <small>${tr.length} closed</small></h2>` + (tr.length ? `<div class="tw"><table><thead><tr><th>Day</th><th>Contract</th><th>Paid</th><th>Sold</th><th>Exit</th><th>Net ₹</th><th>Net %</th><th>G1-F +50% forecast</th><th>Actual max up</th><th>G1-F</th></tr></thead><tbody>${tr.map(t =>
+      `<tr><td>${day(t.day)} ${esc(t.signal)}</td><td>${day(t.expiry)} ${num(t.strike)} PE</td><td>₹${num(t.paid, 2)}</td><td>₹${num(t.sold, 2)}</td><td>${hm(t.sold_at)} <small>${esc(t.reason)}</small></td><td class="${t.net_rs < 0 ? "down" : "up"}">₹${num(t.net_rs)}</td><td>${sg(t.net_pct)}</td><td>${signalScore({key: "g1"}, t)}</td><td>${t.g1f_skip ? sg(t.max_up_pct) : bidResult(bidPeak(t))}</td><td>${t.g1f_skip ? `<small>skips</small>` : "counts"}</td></tr>`).join("")}</tbody></table></div>`
       : `<p class="empty">No closed trade yet. The first possible entry is the first session the server runs this code.</p>`);
-    h += bandTable((g.tracks || []).filter(t => t.pod === (selected === "g1f" ? "G1-F (main)" : "G1 (baseline)")));
     return h;
   }
 
@@ -401,7 +376,7 @@ code { font-family:"JetBrains Mono",monospace; font-size:12px; }
   function render() {
     const st = (D.status || {}).status || {}, rec = st.recorder;
     let h = `<h1>Index options · data</h1>
-      <p class="lead">Minute and daily data for NIFTY, SENSEX and BANKNIFTY options, index spot and India VIX, and the index pods' paper trades. Main: <b>G1-F</b>, the NIFTY downside opening-range put held overnight with three skip filters (G1 is the same trade without them, kept as the baseline). Also: <b>XP</b>, a forward log of the NIFTY expiry-day straddle, and <b>Near Tighty</b> (NIFTY and SENSEX), the same downside put traded only 1-3 sessions before expiry.</p>
+      <p class="lead">Minute and daily data for NIFTY, SENSEX and BANKNIFTY options, index spot and India VIX, and the index pods' paper trades. Main: <b>G1-F</b>, the NIFTY downside opening-range put held overnight with three skip filters (both tracks skip one-day expiries). Also: <b>XP</b>, a forward log of the NIFTY expiry-day straddle, and <b>Near Tighty</b> (NIFTY and SENSEX), the same downside put traded only 1-3 sessions before expiry.</p>
       <div class="banner"><b>Paper only.</b> G1 and Near Tighty trade on the live bid / ask, each in its own paper ledger; no real order is sent, and the S1 account is separate. Large data files live on the repository's <code>index-data</code> branch.</div>`;
     h += openPositionsSection();
     if (selected === "all" && D.loaded) {

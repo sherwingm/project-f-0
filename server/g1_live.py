@@ -5,10 +5,10 @@ website ... the same as how the s1 do"). Paper only: no order is sent anywhere, 
 Every second (the fast loop in server/app.py, after the NIFTY recorder) from the Upstox stream:
     NIFTY 50 last price -> 1-minute bars (close = the minute's last print), India VIX last print, and the best bid /
     ask of the NIFTY puts the recorder already subscribes (ATM +/- 10 strikes, two weekly expiries).
-Rules (the page; the same as scanner/s3_g1_forward.py, which stays the record for the verdict):
+Paper rules (the historical forward study is separate):
     opening range 09:15-09:29; the first 1-minute close outside it from 09:30 to 13:00; only a close below the low
     trades; buy 1 lot of the ATM put (strike nearest the entry minute's close) of the nearest weekly expiry after
-    today, at the last ask of the minute after the signal minute; sell at the bid when it is <= 50 % of the price
+    today, skipping exactly one calendar day to expiry without rolling. Enter at the last ask of the minute after the signal minute; sell at the bid when it is <= 50 % of the price
     paid (any second, both days), else (from 2026-11-06, the user) at the best bid at the first quote of the next
     session's 15:29 minute (the close). Before that date the exit was the last bid of the next 09:16 minute.
     G1-F takes the same trade only when, at the signal, the day-1 opening gap < +0.3 %, the range width is not in
@@ -24,13 +24,12 @@ import logging
 import math
 import os
 import threading
-import time as time_mod
 from datetime import date, datetime, time, timedelta
 from pathlib import Path
 
 from server import alerts, sessions
 from server import charges as ch
-from server import g1_score
+from server import g1f_het
 
 log =logging.getLogger("g1")
 IST = sessions.IST
@@ -94,7 +93,7 @@ class G1Trader:
     """One rule-trading paper ledger. A subclass (server/nt_live.py, Near Tighty) changes the class attributes and
     the two hooks `entry_skip` / `entry_note` / `tracks`; the signal, entry, stop and exit stay exactly G1's."""
     NAME, LEDGER, EPOCH, PAGE = "G1", "g1_ledger.json", EPOCH, PAGE
-    SCORE = True              # the 0-7 breakout score (record only); Near Tighty is not scored here
+    SCORE = True              # G1-F only, asynchronous HET forecast
     OPT = "PE"                # the option bought: a downside breakout buys the put; G1-C (server/g1c_live.py) buys the call
     FILTERS = True            # G1-F's three skip filters are evaluated (G1-C has none)
     HOLD_TO_CLOSE = True      # G1 / G1-F (2026-11-06, the user): hold to the next session's close; a subclass may say False
@@ -114,7 +113,7 @@ class G1Trader:
         self.last_bid: tuple[datetime, float] | None = None
         self.prev_close: float | None = None
         self._pos_saved: datetime | None = None            # when the open position's marks were last saved
-        self._closes: tuple | None = None                  # (day, daily closes or None, fetched at): for the score
+        self._forecast_day = None
 
     # ------------------------------------------------------------ ledger
     def _load(self) -> dict:
@@ -237,7 +236,7 @@ class G1Trader:
                     vix = next((v for t, v in reversed(self.vix) if t < end), None)
                     st.update(phase="entry", signal=f"{m:%H:%M}", signal_close=c, entry=f"{ent:%H:%M}",
                               gap_pct=None if gap is None else round(gap, 3), width_pct=round(width, 3), vix=vix,
-                              g1f_skip=g1f_check(gap, width, vix) if self.FILTERS else "", **self._score(lo, c, m, width, gap, vix),
+                              g1f_skip=g1f_check(gap, width, vix) if self.FILTERS else "",
                               status=(f"downside breakout at {m:%H:%M} ({c:,.2f} < {lo:,.2f})" if self.OPT == "PE"
                                       else f"upside breakout at {m:%H:%M} ({c:,.2f} > {hi:,.2f})") + f": buying at {ent:%H:%M}")
                     self._save()
@@ -261,8 +260,18 @@ class G1Trader:
         why = self.entry_skip(self.day, exp)
         if why:
             st.update(phase="done", status=why)
+            if self.SCORE:
+                st["g1f_skip"] = why
             self._save()
             return
+        if self.SCORE and not st["g1f_skip"] and self._forecast_day != self.day:
+            self._forecast_day = self.day
+            st.update(day=self.day.isoformat(), expiry=exp, het={"status": "Waiting for signal candles"})
+            try:
+                g1f_het.start(self, st["day"], st["signal"], exp, st["signal_close"])
+            except Exception:
+                log.exception("G1-F forecast could not start")
+                st["het"] = {"status": "Forecast unavailable"}
         if ent <= now < ent + timedelta(minutes=1):            # the entry minute: keep every strike's last ask
             spot = (self.bars.get(ent.time()) or {}).get("c")
             if spot:
@@ -294,12 +303,12 @@ class G1Trader:
                               "key": self._key(exp, k), "paid": paid, "qty": self.lot, "entry_fees": round(fees, 2),
                               "spot": spot, "g1f_skip": st["g1f_skip"], "gap_pct": st["gap_pct"],
                               "width_pct": st["width_pct"], "vix": st["vix"], "mark": paid, "max_bid": paid,
-                              **{k: st[k] for k in SCORE_KEYS if k in st}}
+                              **({"het": st["het"]} if "het" in st else {})}
         st.update(phase="done", status=f"bought {self.INDEX} {exp} {k:.0f} {self.OPT} at ₹{paid:.2f} (ask)"
                   + self.entry_note(st))
         self._save()
         alerts.send(f"🟢 {self.NAME} paper: bought {self.INDEX} {exp} {k:.0f} {self.OPT} × {self.lot} at ₹{paid:.2f} (signal {st['signal']})"
-                    + self.entry_note(st) + self._score_text(st),
+                    + self.entry_note(st),
                     key=f"{self.NAME.lower()}-open-{self.day}", every=3600)
 
     def _manage_open(self, now: datetime) -> None:
@@ -356,31 +365,12 @@ class G1Trader:
         self.last_bid = None
         self._save()
         alerts.send(f"{'🔴' if net < 0 else '✅'} {self.NAME} paper: sold {self.INDEX} {pos['expiry']} {pos['strike']:.0f} {self.OPT} at ₹{sold:.2f} "
-                    f"({why}), net ₹{net:,.0f} ({t['net_pct']:+.1f} %), max up {t['max_up_pct']:+.0f} %"
-                    + (f"; {g1_score.line(t)}" if t.get("score") is not None else ""), key=f"{self.NAME.lower()}-close-{pos['day']}", every=3600)
+                    f"({why}), net ₹{net:,.0f} ({t['net_pct']:+.1f} %), max up {t['max_up_pct']:+.0f} %",
+                    key=f"{self.NAME.lower()}-close-{pos['day']}", every=3600)
 
-    # ------------------------------------------------------------ score (record only)
-    def _score(self, lo: float, close: float, m: time, width: float, gap: float | None, vix: float | None) -> dict:
-        """The 0-7 breakout score of this signal (g1_research/SCORE_PREREG.md). Record only: nothing here gates a trade."""
-        if not self.SCORE:
-            return {}
-        try:
-            now = time_mod.monotonic()
-            if self._closes is None or self._closes[0] != self.day or (self._closes[1] is None and now - self._closes[2] > 60):
-                self._closes = (self.day, g1_score.daily_closes(self.upstox, self.day), now)
-            f = g1_score.features(lo, close, m, width, gap, vix, self._closes[1])
-            before = [d["score"] for k, d in sorted(self.state["days"].items()) if k < self.day.isoformat() and "score" in d]
-            return g1_score.stamp(f, before)
-        except Exception as exc:  # noqa: BLE001 - a record must never stop the trade
-            log.warning("g1 score failed (%s)", exc)
-            return {}
-
-    def _score_text(self, st: dict) -> str:
-        return "; " + g1_score.line(st) if "score" in st else ""
-
-    # ------------------------------------------------------------ hooks
     def entry_skip(self, day: date, expiry: str) -> str:
-        """"" to trade; else why this strategy takes no trade today (G1: never skips here)."""
+        if self.NAME == "G1" and (date.fromisoformat(expiry) - day).days == 1:
+            return "Skipped G1 / G1-F: nearest expiry is one calendar day away"
         return ""
 
     def entry_note(self, st: dict) -> str:
@@ -412,7 +402,10 @@ class G1Trader:
                 "median_pct": median(x),
                 "t": t_stat(x), "total_rs": round(sum(t["net_rs"] for t in sel), 2),
                 "status": "forward paper · verdict at 30 trades",
-                "bands": g1_score.bands(sel) if self.SCORE else []})
-        if self.SCORE:
-            out["score_meta"] = g1_score.meta()
+            })
+        # Historical points remain in the ledger for audit only.
+        for row in [out["today"], out["open"], *out["trades"]]:
+            if row:
+                for key in SCORE_KEYS:
+                    row.pop(key, None)
         return out

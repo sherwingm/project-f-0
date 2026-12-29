@@ -62,10 +62,10 @@ def test_filtered_signal_and_baseline_bands_do_not_leak():
               for name in ('G1-F (main)', 'G1 (baseline)')]
     data = dict(loaded=True, g1=dict(today=skipped, trades=[skipped, dict(score=0, net_rs=-10)], tracks=tracks))
     html = render(data, 'g1Section() + closedDashboard()', 'g1f')
-    assert '6/7' not in html and '0/7' in html
+    assert '6/7' not in html and '0/7' not in html
     assert 'G1 (baseline)' not in html and 'G1-F (main)' in html
     assert '1 of 1' in html and '₹-10.00' in html
-    assert '6/7' in render(data, 'g1Section()', 'g1')
+    assert '6/7' not in render(data, 'g1Section()', 'g1')
 
 
 @pytest.mark.skipif(NODE is None, reason='node is not installed')
@@ -83,10 +83,10 @@ def test_primary_scores_exclude_shadow_hold_and_count_g1_once():
 @pytest.mark.skipif(NODE is None, reason='node is not installed')
 def test_g1f_forecast_separate_from_original_points():
     row = dict(day='2026-11-02', signal='09:32', score=3,
-               eh=dict(pct=42.3, days=1, down=5, n=8, mean_pct=-.15))
+               het=dict(pct=42.3, days=1, down=5, n=8, mean_pct=-.15))
     data = dict(loaded=True, g1=dict(trades=[row]))
     html = render(data, 'g1Section() + closedDashboard()', 'g1f')
-    assert '42.3 %' in html and '3/7' in html and '5 of 8' in html
+    assert '42.3 %' in html and '3/7' not in html and '5 of 8' in html
     row['g1f_skip'] = 'VIX'
     assert '42.3 %' not in render(data, 'g1Section() + closedDashboard()', 'g1')
 
@@ -96,18 +96,18 @@ def test_forecast_paired_with_same_trade_and_actual_bid_before_rounding():
     trade = dict(day='2026-12-17', signal='09:32', score=5, paid=100, max_bid=149.99,
                  max_up_pct=50.0, net_pct=-10, net_rs=-650,
                  bought_at='2026-12-17T09:33:15+05:30', sold_at='2026-12-17T11:35:00+05:30',
-                 eh=dict(pct=55, computed_at='2026-12-27T18:00:00+05:30'))
-    today = {k: trade[k] for k in ('day', 'signal', 'eh')}
+                 het=dict(pct=55, computed_at='2026-12-27T18:00:00+05:30'))
+    today = {k: trade[k] for k in ('day', 'signal', 'het')}
     data = dict(loaded=True, g1=dict(today=today, trades=[trade]))
     html = render(data, 'closedDashboard()', 'g1f')
     assert '55.0 %' in html and 'Reconstructed' in html
     assert '&lt;50%' in html and 'Missed +50%' in html and 'Hit +50%' not in html
     assert 'Reached +50%</small><b>0.0 %' in html
     trade['max_bid'] = 150
-    trade['eh']['computed_at'] = '2026-12-17T09:33:00+05:30'
+    trade['het']['computed_at'] = '2026-12-17T09:33:00+05:30'
     html = render(data, 'forecastPanel(latestForecast(D.g1))', 'g1f')
     assert 'Before entry' in html and 'Hit +50%' in html and '-10.0 %' in html
-    trade['eh']['computed_at'] = '2026-12-17T10:00:00+05:30'
+    trade['het']['computed_at'] = '2026-12-17T10:00:00+05:30'
     trade['max_up_pct'] = trade['max_bid'] = None
     html = render(data, 'closedDashboard()', 'g1f')
     assert 'During trade' in html and 'Hit +50%' not in html and 'Missed +50%' not in html
@@ -115,8 +115,8 @@ def test_forecast_paired_with_same_trade_and_actual_bid_before_rounding():
 
 @pytest.mark.skipif(NODE is None, reason='node is not installed')
 def test_unscored_strategy_and_g1f_skip_have_no_forecast_or_result_labels():
-    skipped = dict(score=2, g1f_skip='gap', max_up_pct=75, eh=dict(pct=59.5))
+    skipped = dict(score=2, g1f_skip='gap', max_up_pct=75, het=dict(pct=59.5))
     data = dict(loaded=True, g1=dict(trades=[skipped]), g1c=dict(trades=[dict(max_up_pct=55)]))
     html = render(data, 'closedDashboard()')
-    assert '2/7' in html and '+55.0 %' in html
+    assert '2/7' not in html and '+55.0 %' in html
     assert '59.5 %' not in html and 'Hit +50%' not in html and 'Missed +50%' not in html

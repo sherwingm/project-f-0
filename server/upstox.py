@@ -315,9 +315,25 @@ class UpstoxProvider:
             ik = (self._fo_key(m.groupdict()) or {}).get("key") if m else None
         if not ik:
             return []
+        return self._instrument_history(ik, tf, day, key)
+
+    def nifty_option_closes(self, expiry, strike, day, timestamp):
+        """Exact signal-minute ATM prints. Never fall forward to entry prices."""
+        closes = []
+        for side in ("CE", "PE"):
+            ik = self._nifty[(expiry, side, float(strike))]
+            bars = self._instrument_history(ik, 1, day, ik)
+            match = next((b for b in bars if b["time"] == timestamp and (b.get("volume") or 0) > 0), None)
+            if match is None:
+                raise ValueError("Missing signal minute")
+            closes.append(match["close"])
+        return closes
+
+    def _instrument_history(self, ik, tf, day, key):
         ck = (key, int(tf), day)
         hit = self._hist.get(ck)
         today = datetime.now(IST).date().isoformat()
+        # A cached partial day may predate the just-completed signal minute.
         if hit and (day < today or time.monotonic() - hit[0] < HISTORY_TODAY_TTL):
             return hit[1]
         k = urlquote(ik, safe="")

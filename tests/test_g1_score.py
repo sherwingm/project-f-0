@@ -44,22 +44,26 @@ def test_percentile_band_and_stamp(monkeypatch):
     assert "score 7/7" in S.line(r)
 
 
-def test_live_signal_is_scored_and_the_score_never_gates_the_trade(tmp_path, monkeypatch):
+def test_live_signal_uses_het_without_changing_entry(tmp_path, monkeypatch):
     monkeypatch.setattr(G.sessions, "is_session", lambda d: d.weekday() < 5)
     monkeypatch.setattr(G.alerts, "send", lambda *a, **k: False)
     st = Stream()
-    tr = G.G1Trader(st, Upstox(), tmp_path)             # the fake Upstox has no history: two trend items are 'missing'
+    def stamp(trader, day, signal, expiry, spot):
+        assert spot == 23990
+        trader.state["days"][day]["het"] = {"pct": 52.3}
+    monkeypatch.setattr(G.g1f_het, "start", stamp)
+    tr = G.G1Trader(st, Upstox(), tmp_path)
     run(tr, D1, time(9, 15), time(9, 45), before=down_day(st))
     o, d = tr.state["open"], tr.state["days"][str(D1)]
     assert o is not None and o["paid"] == 100.5          # the trade is the same as without a score
-    assert d["score"] == o["score"] and set(o["score_missing"]) == {"prev5", "ema20"} and 0 <= o["score"] <= 5
-    assert o["score_band"] in ("low 0-2", "mid 3-4", "high 5-7")
+    assert d["het"] == o["het"] == {"pct": 52.3}
+    assert "score" not in o
 
 
 def test_score_failure_never_stops_a_trade(tmp_path, monkeypatch):
     monkeypatch.setattr(G.sessions, "is_session", lambda d: d.weekday() < 5)
     monkeypatch.setattr(G.alerts, "send", lambda *a, **k: False)
-    monkeypatch.setattr(S, "stamp", lambda *a, **k: 1 / 0)
+    monkeypatch.setattr(G.g1f_het, "start", lambda *a, **k: 1 / 0)
     st = Stream()
     tr = G.G1Trader(st, Upstox(), tmp_path)
     run(tr, D1, time(9, 15), time(9, 45), before=down_day(st))
@@ -71,7 +75,7 @@ def test_near_tighty_is_not_scored(tmp_path, monkeypatch):
     assert NearTightyTrader.SCORE is False and G.G1Trader.SCORE is True
 
 
-def test_view_carries_score_meta_and_bands(tmp_path, monkeypatch):
+def test_historical_points_preserved_only_in_ledger(tmp_path, monkeypatch):
     monkeypatch.setattr(G.sessions, "is_session", lambda d: d.weekday() < 5)
     monkeypatch.setattr(G.alerts, "send", lambda *a, **k: False)
     tr = G.G1Trader(Stream(), Upstox(), tmp_path)
@@ -81,11 +85,21 @@ def test_view_carries_score_meta_and_bands(tmp_path, monkeypatch):
         {"day": "2026-11-09", "paid": 100.0, "net_pct": 10.0, "net_rs": 650.0, "max_up_pct": 60.0, "g1f_skip": ""},     # no score (before the score existed)
     ]
     v = tr.view()
-    assert [m["key"] for m in v["score_meta"]] == ["depth", "time", "width", "gap", "vix", "prev5", "ema20"]
-    assert all(m["rule"] and m["short"] for m in v["score_meta"])
-    f = next(t for t in v["tracks"] if t["pod"].startswith("G1-F"))
-    hi = next(b for b in f["bands"] if b["band"] == "high 5-7")
-    assert hi["n"] == 1 and hi["up100"] == 1.0 and hi["mean"] == 150.0 and hi["booked"] == 40.0
-    assert next(b for b in f["bands"] if b["band"] == "low 0-2")["n"] == 0            # the low-score trade was skipped by G1-F
-    g = next(t for t in v["tracks"] if t["pod"].startswith("G1 "))
-    assert next(b for b in g["bands"] if b["band"] == "low 0-2")["n"] == 1
+    assert "score_meta" not in v
+    assert all("score" not in r for r in v["trades"])
+    assert tr.state["trades"][0]["score"] == 6
+    assert v["tracks"][0]["trades"] == 2
+
+
+def test_one_calendar_day_blocks_shared_entry_without_roll(tmp_path, monkeypatch):
+    from datetime import date
+    from server.g1c_live import G1CTrader
+    monkeypatch.setattr(G.sessions, "is_index_session", lambda d: True)
+    st = Stream()
+    tr = G.G1Trader(st, Upstox(), tmp_path)
+    day = date(2026, 11, 2)
+    run(tr, day, time(9, 15), time(9, 45), before=down_day(st))
+    assert not tr.state["open"]
+    assert "one calendar day" in tr.state["days"][str(day)]["g1f_skip"]
+    assert not tr.entry_skip(day, "2026-11-04")
+    assert not G1CTrader(st, Upstox(), tmp_path).entry_skip(day, "2026-11-03")

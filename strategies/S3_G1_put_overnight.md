@@ -1,5 +1,14 @@
 # S3 G1 · NIFTY downside opening-range breakout, put held overnight, sold at the next open (pre-registered 2026-11-04)
 
+## Paper engine update on branch codex/g1f-het
+
+For new shared G1 and G1-F put entries, skip when the nearest expiry strictly after today is one calendar day away. Do not roll to a later contract. Existing positions still follow the 50% loss stop and next-session 15:29 exit. G1-C and Near Tighty have their own rules. The historical study below remains a record of its original rules.
+
+G1-F displays an experimental probability of a +50% minute close during the holding period. The model uses the share of falling heavyweights and their mean return, a one-day indicator, theta, relative theta and estimated 24-hour decay. With the expiry exclusion the one-day indicator is always zero for new entries. Six falling stocks are highlighted. Neither the count nor the forecast controls entries. The estimate requires at least seven of eight stocks and positive-volume ATM call and put closes for the signal minute. The last available historical rate is held fixed. The dashboard labels delayed estimates. Previous seven-point records stay in the ledger. The forecast is unvalidated on new trades.
+
+## Original study
+
+
 **Why:** the user, 2026-11-04: "now we will optimize the put1", "try applying the rule i have said for b2
 optimization", "why dont we use the gift nifty to check whether to hold or sell . this is the strategy to capture the
 next day run", then "Yes, pre-register G1". Buy only, 1 lot. Nothing here changes S1, S2 or the live server.
