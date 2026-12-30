@@ -1564,6 +1564,62 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -16.5
+  },
+  {
+   "at": "11:40:10",
+   "contracts": 30,
+   "on_both": 10,
+   "missing_kotak": [
+    "FORCEMOT26DEC26750CE",
+    "FORCEMOT26DEC26750PE",
+    "FORTIS26DEC910CE",
+    "FORTIS26DEC910PE",
+    "GAIL26DEC182.5CE",
+    "GAIL26DEC182.5PE",
+    "GLENMARK26DEC3280CE",
+    "GLENMARK26DEC3280PE",
+    "GMRAIRPORT26DEC92CE",
+    "GMRAIRPORT26DEC92PE",
+    "GODFRYPHLP26DEC1580CE",
+    "GODFRYPHLP26DEC1580PE",
+    "GODREJCP26DEC850CE",
+    "GODREJCP26DEC850PE",
+    "GODREJPROP26DEC1760CE",
+    "GODREJPROP26DEC1760PE",
+    "GRASIM26DEC3120CE",
+    "GRASIM26DEC3120PE",
+    "GVT&D26DEC4000CE",
+    "GVT&D26DEC4000PE"
+   ],
+   "missing_upstox": [
+    "FORCEMOT26DEC26750CE",
+    "FORCEMOT26DEC26750PE",
+    "FORTIS26DEC910CE",
+    "FORTIS26DEC910PE",
+    "GAIL26DEC182.5CE",
+    "GAIL26DEC182.5PE",
+    "GLENMARK26DEC3280CE",
+    "GLENMARK26DEC3280PE",
+    "GMRAIRPORT26DEC92CE",
+    "GMRAIRPORT26DEC92PE",
+    "GODFRYPHLP26DEC1580CE",
+    "GODFRYPHLP26DEC1580PE",
+    "GODREJCP26DEC850CE",
+    "GODREJCP26DEC850PE",
+    "GODREJPROP26DEC1760CE",
+    "GODREJPROP26DEC1760PE",
+    "GRASIM26DEC3120CE",
+    "GRASIM26DEC3120PE",
+    "GVT&D26DEC4000CE",
+    "GVT&D26DEC4000PE"
+   ],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.0,
+   "same_best_bid_pct": 100.0,
+   "same_best_ask_pct": 70.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 90.0,
+   "upstox_minus_kotak_quote_time_s_median": -25.0
   }
  ],
  "top_gaps": [
@@ -1709,13 +1765,13 @@
   }
  ],
  "day": {
-  "rounds": 28,
-  "contract_quotes": 279,
+  "rounds": 29,
+  "contract_quotes": 289,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 60.0,
-  "same_best_ask_pct": 55.0,
+  "same_best_ask_pct": 60.0,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -14.5
+  "upstox_minus_kotak_quote_time_s_median": -15.5
  }
 }
