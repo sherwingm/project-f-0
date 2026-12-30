@@ -56,6 +56,62 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 90.0,
    "upstox_minus_kotak_quote_time_s_median": -1.0
+  },
+  {
+   "at": "09:25:05",
+   "contracts": 30,
+   "on_both": 10,
+   "missing_kotak": [
+    "APOLLOHOSP26DEC9500CE",
+    "APOLLOHOSP26DEC9500PE",
+    "ASHOKLEY26DEC137.5CE",
+    "ASHOKLEY26DEC137.5PE",
+    "ASIANPAINT26DEC2480CE",
+    "ASIANPAINT26DEC2480PE",
+    "ASTRAL26DEC1140CE",
+    "ASTRAL26DEC1140PE",
+    "ATHERENERG26DEC2160CE",
+    "ATHERENERG26DEC2160PE",
+    "AUBANK26DEC960CE",
+    "AUBANK26DEC960PE",
+    "AUROPHARMA26DEC1940CE",
+    "AUROPHARMA26DEC1940PE",
+    "AXISBANK26DEC1400CE",
+    "AXISBANK26DEC1400PE",
+    "BAJAJ-AUTO26DEC10500CE",
+    "BAJAJ-AUTO26DEC10500PE",
+    "BAJAJFINSV26DEC1860CE",
+    "BAJAJFINSV26DEC1860PE"
+   ],
+   "missing_upstox": [
+    "APOLLOHOSP26DEC9500CE",
+    "APOLLOHOSP26DEC9500PE",
+    "ASHOKLEY26DEC137.5CE",
+    "ASHOKLEY26DEC137.5PE",
+    "ASIANPAINT26DEC2480CE",
+    "ASIANPAINT26DEC2480PE",
+    "ASTRAL26DEC1140CE",
+    "ASTRAL26DEC1140PE",
+    "ATHERENERG26DEC2160CE",
+    "ATHERENERG26DEC2160PE",
+    "AUBANK26DEC960CE",
+    "AUBANK26DEC960PE",
+    "AUROPHARMA26DEC1940CE",
+    "AUROPHARMA26DEC1940PE",
+    "AXISBANK26DEC1400CE",
+    "AXISBANK26DEC1400PE",
+    "BAJAJ-AUTO26DEC10500CE",
+    "BAJAJ-AUTO26DEC10500PE",
+    "BAJAJFINSV26DEC1860CE",
+    "BAJAJFINSV26DEC1860PE"
+   ],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.0,
+   "same_best_bid_pct": 0.0,
+   "same_best_ask_pct": 10.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": 0.5
   }
  ],
  "top_gaps": [
@@ -128,16 +184,86 @@
    "kotak": 1592.8,
    "upstox": 1592.8,
    "at": "09:20"
+  },
+  {
+   "contract": "APOLLOHOSP27JANFUT",
+   "gap_pct": 0.0,
+   "kotak": 9588.0,
+   "upstox": 9588.0,
+   "at": "09:25"
+  },
+  {
+   "contract": "ASHOKLEY27JANFUT",
+   "gap_pct": 0.0,
+   "kotak": 137.24,
+   "upstox": 137.24,
+   "at": "09:25"
+  },
+  {
+   "contract": "ASIANPAINT27JANFUT",
+   "gap_pct": 0.0,
+   "kotak": 2491.0,
+   "upstox": 2491.0,
+   "at": "09:25"
+  },
+  {
+   "contract": "ASTRAL27JANFUT",
+   "gap_pct": 0.0,
+   "kotak": 1142.1,
+   "upstox": 1142.1,
+   "at": "09:25"
+  },
+  {
+   "contract": "ATHERENERG27JANFUT",
+   "gap_pct": 0.0,
+   "kotak": 2150.0,
+   "upstox": 2150.0,
+   "at": "09:25"
+  },
+  {
+   "contract": "AUBANK27JANFUT",
+   "gap_pct": 0.0,
+   "kotak": 964.0,
+   "upstox": 964.0,
+   "at": "09:25"
+  },
+  {
+   "contract": "AUROPHARMA27JANFUT",
+   "gap_pct": 0.0,
+   "kotak": 1956.1,
+   "upstox": 1956.1,
+   "at": "09:25"
+  },
+  {
+   "contract": "AXISBANK27JANFUT",
+   "gap_pct": 0.0,
+   "kotak": 1413.9,
+   "upstox": 1413.9,
+   "at": "09:25"
+  },
+  {
+   "contract": "BAJAJ-AUTO27JANFUT",
+   "gap_pct": 0.0,
+   "kotak": 10590.0,
+   "upstox": 10590.0,
+   "at": "09:25"
+  },
+  {
+   "contract": "BAJAJFINSV27JANFUT",
+   "gap_pct": 0.0,
+   "kotak": 1868.1,
+   "upstox": 1868.1,
+   "at": "09:25"
   }
  ],
  "day": {
-  "rounds": 1,
-  "contract_quotes": 10,
+  "rounds": 2,
+  "contract_quotes": 20,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 40.0,
-  "same_best_ask_pct": 20.0,
+  "same_best_bid_pct": 20.0,
+  "same_best_ask_pct": 15.0,
   "volume_ratio_median": 1.0,
-  "oi_same_pct": 90.0,
-  "upstox_minus_kotak_quote_time_s_median": -1.0
+  "oi_same_pct": 95.0,
+  "upstox_minus_kotak_quote_time_s_median": -0.25
  }
 }
