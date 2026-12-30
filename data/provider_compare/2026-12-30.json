@@ -112,6 +112,62 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": 0.5
+  },
+  {
+   "at": "09:30:05",
+   "contracts": 30,
+   "on_both": 10,
+   "missing_kotak": [
+    "BAJFINANCE26DEC1100CE",
+    "BAJFINANCE26DEC1100PE",
+    "BANDHANBNK26DEC147.5CE",
+    "BANDHANBNK26DEC147.5PE",
+    "BANKBARODA26DEC292.5CE",
+    "BANKBARODA26DEC292.5PE",
+    "BANKINDIA26DEC160CE",
+    "BANKINDIA26DEC160PE",
+    "BDL26DEC1080CE",
+    "BDL26DEC1080PE",
+    "BEL26DEC405CE",
+    "BEL26DEC405PE",
+    "BHARATFORG26DEC1860CE",
+    "BHARATFORG26DEC1860PE",
+    "BHARTIARTL26DEC1960CE",
+    "BHARTIARTL26DEC1960PE",
+    "BHEL26DEC450CE",
+    "BHEL26DEC450PE",
+    "BIOCON26DEC435CE",
+    "BIOCON26DEC435PE"
+   ],
+   "missing_upstox": [
+    "BAJFINANCE26DEC1100CE",
+    "BAJFINANCE26DEC1100PE",
+    "BANDHANBNK26DEC147.5CE",
+    "BANDHANBNK26DEC147.5PE",
+    "BANKBARODA26DEC292.5CE",
+    "BANKBARODA26DEC292.5PE",
+    "BANKINDIA26DEC160CE",
+    "BANKINDIA26DEC160PE",
+    "BDL26DEC1080CE",
+    "BDL26DEC1080PE",
+    "BEL26DEC405CE",
+    "BEL26DEC405PE",
+    "BHARATFORG26DEC1860CE",
+    "BHARATFORG26DEC1860PE",
+    "BHARTIARTL26DEC1960CE",
+    "BHARTIARTL26DEC1960PE",
+    "BHEL26DEC450CE",
+    "BHEL26DEC450PE",
+    "BIOCON26DEC435CE",
+    "BIOCON26DEC435PE"
+   ],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.0,
+   "same_best_bid_pct": 30.0,
+   "same_best_ask_pct": 50.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": 0.0
   }
  ],
  "top_gaps": [
@@ -257,13 +313,13 @@
   }
  ],
  "day": {
-  "rounds": 2,
-  "contract_quotes": 20,
+  "rounds": 3,
+  "contract_quotes": 30,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 20.0,
-  "same_best_ask_pct": 15.0,
+  "same_best_bid_pct": 30.0,
+  "same_best_ask_pct": 20.0,
   "volume_ratio_median": 1.0,
-  "oi_same_pct": 95.0,
-  "upstox_minus_kotak_quote_time_s_median": -0.25
+  "oi_same_pct": 100.0,
+  "upstox_minus_kotak_quote_time_s_median": 0.0
  }
 }
