@@ -556,6 +556,62 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -3.0
+  },
+  {
+   "at": "10:10:07",
+   "contracts": 30,
+   "on_both": 10,
+   "missing_kotak": [
+    "JIOFIN26DEC202.5CE",
+    "JIOFIN26DEC202.5PE",
+    "JSWENERGY26DEC490CE",
+    "JSWENERGY26DEC490PE",
+    "JSWSTEEL26DEC1320CE",
+    "JSWSTEEL26DEC1320PE",
+    "JUBLFOOD26DEC410CE",
+    "JUBLFOOD26DEC410PE",
+    "KALYANKJIL26DEC720CE",
+    "KALYANKJIL26DEC720PE",
+    "KARURVYSYA26DEC310CE",
+    "KARURVYSYA26DEC310PE",
+    "KAYNES26DEC2400CE",
+    "KAYNES26DEC2400PE",
+    "KEI26DEC3500CE",
+    "KEI26DEC3500PE",
+    "KFINTECH26DEC1000CE",
+    "KFINTECH26DEC1000PE",
+    "KOTAKBANK26DEC525CE",
+    "KOTAKBANK26DEC525PE"
+   ],
+   "missing_upstox": [
+    "JIOFIN26DEC202.5CE",
+    "JIOFIN26DEC202.5PE",
+    "JSWENERGY26DEC490CE",
+    "JSWENERGY26DEC490PE",
+    "JSWSTEEL26DEC1320CE",
+    "JSWSTEEL26DEC1320PE",
+    "JUBLFOOD26DEC410CE",
+    "JUBLFOOD26DEC410PE",
+    "KALYANKJIL26DEC720CE",
+    "KALYANKJIL26DEC720PE",
+    "KARURVYSYA26DEC310CE",
+    "KARURVYSYA26DEC310PE",
+    "KAYNES26DEC2400CE",
+    "KAYNES26DEC2400PE",
+    "KEI26DEC3500CE",
+    "KEI26DEC3500PE",
+    "KFINTECH26DEC1000CE",
+    "KFINTECH26DEC1000PE",
+    "KOTAKBANK26DEC525CE",
+    "KOTAKBANK26DEC525PE"
+   ],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.0,
+   "same_best_bid_pct": 70.0,
+   "same_best_ask_pct": 70.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -5.5
   }
  ],
  "top_gaps": [
@@ -701,13 +757,13 @@
   }
  ],
  "day": {
-  "rounds": 10,
-  "contract_quotes": 99,
+  "rounds": 11,
+  "contract_quotes": 109,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 57.8,
+  "same_best_bid_pct": 60.0,
   "same_best_ask_pct": 50.0,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -4.5
+  "upstox_minus_kotak_quote_time_s_median": -5.5
  }
 }
