@@ -1284,6 +1284,62 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -8.0
+  },
+  {
+   "at": "11:15:09",
+   "contracts": 30,
+   "on_both": 10,
+   "missing_kotak": [
+    "ASIANPAINT26DEC2460CE",
+    "ASIANPAINT26DEC2460PE",
+    "ASTRAL26DEC1120CE",
+    "ASTRAL26DEC1120PE",
+    "ATHERENERG26DEC2120CE",
+    "ATHERENERG26DEC2120PE",
+    "AUBANK26DEC950CE",
+    "AUBANK26DEC950PE",
+    "AUROPHARMA26DEC1940CE",
+    "AUROPHARMA26DEC1940PE",
+    "AXISBANK26DEC1400CE",
+    "AXISBANK26DEC1400PE",
+    "BAJAJ-AUTO26DEC10500CE",
+    "BAJAJ-AUTO26DEC10500PE",
+    "BAJAJFINSV26DEC1840CE",
+    "BAJAJFINSV26DEC1840PE",
+    "BAJFINANCE26DEC1090CE",
+    "BAJFINANCE26DEC1090PE",
+    "BANDHANBNK26DEC147.5CE",
+    "BANDHANBNK26DEC147.5PE"
+   ],
+   "missing_upstox": [
+    "ASIANPAINT26DEC2460CE",
+    "ASIANPAINT26DEC2460PE",
+    "ASTRAL26DEC1120CE",
+    "ASTRAL26DEC1120PE",
+    "ATHERENERG26DEC2120CE",
+    "ATHERENERG26DEC2120PE",
+    "AUBANK26DEC950CE",
+    "AUBANK26DEC950PE",
+    "AUROPHARMA26DEC1940CE",
+    "AUROPHARMA26DEC1940PE",
+    "AXISBANK26DEC1400CE",
+    "AXISBANK26DEC1400PE",
+    "BAJAJ-AUTO26DEC10500CE",
+    "BAJAJ-AUTO26DEC10500PE",
+    "BAJAJFINSV26DEC1840CE",
+    "BAJAJFINSV26DEC1840PE",
+    "BAJFINANCE26DEC1090CE",
+    "BAJFINANCE26DEC1090PE",
+    "BANDHANBNK26DEC147.5CE",
+    "BANDHANBNK26DEC147.5PE"
+   ],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.051,
+   "same_best_bid_pct": 90.0,
+   "same_best_ask_pct": 80.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 90.0,
+   "upstox_minus_kotak_quote_time_s_median": -20.5
   }
  ],
  "top_gaps": [
@@ -1314,6 +1370,13 @@
    "kotak": 1863.0,
    "upstox": 1864.2,
    "at": "10:20"
+  },
+  {
+   "contract": "AUROPHARMA27JANFUT",
+   "gap_pct": 0.051,
+   "kotak": 1954.1,
+   "upstox": 1955.1,
+   "at": "11:15"
   },
   {
    "contract": "M&M27JANFUT",
@@ -1419,23 +1482,16 @@
    "kotak": 9588.0,
    "upstox": 9588.0,
    "at": "09:25"
-  },
-  {
-   "contract": "ASHOKLEY27JANFUT",
-   "gap_pct": 0.0,
-   "kotak": 137.24,
-   "upstox": 137.24,
-   "at": "09:25"
   }
  ],
  "day": {
-  "rounds": 23,
-  "contract_quotes": 229,
+  "rounds": 24,
+  "contract_quotes": 239,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 60.0,
-  "same_best_ask_pct": 50.0,
+  "same_best_ask_pct": 55.0,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -9.0
+  "upstox_minus_kotak_quote_time_s_median": -11.25
  }
 }
