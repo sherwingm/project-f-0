@@ -1340,9 +1340,72 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 90.0,
    "upstox_minus_kotak_quote_time_s_median": -20.5
+  },
+  {
+   "at": "11:20:10",
+   "contracts": 30,
+   "on_both": 10,
+   "missing_kotak": [
+    "BANKBARODA26DEC287.5CE",
+    "BANKBARODA26DEC287.5PE",
+    "BANKINDIA26DEC160CE",
+    "BANKINDIA26DEC160PE",
+    "BDL26DEC1060CE",
+    "BDL26DEC1060PE",
+    "BEL26DEC400CE",
+    "BEL26DEC400PE",
+    "BHARATFORG26DEC1800CE",
+    "BHARATFORG26DEC1800PE",
+    "BHARTIARTL26DEC1960CE",
+    "BHARTIARTL26DEC1960PE",
+    "BHEL26DEC440CE",
+    "BHEL26DEC440PE",
+    "BIOCON26DEC430CE",
+    "BIOCON26DEC430PE",
+    "BLUESTARCO26DEC1620CE",
+    "BLUESTARCO26DEC1620PE",
+    "BOSCHLTD26DEC2780CE",
+    "BOSCHLTD26DEC2780PE"
+   ],
+   "missing_upstox": [
+    "BANKBARODA26DEC287.5CE",
+    "BANKBARODA26DEC287.5PE",
+    "BANKINDIA26DEC160CE",
+    "BANKINDIA26DEC160PE",
+    "BDL26DEC1060CE",
+    "BDL26DEC1060PE",
+    "BEL26DEC400CE",
+    "BEL26DEC400PE",
+    "BHARATFORG26DEC1800CE",
+    "BHARATFORG26DEC1800PE",
+    "BHARTIARTL26DEC1960CE",
+    "BHARTIARTL26DEC1960PE",
+    "BHEL26DEC440CE",
+    "BHEL26DEC440PE",
+    "BIOCON26DEC430CE",
+    "BIOCON26DEC430PE",
+    "BLUESTARCO26DEC1620CE",
+    "BLUESTARCO26DEC1620PE",
+    "BOSCHLTD26DEC2780CE",
+    "BOSCHLTD26DEC2780PE"
+   ],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.186,
+   "same_best_bid_pct": 80.0,
+   "same_best_ask_pct": 90.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -13.0
   }
  ],
  "top_gaps": [
+  {
+   "contract": "BEL27JANFUT",
+   "gap_pct": 0.186,
+   "kotak": 403.0,
+   "upstox": 403.75,
+   "at": "11:20"
+  },
   {
    "contract": "DLF27JANFUT",
    "gap_pct": 0.101,
@@ -1370,6 +1433,13 @@
    "kotak": 1863.0,
    "upstox": 1864.2,
    "at": "10:20"
+  },
+  {
+   "contract": "BHARTIARTL27JANFUT",
+   "gap_pct": 0.061,
+   "kotak": 1972.0,
+   "upstox": 1970.8,
+   "at": "11:20"
   },
   {
    "contract": "AUROPHARMA27JANFUT",
@@ -1468,30 +1538,16 @@
    "kotak": 388.8,
    "upstox": 388.8,
    "at": "09:20"
-  },
-  {
-   "contract": "APLAPOLLO27JANFUT",
-   "gap_pct": 0.0,
-   "kotak": 1592.8,
-   "upstox": 1592.8,
-   "at": "09:20"
-  },
-  {
-   "contract": "APOLLOHOSP27JANFUT",
-   "gap_pct": 0.0,
-   "kotak": 9588.0,
-   "upstox": 9588.0,
-   "at": "09:25"
   }
  ],
  "day": {
-  "rounds": 24,
-  "contract_quotes": 239,
+  "rounds": 25,
+  "contract_quotes": 249,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 60.0,
-  "same_best_ask_pct": 55.0,
+  "same_best_ask_pct": 60.0,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -11.25
+  "upstox_minus_kotak_quote_time_s_median": -13.0
  }
 }
