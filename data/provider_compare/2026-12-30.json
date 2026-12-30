@@ -168,6 +168,62 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": 0.0
+  },
+  {
+   "at": "09:35:05",
+   "contracts": 30,
+   "on_both": 10,
+   "missing_kotak": [
+    "BLUESTARCO26DEC1660CE",
+    "BLUESTARCO26DEC1660PE",
+    "BOSCHLTD26DEC2800CE",
+    "BOSCHLTD26DEC2800PE",
+    "BPCL26DEC295CE",
+    "BPCL26DEC295PE",
+    "BRITANNIA26DEC4750CE",
+    "BRITANNIA26DEC4750PE",
+    "BSE26DEC4200CE",
+    "BSE26DEC4200PE",
+    "CAMS26DEC710CE",
+    "CAMS26DEC710PE",
+    "CANBK26DEC122CE",
+    "CANBK26DEC122PE",
+    "CDSL26DEC1340CE",
+    "CDSL26DEC1340PE",
+    "CGPOWER26DEC780CE",
+    "CGPOWER26DEC780PE",
+    "CHOLAFIN26DEC1760CE",
+    "CHOLAFIN26DEC1760PE"
+   ],
+   "missing_upstox": [
+    "BLUESTARCO26DEC1660CE",
+    "BLUESTARCO26DEC1660PE",
+    "BOSCHLTD26DEC2800CE",
+    "BOSCHLTD26DEC2800PE",
+    "BPCL26DEC295CE",
+    "BPCL26DEC295PE",
+    "BRITANNIA26DEC4750CE",
+    "BRITANNIA26DEC4750PE",
+    "BSE26DEC4200CE",
+    "BSE26DEC4200PE",
+    "CAMS26DEC710CE",
+    "CAMS26DEC710PE",
+    "CANBK26DEC122CE",
+    "CANBK26DEC122PE",
+    "CDSL26DEC1340CE",
+    "CDSL26DEC1340PE",
+    "CGPOWER26DEC780CE",
+    "CGPOWER26DEC780PE",
+    "CHOLAFIN26DEC1760CE",
+    "CHOLAFIN26DEC1760PE"
+   ],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.0,
+   "same_best_bid_pct": 60.0,
+   "same_best_ask_pct": 50.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -15.5
   }
  ],
  "top_gaps": [
@@ -313,13 +369,13 @@
   }
  ],
  "day": {
-  "rounds": 3,
-  "contract_quotes": 30,
+  "rounds": 4,
+  "contract_quotes": 40,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 30.0,
-  "same_best_ask_pct": 20.0,
+  "same_best_bid_pct": 35.0,
+  "same_best_ask_pct": 35.0,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": 0.0
+  "upstox_minus_kotak_quote_time_s_median": -0.5
  }
 }
