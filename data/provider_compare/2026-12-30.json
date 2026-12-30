@@ -224,6 +224,62 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -15.5
+  },
+  {
+   "at": "09:40:06",
+   "contracts": 30,
+   "on_both": 10,
+   "missing_kotak": [
+    "CIPLA26DEC1530CE",
+    "CIPLA26DEC1530PE",
+    "COALINDIA26DEC385CE",
+    "COALINDIA26DEC385PE",
+    "COCHINSHIP26DEC1060CE",
+    "COCHINSHIP26DEC1060PE",
+    "COFORGE26DEC2260CE",
+    "COFORGE26DEC2260PE",
+    "COLPAL26DEC1620CE",
+    "COLPAL26DEC1620PE",
+    "CONCOR26DEC400CE",
+    "CONCOR26DEC400PE",
+    "COROMANDEL26DEC2040CE",
+    "COROMANDEL26DEC2040PE",
+    "CROMPTON26DEC220CE",
+    "CROMPTON26DEC220PE",
+    "CUB26DEC190CE",
+    "CUB26DEC190PE",
+    "CUMMINSIND26DEC4300CE",
+    "CUMMINSIND26DEC4300PE"
+   ],
+   "missing_upstox": [
+    "CIPLA26DEC1530CE",
+    "CIPLA26DEC1530PE",
+    "COALINDIA26DEC385CE",
+    "COALINDIA26DEC385PE",
+    "COCHINSHIP26DEC1060CE",
+    "COCHINSHIP26DEC1060PE",
+    "COFORGE26DEC2260CE",
+    "COFORGE26DEC2260PE",
+    "COLPAL26DEC1620CE",
+    "COLPAL26DEC1620PE",
+    "CONCOR26DEC400CE",
+    "CONCOR26DEC400PE",
+    "COROMANDEL26DEC2040CE",
+    "COROMANDEL26DEC2040PE",
+    "CROMPTON26DEC220CE",
+    "CROMPTON26DEC220PE",
+    "CUB26DEC190CE",
+    "CUB26DEC190PE",
+    "CUMMINSIND26DEC4300CE",
+    "CUMMINSIND26DEC4300PE"
+   ],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.0,
+   "same_best_bid_pct": 60.0,
+   "same_best_ask_pct": 80.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -7.0
   }
  ],
  "top_gaps": [
@@ -369,13 +425,13 @@
   }
  ],
  "day": {
-  "rounds": 4,
-  "contract_quotes": 40,
+  "rounds": 5,
+  "contract_quotes": 50,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 35.0,
-  "same_best_ask_pct": 35.0,
+  "same_best_bid_pct": 40.0,
+  "same_best_ask_pct": 50.0,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -0.5
+  "upstox_minus_kotak_quote_time_s_median": -1.0
  }
 }
