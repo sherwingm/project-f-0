@@ -2904,6 +2904,62 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -3.5
+  },
+  {
+   "at": "13:40:15",
+   "contracts": 30,
+   "on_both": 10,
+   "missing_kotak": [
+    "ICICIBANK26DEC1630CE",
+    "ICICIBANK26DEC1630PE",
+    "ICICIGI26DEC1700CE",
+    "ICICIGI26DEC1700PE",
+    "ICICILIFE26DEC440CE",
+    "ICICILIFE26DEC440PE",
+    "IDEA26DEC10CE",
+    "IDEA26DEC10PE",
+    "IDFCFIRSTB26DEC81CE",
+    "IDFCFIRSTB26DEC81PE",
+    "INDHOTEL26DEC920CE",
+    "INDHOTEL26DEC920PE",
+    "INDIANB26DEC840CE",
+    "INDIANB26DEC840PE",
+    "INDIGO26DEC5350CE",
+    "INDIGO26DEC5350PE",
+    "INDUSINDBK26DEC990CE",
+    "INDUSINDBK26DEC990PE",
+    "INDUSTOWER26DEC355CE",
+    "INDUSTOWER26DEC355PE"
+   ],
+   "missing_upstox": [
+    "ICICIBANK26DEC1630CE",
+    "ICICIBANK26DEC1630PE",
+    "ICICIGI26DEC1700CE",
+    "ICICIGI26DEC1700PE",
+    "ICICILIFE26DEC440CE",
+    "ICICILIFE26DEC440PE",
+    "IDEA26DEC10CE",
+    "IDEA26DEC10PE",
+    "IDFCFIRSTB26DEC81CE",
+    "IDFCFIRSTB26DEC81PE",
+    "INDHOTEL26DEC920CE",
+    "INDHOTEL26DEC920PE",
+    "INDIANB26DEC840CE",
+    "INDIANB26DEC840PE",
+    "INDIGO26DEC5350CE",
+    "INDIGO26DEC5350PE",
+    "INDUSINDBK26DEC990CE",
+    "INDUSINDBK26DEC990PE",
+    "INDUSTOWER26DEC355CE",
+    "INDUSTOWER26DEC355PE"
+   ],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.012,
+   "same_best_bid_pct": 90.0,
+   "same_best_ask_pct": 60.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 90.0,
+   "upstox_minus_kotak_quote_time_s_median": -15.5
   }
  ],
  "top_gaps": [
@@ -3041,21 +3097,21 @@
    "at": "09:20"
   },
   {
-   "contract": "ADANIPOWER27JANFUT",
-   "gap_pct": 0.005,
-   "kotak": 188.87,
-   "upstox": 188.88,
-   "at": "09:20"
+   "contract": "ICICIBANK27JANFUT",
+   "gap_pct": 0.012,
+   "kotak": 1639.9,
+   "upstox": 1639.7,
+   "at": "13:40"
   }
  ],
  "day": {
-  "rounds": 52,
-  "contract_quotes": 518,
+  "rounds": 53,
+  "contract_quotes": 528,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 70.0,
   "same_best_ask_pct": 70.0,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -12.5
+  "upstox_minus_kotak_quote_time_s_median": -13.0
  }
 }
