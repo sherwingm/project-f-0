@@ -612,6 +612,62 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -5.5
+  },
+  {
+   "at": "10:15:07",
+   "contracts": 30,
+   "on_both": 10,
+   "missing_kotak": [
+    "KPITTECH26DEC550CE",
+    "KPITTECH26DEC550PE",
+    "LAURUSLABS26DEC2680CE",
+    "LAURUSLABS26DEC2680PE",
+    "LICHSGFIN26DEC565CE",
+    "LICHSGFIN26DEC565PE",
+    "LICI26DEC405CE",
+    "LICI26DEC405PE",
+    "LODHA26DEC1200CE",
+    "LODHA26DEC1200PE",
+    "LT26DEC4250CE",
+    "LT26DEC4250PE",
+    "LTF26DEC270CE",
+    "LTF26DEC270PE",
+    "LTM26DEC4100CE",
+    "LTM26DEC4100PE",
+    "LUPIN26DEC2100CE",
+    "LUPIN26DEC2100PE",
+    "M&M26DEC3500CE",
+    "M&M26DEC3500PE"
+   ],
+   "missing_upstox": [
+    "KPITTECH26DEC550CE",
+    "KPITTECH26DEC550PE",
+    "LAURUSLABS26DEC2680CE",
+    "LAURUSLABS26DEC2680PE",
+    "LICHSGFIN26DEC565CE",
+    "LICHSGFIN26DEC565PE",
+    "LICI26DEC405CE",
+    "LICI26DEC405PE",
+    "LODHA26DEC1200CE",
+    "LODHA26DEC1200PE",
+    "LT26DEC4250CE",
+    "LT26DEC4250PE",
+    "LTF26DEC270CE",
+    "LTF26DEC270PE",
+    "LTM26DEC4100CE",
+    "LTM26DEC4100PE",
+    "LUPIN26DEC2100CE",
+    "LUPIN26DEC2100PE",
+    "M&M26DEC3500CE",
+    "M&M26DEC3500PE"
+   ],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.043,
+   "same_best_bid_pct": 40.0,
+   "same_best_ask_pct": 50.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -1.5
   }
  ],
  "top_gaps": [
@@ -630,6 +686,13 @@
    "at": "10:05"
   },
   {
+   "contract": "M&M27JANFUT",
+   "gap_pct": 0.043,
+   "kotak": 3506.1,
+   "upstox": 3507.6,
+   "at": "10:15"
+  },
+  {
    "contract": "APARINDS27JANFUT",
    "gap_pct": 0.034,
    "kotak": 14778.0,
@@ -642,6 +705,13 @@
    "kotak": 856.4,
    "upstox": 856.6,
    "at": "09:55"
+  },
+  {
+   "contract": "LTF27JANFUT",
+   "gap_pct": 0.019,
+   "kotak": 268.4,
+   "upstox": 268.45,
+   "at": "10:15"
   },
   {
    "contract": "AMBUJACEM27JANFUT",
@@ -740,30 +810,16 @@
    "kotak": 2150.0,
    "upstox": 2150.0,
    "at": "09:25"
-  },
-  {
-   "contract": "AUBANK27JANFUT",
-   "gap_pct": 0.0,
-   "kotak": 964.0,
-   "upstox": 964.0,
-   "at": "09:25"
-  },
-  {
-   "contract": "AUROPHARMA27JANFUT",
-   "gap_pct": 0.0,
-   "kotak": 1956.1,
-   "upstox": 1956.1,
-   "at": "09:25"
   }
  ],
  "day": {
-  "rounds": 11,
-  "contract_quotes": 109,
+  "rounds": 12,
+  "contract_quotes": 119,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 60.0,
+  "same_best_bid_pct": 57.8,
   "same_best_ask_pct": 50.0,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -5.5
+  "upstox_minus_kotak_quote_time_s_median": -4.5
  }
 }
