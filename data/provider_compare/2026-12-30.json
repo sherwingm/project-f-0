@@ -4020,6 +4020,62 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -4.5
+  },
+  {
+   "at": "15:20:19",
+   "contracts": 30,
+   "on_both": 10,
+   "missing_kotak": [
+    "GMRAIRPORT26DEC91CE",
+    "GMRAIRPORT26DEC91PE",
+    "GODFRYPHLP26DEC1540CE",
+    "GODFRYPHLP26DEC1540PE",
+    "GODREJCP26DEC830CE",
+    "GODREJCP26DEC830PE",
+    "GODREJPROP26DEC1780CE",
+    "GODREJPROP26DEC1780PE",
+    "GRASIM26DEC3080CE",
+    "GRASIM26DEC3080PE",
+    "GVT&D26DEC3900CE",
+    "GVT&D26DEC3900PE",
+    "HAL26DEC5400CE",
+    "HAL26DEC5400PE",
+    "HAVELLS26DEC1020CE",
+    "HAVELLS26DEC1020PE",
+    "HCLTECH26DEC1420CE",
+    "HCLTECH26DEC1420PE",
+    "HDFCAMC26DEC2640CE",
+    "HDFCAMC26DEC2640PE"
+   ],
+   "missing_upstox": [
+    "GMRAIRPORT26DEC91CE",
+    "GMRAIRPORT26DEC91PE",
+    "GODFRYPHLP26DEC1540CE",
+    "GODFRYPHLP26DEC1540PE",
+    "GODREJCP26DEC830CE",
+    "GODREJCP26DEC830PE",
+    "GODREJPROP26DEC1780CE",
+    "GODREJPROP26DEC1780PE",
+    "GRASIM26DEC3080CE",
+    "GRASIM26DEC3080PE",
+    "GVT&D26DEC3900CE",
+    "GVT&D26DEC3900PE",
+    "HAL26DEC5400CE",
+    "HAL26DEC5400PE",
+    "HAVELLS26DEC1020CE",
+    "HAVELLS26DEC1020PE",
+    "HCLTECH26DEC1420CE",
+    "HCLTECH26DEC1420PE",
+    "HDFCAMC26DEC2640CE",
+    "HDFCAMC26DEC2640PE"
+   ],
+   "ltp_gap_pct_median": 0.01,
+   "ltp_gap_pct_max": 0.091,
+   "same_best_bid_pct": 20.0,
+   "same_best_ask_pct": 20.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": 0.0
   }
  ],
  "top_gaps": [
@@ -4043,6 +4099,13 @@
    "kotak": 789.6,
    "upstox": 790.4,
    "at": "09:45"
+  },
+  {
+   "contract": "GODFRYPHLP27JANFUT",
+   "gap_pct": 0.091,
+   "kotak": 1546.3,
+   "upstox": 1544.9,
+   "at": "15:20"
   },
   {
    "contract": "AUBANK27JANFUT",
@@ -4078,6 +4141,13 @@
    "kotak": 3982.0,
    "upstox": 3985.0,
    "at": "13:30"
+  },
+  {
+   "contract": "GODREJPROP27JANFUT",
+   "gap_pct": 0.073,
+   "kotak": 1778.5,
+   "upstox": 1779.8,
+   "at": "15:20"
   },
   {
    "contract": "DATAPATTNS27JANFUT",
@@ -4136,40 +4206,26 @@
    "at": "14:35"
   },
   {
+   "contract": "HAL27JANFUT",
+   "gap_pct": 0.037,
+   "kotak": 5455.0,
+   "upstox": 5457.0,
+   "at": "15:20"
+  },
+  {
    "contract": "AXISBANK27JANFUT",
    "gap_pct": 0.036,
    "kotak": 1401.4,
    "upstox": 1400.9,
    "at": "14:55"
-  },
-  {
-   "contract": "APARINDS27JANFUT",
-   "gap_pct": 0.034,
-   "kotak": 14778.0,
-   "upstox": 14773.0,
-   "at": "09:20"
-  },
-  {
-   "contract": "BAJFINANCE27JANFUT",
-   "gap_pct": 0.028,
-   "kotak": 1087.5,
-   "upstox": 1087.2,
-   "at": "13:05"
-  },
-  {
-   "contract": "HINDALCO27JANFUT",
-   "gap_pct": 0.028,
-   "kotak": 881.95,
-   "upstox": 882.2,
-   "at": "13:35"
   }
  ],
  "day": {
-  "rounds": 72,
-  "contract_quotes": 717,
+  "rounds": 73,
+  "contract_quotes": 727,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 70.0,
-  "same_best_ask_pct": 63.35,
+  "same_best_ask_pct": 60.0,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
   "upstox_minus_kotak_quote_time_s_median": -11.5
