@@ -3558,6 +3558,62 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -19.0
+  },
+  {
+   "at": "14:40:19",
+   "contracts": 30,
+   "on_both": 10,
+   "missing_kotak": [
+    "FORCEMOT26DEC27000CE",
+    "FORCEMOT26DEC27000PE",
+    "FORTIS26DEC900CE",
+    "FORTIS26DEC900PE",
+    "GAIL26DEC180CE",
+    "GAIL26DEC180PE",
+    "GLENMARK26DEC3340CE",
+    "GLENMARK26DEC3340PE",
+    "GMRAIRPORT26DEC91CE",
+    "GMRAIRPORT26DEC91PE",
+    "GODFRYPHLP26DEC1560CE",
+    "GODFRYPHLP26DEC1560PE",
+    "GODREJCP26DEC840CE",
+    "GODREJCP26DEC840PE",
+    "GODREJPROP26DEC1760CE",
+    "GODREJPROP26DEC1760PE",
+    "GRASIM26DEC3140CE",
+    "GRASIM26DEC3140PE",
+    "GVT&D26DEC3900CE",
+    "GVT&D26DEC3900PE"
+   ],
+   "missing_upstox": [
+    "FORCEMOT26DEC27000CE",
+    "FORCEMOT26DEC27000PE",
+    "FORTIS26DEC900CE",
+    "FORTIS26DEC900PE",
+    "GAIL26DEC180CE",
+    "GAIL26DEC180PE",
+    "GLENMARK26DEC3340CE",
+    "GLENMARK26DEC3340PE",
+    "GMRAIRPORT26DEC91CE",
+    "GMRAIRPORT26DEC91PE",
+    "GODFRYPHLP26DEC1560CE",
+    "GODFRYPHLP26DEC1560PE",
+    "GODREJCP26DEC840CE",
+    "GODREJCP26DEC840PE",
+    "GODREJPROP26DEC1760CE",
+    "GODREJPROP26DEC1760PE",
+    "GRASIM26DEC3140CE",
+    "GRASIM26DEC3140PE",
+    "GVT&D26DEC3900CE",
+    "GVT&D26DEC3900PE"
+   ],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.011,
+   "same_best_bid_pct": 70.0,
+   "same_best_ask_pct": 50.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -31.0
   }
  ],
  "top_gaps": [
@@ -3695,16 +3751,16 @@
    "at": "11:35"
   },
   {
-   "contract": "PNBHOUSING27JANFUT",
-   "gap_pct": 0.009,
-   "kotak": 1094.2,
-   "upstox": 1094.3,
-   "at": "10:00"
+   "contract": "GMRAIRPORT27JANFUT",
+   "gap_pct": 0.011,
+   "kotak": 91.21,
+   "upstox": 91.2,
+   "at": "14:40"
   }
  ],
  "day": {
-  "rounds": 64,
-  "contract_quotes": 637,
+  "rounds": 65,
+  "contract_quotes": 647,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 70.0,
   "same_best_ask_pct": 70.0,
