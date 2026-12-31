@@ -3226,6 +3226,58 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -39.0
+  },
+  {
+   "at": "14:10:18",
+   "contracts": 30,
+   "on_both": 10,
+   "missing_kotak": [
+    "ADANIPOWER26DEC185CE",
+    "ADANIPOWER26DEC185PE",
+    "ALKEM26DEC5250CE",
+    "ALKEM26DEC5250PE",
+    "AMBER26DEC6000CE",
+    "AMBER26DEC6000PE",
+    "AMBUJACEM26DEC320CE",
+    "AMBUJACEM26DEC320PE",
+    "ANANDRATHI26DEC2480CE",
+    "ANANDRATHI26DEC2480PE",
+    "APARINDS26DEC14250CE",
+    "APARINDS26DEC14250PE",
+    "APOLLOHOSP26DEC9500CE",
+    "APOLLOHOSP26DEC9500PE",
+    "ASHOKLEY26DEC135CE",
+    "ASHOKLEY26DEC135PE"
+   ],
+   "missing_upstox": [
+    "ADANIPOWER26DEC185CE",
+    "ADANIPOWER26DEC185PE",
+    "ALKEM26DEC5250CE",
+    "ALKEM26DEC5250PE",
+    "AMBER26DEC6000CE",
+    "AMBER26DEC6000PE",
+    "AMBUJACEM26DEC320CE",
+    "AMBUJACEM26DEC320PE",
+    "ANANDRATHI26DEC2480CE",
+    "ANANDRATHI26DEC2480PE",
+    "ANGELONE26DEC385CE",
+    "ANGELONE26DEC385PE",
+    "APARINDS26DEC14250CE",
+    "APARINDS26DEC14250PE",
+    "APLAPOLLO26DEC1560CE",
+    "APLAPOLLO26DEC1560PE",
+    "APOLLOHOSP26DEC9500CE",
+    "APOLLOHOSP26DEC9500PE",
+    "ASHOKLEY26DEC135CE",
+    "ASHOKLEY26DEC135PE"
+   ],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.0,
+   "same_best_bid_pct": 60.0,
+   "same_best_ask_pct": 90.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -40.5
   }
  ],
  "top_gaps": [
@@ -3371,13 +3423,13 @@
   }
  ],
  "day": {
-  "rounds": 58,
-  "contract_quotes": 577,
+  "rounds": 59,
+  "contract_quotes": 587,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 70.0,
   "same_best_ask_pct": 70.0,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -19.5
+  "upstox_minus_kotak_quote_time_s_median": -20.0
  }
 }
