@@ -108,9 +108,72 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -3.0
+  },
+  {
+   "at": "09:30:03",
+   "contracts": 30,
+   "on_both": 10,
+   "missing_kotak": [
+    "IOC26DEC146CE",
+    "IOC26DEC146PE",
+    "IRFC26DEC74CE",
+    "IRFC26DEC74PE",
+    "ITC26DEC295CE",
+    "ITC26DEC295PE",
+    "JINDALSTEL26DEC1080CE",
+    "JINDALSTEL26DEC1080PE",
+    "JIOFIN26DEC197.5CE",
+    "JIOFIN26DEC197.5PE",
+    "JSWENERGY26DEC480CE",
+    "JSWENERGY26DEC480PE",
+    "JSWSTEEL26DEC1310CE",
+    "JSWSTEEL26DEC1310PE",
+    "JUBLFOOD26DEC400CE",
+    "JUBLFOOD26DEC400PE",
+    "KALYANKJIL26DEC710CE",
+    "KALYANKJIL26DEC710PE",
+    "KARURVYSYA26DEC300CE",
+    "KARURVYSYA26DEC300PE"
+   ],
+   "missing_upstox": [
+    "IOC26DEC146CE",
+    "IOC26DEC146PE",
+    "IRFC26DEC74CE",
+    "IRFC26DEC74PE",
+    "ITC26DEC295CE",
+    "ITC26DEC295PE",
+    "JINDALSTEL26DEC1080CE",
+    "JINDALSTEL26DEC1080PE",
+    "JIOFIN26DEC197.5CE",
+    "JIOFIN26DEC197.5PE",
+    "JSWENERGY26DEC480CE",
+    "JSWENERGY26DEC480PE",
+    "JSWSTEEL26DEC1310CE",
+    "JSWSTEEL26DEC1310PE",
+    "JUBLFOOD26DEC400CE",
+    "JUBLFOOD26DEC400PE",
+    "KALYANKJIL26DEC710CE",
+    "KALYANKJIL26DEC710PE",
+    "KARURVYSYA26DEC300CE",
+    "KARURVYSYA26DEC300PE"
+   ],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.193,
+   "same_best_bid_pct": 20.0,
+   "same_best_ask_pct": 20.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": 1.0
   }
  ],
  "top_gaps": [
+  {
+   "contract": "JINDALSTEL27JANFUT",
+   "gap_pct": 0.193,
+   "kotak": 1089.8,
+   "upstox": 1091.9,
+   "at": "09:30"
+  },
   {
    "contract": "HDFCLIFE27JANFUT",
    "gap_pct": 0.105,
@@ -131,6 +194,13 @@
    "kotak": 1005.35,
    "upstox": 1005.0,
    "at": "09:25"
+  },
+  {
+   "contract": "KALYANKJIL27JANFUT",
+   "gap_pct": 0.007,
+   "kotak": 710.8,
+   "upstox": 710.85,
+   "at": "09:30"
   },
   {
    "contract": "HDFCBANK27JANFUT",
@@ -236,23 +306,16 @@
    "kotak": 357.6,
    "upstox": 357.6,
    "at": "09:25"
-  },
-  {
-   "contract": "INFY27JANFUT",
-   "gap_pct": 0.0,
-   "kotak": 1098.0,
-   "upstox": 1098.0,
-   "at": "09:25"
   }
  ],
  "day": {
-  "rounds": 2,
-  "contract_quotes": 19,
+  "rounds": 3,
+  "contract_quotes": 29,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 27.2,
-  "same_best_ask_pct": 32.2,
+  "same_best_bid_pct": 20.0,
+  "same_best_ask_pct": 20.0,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -3.25
+  "upstox_minus_kotak_quote_time_s_median": -3.0
  }
 }
