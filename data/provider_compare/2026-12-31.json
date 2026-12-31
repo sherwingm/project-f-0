@@ -1670,6 +1670,62 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -19.0
+  },
+  {
+   "at": "11:50:12",
+   "contracts": 30,
+   "on_both": 10,
+   "missing_kotak": [
+    "PNBHOUSING26DEC1100CE",
+    "PNBHOUSING26DEC1100PE",
+    "POLICYBZR26DEC1240CE",
+    "POLICYBZR26DEC1240PE",
+    "POLYCAB26DEC7400CE",
+    "POLYCAB26DEC7400PE",
+    "POWERGRID26DEC267.5CE",
+    "POWERGRID26DEC267.5PE",
+    "POWERINDIA26DEC29500CE",
+    "POWERINDIA26DEC29500PE",
+    "PREMIERENE26DEC680CE",
+    "PREMIERENE26DEC680PE",
+    "PRESTIGE26DEC1620CE",
+    "PRESTIGE26DEC1620PE",
+    "RADICO26DEC4300CE",
+    "RADICO26DEC4300PE",
+    "RBLBANK26DEC405CE",
+    "RBLBANK26DEC405PE",
+    "RECLTD26DEC275CE",
+    "RECLTD26DEC275PE"
+   ],
+   "missing_upstox": [
+    "PNBHOUSING26DEC1100CE",
+    "PNBHOUSING26DEC1100PE",
+    "POLICYBZR26DEC1240CE",
+    "POLICYBZR26DEC1240PE",
+    "POLYCAB26DEC7400CE",
+    "POLYCAB26DEC7400PE",
+    "POWERGRID26DEC267.5CE",
+    "POWERGRID26DEC267.5PE",
+    "POWERINDIA26DEC29500CE",
+    "POWERINDIA26DEC29500PE",
+    "PREMIERENE26DEC680CE",
+    "PREMIERENE26DEC680PE",
+    "PRESTIGE26DEC1620CE",
+    "PRESTIGE26DEC1620PE",
+    "RADICO26DEC4300CE",
+    "RADICO26DEC4300PE",
+    "RBLBANK26DEC405CE",
+    "RBLBANK26DEC405PE",
+    "RECLTD26DEC275CE",
+    "RECLTD26DEC275PE"
+   ],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.055,
+   "same_best_bid_pct": 50.0,
+   "same_best_ask_pct": 60.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 90.0,
+   "upstox_minus_kotak_quote_time_s_median": -41.0
   }
  ],
  "top_gaps": [
@@ -1723,11 +1779,25 @@
    "at": "09:20"
   },
   {
+   "contract": "PRESTIGE27JANFUT",
+   "gap_pct": 0.055,
+   "kotak": 1636.1,
+   "upstox": 1637.0,
+   "at": "11:50"
+  },
+  {
    "contract": "AUBANK27JANFUT",
    "gap_pct": 0.053,
    "kotak": 949.1,
    "upstox": 948.6,
    "at": "10:35"
+  },
+  {
+   "contract": "PREMIERENE27JANFUT",
+   "gap_pct": 0.051,
+   "kotak": 680.95,
+   "upstox": 681.3,
+   "at": "11:50"
   },
   {
    "contract": "POLICYBZR27JANFUT",
@@ -1798,30 +1868,16 @@
    "kotak": 3868.7,
    "upstox": 3868.6,
    "at": "09:45"
-  },
-  {
-   "contract": "HDFCBANK27JANFUT",
-   "gap_pct": 0.0,
-   "kotak": 842.8,
-   "upstox": 842.8,
-   "at": "09:20"
-  },
-  {
-   "contract": "HEROMOTOCO27JANFUT",
-   "gap_pct": 0.0,
-   "kotak": 5225.5,
-   "upstox": 5225.5,
-   "at": "09:20"
   }
  ],
  "day": {
-  "rounds": 30,
-  "contract_quotes": 298,
+  "rounds": 31,
+  "contract_quotes": 308,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 60.0,
-  "same_best_ask_pct": 65.0,
+  "same_best_ask_pct": 60.0,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -12.25
+  "upstox_minus_kotak_quote_time_s_median": -12.5
  }
 }
