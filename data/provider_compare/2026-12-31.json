@@ -3390,6 +3390,62 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -16.0
+  },
+  {
+   "at": "14:25:19",
+   "contracts": 30,
+   "on_both": 10,
+   "missing_kotak": [
+    "BPCL26DEC295CE",
+    "BPCL26DEC295PE",
+    "BRITANNIA26DEC4600CE",
+    "BRITANNIA26DEC4600PE",
+    "BSE26DEC4100CE",
+    "BSE26DEC4100PE",
+    "CAMS26DEC700CE",
+    "CAMS26DEC700PE",
+    "CANBK26DEC121CE",
+    "CANBK26DEC121PE",
+    "CDSL26DEC1340CE",
+    "CDSL26DEC1340PE",
+    "CGPOWER26DEC760CE",
+    "CGPOWER26DEC760PE",
+    "CHOLAFIN26DEC1720CE",
+    "CHOLAFIN26DEC1720PE",
+    "CIPLA26DEC1500CE",
+    "CIPLA26DEC1500PE",
+    "COALINDIA26DEC384.75CE",
+    "COALINDIA26DEC384.75PE"
+   ],
+   "missing_upstox": [
+    "BPCL26DEC295CE",
+    "BPCL26DEC295PE",
+    "BRITANNIA26DEC4600CE",
+    "BRITANNIA26DEC4600PE",
+    "BSE26DEC4100CE",
+    "BSE26DEC4100PE",
+    "CAMS26DEC700CE",
+    "CAMS26DEC700PE",
+    "CANBK26DEC121CE",
+    "CANBK26DEC121PE",
+    "CDSL26DEC1340CE",
+    "CDSL26DEC1340PE",
+    "CGPOWER26DEC760CE",
+    "CGPOWER26DEC760PE",
+    "CHOLAFIN26DEC1720CE",
+    "CHOLAFIN26DEC1720PE",
+    "CIPLA26DEC1500CE",
+    "CIPLA26DEC1500PE",
+    "COALINDIA26DEC384.75CE",
+    "COALINDIA26DEC384.75PE"
+   ],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.036,
+   "same_best_bid_pct": 90.0,
+   "same_best_ask_pct": 90.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -14.5
   }
  ],
  "top_gaps": [
@@ -3485,6 +3541,13 @@
    "at": "11:10"
   },
   {
+   "contract": "CAMS27JANFUT",
+   "gap_pct": 0.036,
+   "kotak": 701.85,
+   "upstox": 701.6,
+   "at": "14:25"
+  },
+  {
    "contract": "INDUSINDBK27JANFUT",
    "gap_pct": 0.035,
    "kotak": 1005.35,
@@ -3525,18 +3588,11 @@
    "kotak": 1241.4,
    "upstox": 1241.3,
    "at": "10:00"
-  },
-  {
-   "contract": "KALYANKJIL27JANFUT",
-   "gap_pct": 0.007,
-   "kotak": 710.8,
-   "upstox": 710.85,
-   "at": "09:30"
   }
  ],
  "day": {
-  "rounds": 61,
-  "contract_quotes": 607,
+  "rounds": 62,
+  "contract_quotes": 617,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 70.0,
   "same_best_ask_pct": 70.0,
