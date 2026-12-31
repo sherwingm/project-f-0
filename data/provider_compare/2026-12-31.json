@@ -56,6 +56,58 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -3.5
+  },
+  {
+   "at": "09:25:03",
+   "contracts": 27,
+   "on_both": 9,
+   "missing_kotak": [
+    "ICICILIFE26DEC430CE",
+    "ICICILIFE26DEC430PE",
+    "IDEA26DEC10CE",
+    "IDEA26DEC10PE",
+    "IDFCFIRSTB26DEC81CE",
+    "IDFCFIRSTB26DEC81PE",
+    "INDHOTEL26DEC910CE",
+    "INDHOTEL26DEC910PE",
+    "INDIANB26DEC840CE",
+    "INDIANB26DEC840PE",
+    "INDIGO26DEC5350CE",
+    "INDIGO26DEC5350PE",
+    "INDUSINDBK26DEC1000CE",
+    "INDUSINDBK26DEC1000PE",
+    "INDUSTOWER26DEC355CE",
+    "INDUSTOWER26DEC355PE",
+    "INFY26DEC1094CE",
+    "INFY26DEC1094PE"
+   ],
+   "missing_upstox": [
+    "ICICILIFE26DEC430CE",
+    "ICICILIFE26DEC430PE",
+    "IDEA26DEC10CE",
+    "IDEA26DEC10PE",
+    "IDFCFIRSTB26DEC81CE",
+    "IDFCFIRSTB26DEC81PE",
+    "INDHOTEL26DEC910CE",
+    "INDHOTEL26DEC910PE",
+    "INDIANB26DEC840CE",
+    "INDIANB26DEC840PE",
+    "INDIGO26DEC5350CE",
+    "INDIGO26DEC5350PE",
+    "INDUSINDBK26DEC1000CE",
+    "INDUSINDBK26DEC1000PE",
+    "INDUSTOWER26DEC355CE",
+    "INDUSTOWER26DEC355PE",
+    "INFY26DEC1094CE",
+    "INFY26DEC1094PE"
+   ],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.035,
+   "same_best_bid_pct": 44.4,
+   "same_best_ask_pct": 44.4,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -3.0
   }
  ],
  "top_gaps": [
@@ -72,6 +124,13 @@
    "kotak": 911.8,
    "upstox": 912.45,
    "at": "09:20"
+  },
+  {
+   "contract": "INDUSINDBK27JANFUT",
+   "gap_pct": 0.035,
+   "kotak": 1005.35,
+   "upstox": 1005.0,
+   "at": "09:25"
   },
   {
    "contract": "HDFCBANK27JANFUT",
@@ -128,16 +187,72 @@
    "kotak": 1691.0,
    "upstox": 1691.0,
    "at": "09:20"
+  },
+  {
+   "contract": "ICICILIFE27JANFUT",
+   "gap_pct": 0.0,
+   "kotak": 433.05,
+   "upstox": 433.05,
+   "at": "09:25"
+  },
+  {
+   "contract": "IDEA27JANFUT",
+   "gap_pct": 0.0,
+   "kotak": 9.98,
+   "upstox": 9.98,
+   "at": "09:25"
+  },
+  {
+   "contract": "IDFCFIRSTB27JANFUT",
+   "gap_pct": 0.0,
+   "kotak": 81.12,
+   "upstox": 81.12,
+   "at": "09:25"
+  },
+  {
+   "contract": "INDHOTEL27JANFUT",
+   "gap_pct": 0.0,
+   "kotak": 918.6,
+   "upstox": 918.6,
+   "at": "09:25"
+  },
+  {
+   "contract": "INDIANB27JANFUT",
+   "gap_pct": 0.0,
+   "kotak": 843.15,
+   "upstox": 843.15,
+   "at": "09:25"
+  },
+  {
+   "contract": "INDIGO27JANFUT",
+   "gap_pct": 0.0,
+   "kotak": 5359.0,
+   "upstox": 5359.0,
+   "at": "09:25"
+  },
+  {
+   "contract": "INDUSTOWER27JANFUT",
+   "gap_pct": 0.0,
+   "kotak": 357.6,
+   "upstox": 357.6,
+   "at": "09:25"
+  },
+  {
+   "contract": "INFY27JANFUT",
+   "gap_pct": 0.0,
+   "kotak": 1098.0,
+   "upstox": 1098.0,
+   "at": "09:25"
   }
  ],
  "day": {
-  "rounds": 1,
-  "contract_quotes": 10,
+  "rounds": 2,
+  "contract_quotes": 19,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 10.0,
-  "same_best_ask_pct": 20.0,
+  "same_best_bid_pct": 27.2,
+  "same_best_ask_pct": 32.2,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -3.5
+  "upstox_minus_kotak_quote_time_s_median": -3.25
  }
 }
