@@ -164,6 +164,62 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": 1.0
+  },
+  {
+   "at": "09:35:04",
+   "contracts": 30,
+   "on_both": 10,
+   "missing_kotak": [
+    "KAYNES26DEC2350CE",
+    "KAYNES26DEC2350PE",
+    "KEI26DEC3700CE",
+    "KEI26DEC3700PE",
+    "KFINTECH26DEC980CE",
+    "KFINTECH26DEC980PE",
+    "KOTAKBANK26DEC515CE",
+    "KOTAKBANK26DEC515PE",
+    "KPITTECH26DEC530CE",
+    "KPITTECH26DEC530PE",
+    "LAURUSLABS26DEC2620CE",
+    "LAURUSLABS26DEC2620PE",
+    "LICHSGFIN26DEC545CE",
+    "LICHSGFIN26DEC545PE",
+    "LICI26DEC390CE",
+    "LICI26DEC390PE",
+    "LODHA26DEC1200CE",
+    "LODHA26DEC1200PE",
+    "LT26DEC4150CE",
+    "LT26DEC4150PE"
+   ],
+   "missing_upstox": [
+    "KAYNES26DEC2350CE",
+    "KAYNES26DEC2350PE",
+    "KEI26DEC3700CE",
+    "KEI26DEC3700PE",
+    "KFINTECH26DEC980CE",
+    "KFINTECH26DEC980PE",
+    "KOTAKBANK26DEC515CE",
+    "KOTAKBANK26DEC515PE",
+    "KPITTECH26DEC530CE",
+    "KPITTECH26DEC530PE",
+    "LAURUSLABS26DEC2620CE",
+    "LAURUSLABS26DEC2620PE",
+    "LICHSGFIN26DEC545CE",
+    "LICHSGFIN26DEC545PE",
+    "LICI26DEC390CE",
+    "LICI26DEC390PE",
+    "LODHA26DEC1200CE",
+    "LODHA26DEC1200PE",
+    "LT26DEC4150CE",
+    "LT26DEC4150PE"
+   ],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.0,
+   "same_best_bid_pct": 80.0,
+   "same_best_ask_pct": 80.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -12.0
   }
  ],
  "top_gaps": [
@@ -309,13 +365,13 @@
   }
  ],
  "day": {
-  "rounds": 3,
-  "contract_quotes": 29,
+  "rounds": 4,
+  "contract_quotes": 39,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 20.0,
-  "same_best_ask_pct": 20.0,
+  "same_best_bid_pct": 32.2,
+  "same_best_ask_pct": 32.2,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -3.0
+  "upstox_minus_kotak_quote_time_s_median": -3.25
  }
 }
