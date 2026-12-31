@@ -556,6 +556,62 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -6.0
+  },
+  {
+   "at": "10:10:07",
+   "contracts": 30,
+   "on_both": 10,
+   "missing_kotak": [
+    "SHRIRAMFIN26DEC840CE",
+    "SHRIRAMFIN26DEC840PE",
+    "SIEMENS26DEC3750CE",
+    "SIEMENS26DEC3750PE",
+    "SOLARINDS26DEC20250CE",
+    "SOLARINDS26DEC20250PE",
+    "SONACOMS26DEC1010CE",
+    "SONACOMS26DEC1010PE",
+    "SRF26DEC2460CE",
+    "SRF26DEC2460PE",
+    "SUNPHARMA26DEC2140CE",
+    "SUNPHARMA26DEC2140PE",
+    "SUPREMEIND26DEC2900CE",
+    "SUPREMEIND26DEC2900PE",
+    "SUZLON26DEC30CE",
+    "SUZLON26DEC30PE",
+    "SWIGGY26DEC195CE",
+    "SWIGGY26DEC195PE",
+    "SYRMA26DEC1640CE",
+    "SYRMA26DEC1640PE"
+   ],
+   "missing_upstox": [
+    "SHRIRAMFIN26DEC840CE",
+    "SHRIRAMFIN26DEC840PE",
+    "SIEMENS26DEC3750CE",
+    "SIEMENS26DEC3750PE",
+    "SOLARINDS26DEC20250CE",
+    "SOLARINDS26DEC20250PE",
+    "SONACOMS26DEC1010CE",
+    "SONACOMS26DEC1010PE",
+    "SRF26DEC2460CE",
+    "SRF26DEC2460PE",
+    "SUNPHARMA26DEC2140CE",
+    "SUNPHARMA26DEC2140PE",
+    "SUPREMEIND26DEC2900CE",
+    "SUPREMEIND26DEC2900PE",
+    "SUZLON26DEC30CE",
+    "SUZLON26DEC30PE",
+    "SWIGGY26DEC195CE",
+    "SWIGGY26DEC195PE",
+    "SYRMA26DEC1640CE",
+    "SYRMA26DEC1640PE"
+   ],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.0,
+   "same_best_bid_pct": 60.0,
+   "same_best_ask_pct": 60.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -27.0
   }
  ],
  "top_gaps": [
@@ -701,13 +757,13 @@
   }
  ],
  "day": {
-  "rounds": 10,
-  "contract_quotes": 99,
+  "rounds": 11,
+  "contract_quotes": 109,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 47.2,
-  "same_best_ask_pct": 42.2,
+  "same_best_bid_pct": 50.0,
+  "same_best_ask_pct": 44.4,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -5.75
+  "upstox_minus_kotak_quote_time_s_median": -6.0
  }
 }
