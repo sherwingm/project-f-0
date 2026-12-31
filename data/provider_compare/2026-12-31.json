@@ -3726,6 +3726,58 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -12.0
+  },
+  {
+   "at": "14:55:20",
+   "contracts": 27,
+   "on_both": 9,
+   "missing_kotak": [
+    "INDUSINDBK26DEC1010CE",
+    "INDUSINDBK26DEC1010PE",
+    "INDUSTOWER26DEC360CE",
+    "INDUSTOWER26DEC360PE",
+    "INFY26DEC1080CE",
+    "INFY26DEC1080PE",
+    "IOC26DEC147CE",
+    "IOC26DEC147PE",
+    "IRFC26DEC75CE",
+    "IRFC26DEC75PE",
+    "ITC26DEC295CE",
+    "ITC26DEC295PE",
+    "JINDALSTEL26DEC1080CE",
+    "JINDALSTEL26DEC1080PE",
+    "JIOFIN26DEC200CE",
+    "JIOFIN26DEC200PE",
+    "JSWENERGY26DEC490CE",
+    "JSWENERGY26DEC490PE"
+   ],
+   "missing_upstox": [
+    "INDUSINDBK26DEC1010CE",
+    "INDUSINDBK26DEC1010PE",
+    "INDUSTOWER26DEC360CE",
+    "INDUSTOWER26DEC360PE",
+    "INFY26DEC1080CE",
+    "INFY26DEC1080PE",
+    "IOC26DEC147CE",
+    "IOC26DEC147PE",
+    "IRFC26DEC75CE",
+    "IRFC26DEC75PE",
+    "ITC26DEC295CE",
+    "ITC26DEC295PE",
+    "JINDALSTEL26DEC1080CE",
+    "JINDALSTEL26DEC1080PE",
+    "JIOFIN26DEC200CE",
+    "JIOFIN26DEC200PE",
+    "JSWENERGY26DEC490CE",
+    "JSWENERGY26DEC490PE"
+   ],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.0,
+   "same_best_bid_pct": 88.9,
+   "same_best_ask_pct": 100.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -5.0
   }
  ],
  "top_gaps": [
@@ -3871,13 +3923,13 @@
   }
  ],
  "day": {
-  "rounds": 67,
-  "contract_quotes": 667,
+  "rounds": 68,
+  "contract_quotes": 676,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 70.0,
   "same_best_ask_pct": 70.0,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -19.0
+  "upstox_minus_kotak_quote_time_s_median": -18.75
  }
 }
