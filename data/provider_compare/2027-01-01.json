@@ -112,6 +112,62 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 90.0,
    "upstox_minus_kotak_quote_time_s_median": -24.5
+  },
+  {
+   "at": "09:30:01",
+   "contracts": 30,
+   "on_both": 10,
+   "missing_kotak": [
+    "SBICARD26DEC520CE",
+    "SBICARD26DEC520PE",
+    "SBILIFE26DEC1700CE",
+    "SBILIFE26DEC1700PE",
+    "SBIN26DEC1080CE",
+    "SBIN26DEC1080PE",
+    "SHREECEM26DEC21750CE",
+    "SHREECEM26DEC21750PE",
+    "SHRIRAMFIN26DEC840CE",
+    "SHRIRAMFIN26DEC840PE",
+    "SIEMENS26DEC3750CE",
+    "SIEMENS26DEC3750PE",
+    "SOLARINDS26DEC20250CE",
+    "SOLARINDS26DEC20250PE",
+    "SONACOMS26DEC1020CE",
+    "SONACOMS26DEC1020PE",
+    "SRF26DEC2460CE",
+    "SRF26DEC2460PE",
+    "SUNPHARMA26DEC2140CE",
+    "SUNPHARMA26DEC2140PE"
+   ],
+   "missing_upstox": [
+    "SBICARD26DEC520CE",
+    "SBICARD26DEC520PE",
+    "SBILIFE26DEC1700CE",
+    "SBILIFE26DEC1700PE",
+    "SBIN26DEC1080CE",
+    "SBIN26DEC1080PE",
+    "SHREECEM26DEC21750CE",
+    "SHREECEM26DEC21750PE",
+    "SHRIRAMFIN26DEC840CE",
+    "SHRIRAMFIN26DEC840PE",
+    "SIEMENS26DEC3750CE",
+    "SIEMENS26DEC3750PE",
+    "SOLARINDS26DEC20250CE",
+    "SOLARINDS26DEC20250PE",
+    "SONACOMS26DEC1020CE",
+    "SONACOMS26DEC1020PE",
+    "SRF26DEC2460CE",
+    "SRF26DEC2460PE",
+    "SUNPHARMA26DEC2140CE",
+    "SUNPHARMA26DEC2140PE"
+   ],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.0,
+   "same_best_bid_pct": 80.0,
+   "same_best_ask_pct": 60.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -43.5
   }
  ],
  "top_gaps": [
@@ -257,13 +313,13 @@
   }
  ],
  "day": {
-  "rounds": 2,
-  "contract_quotes": 20,
+  "rounds": 3,
+  "contract_quotes": 30,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 50.0,
-  "same_best_ask_pct": 25.0,
+  "same_best_bid_pct": 80.0,
+  "same_best_ask_pct": 40.0,
   "volume_ratio_median": 1.0,
-  "oi_same_pct": 95.0,
-  "upstox_minus_kotak_quote_time_s_median": -14.25
+  "oi_same_pct": 100.0,
+  "upstox_minus_kotak_quote_time_s_median": -24.5
  }
 }
