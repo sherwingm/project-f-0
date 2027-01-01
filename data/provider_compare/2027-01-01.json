@@ -1,0 +1,143 @@
+{
+ "date": "2027-01-01",
+ "rounds": [
+  {
+   "at": "09:20:00",
+   "contracts": 30,
+   "on_both": 10,
+   "missing_kotak": [
+    "PFC26DEC310CE",
+    "PFC26DEC310PE",
+    "PGEL26DEC520CE",
+    "PGEL26DEC520PE",
+    "PHOENIXLTD26DEC2400CE",
+    "PHOENIXLTD26DEC2400PE",
+    "PIDILITIND26DEC1580CE",
+    "PIDILITIND26DEC1580PE",
+    "PIIND26DEC1260CE",
+    "PIIND26DEC1260PE",
+    "PNB26DEC142CE",
+    "PNB26DEC142PE",
+    "PNBHOUSING26DEC1100CE",
+    "PNBHOUSING26DEC1100PE",
+    "POLICYBZR26DEC1260CE",
+    "POLICYBZR26DEC1260PE",
+    "POLYCAB26DEC7300CE",
+    "POLYCAB26DEC7300PE",
+    "POWERGRID26DEC270CE",
+    "POWERGRID26DEC270PE"
+   ],
+   "missing_upstox": [
+    "PFC26DEC310CE",
+    "PFC26DEC310PE",
+    "PGEL26DEC520CE",
+    "PGEL26DEC520PE",
+    "PHOENIXLTD26DEC2400CE",
+    "PHOENIXLTD26DEC2400PE",
+    "PIDILITIND26DEC1580CE",
+    "PIDILITIND26DEC1580PE",
+    "PIIND26DEC1260CE",
+    "PIIND26DEC1260PE",
+    "PNB26DEC142CE",
+    "PNB26DEC142PE",
+    "PNBHOUSING26DEC1100CE",
+    "PNBHOUSING26DEC1100PE",
+    "POLICYBZR26DEC1260CE",
+    "POLICYBZR26DEC1260PE",
+    "POLYCAB26DEC7300CE",
+    "POLYCAB26DEC7300PE",
+    "POWERGRID26DEC270CE",
+    "POWERGRID26DEC270PE"
+   ],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.135,
+   "same_best_bid_pct": 20.0,
+   "same_best_ask_pct": 10.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -4.0
+  }
+ ],
+ "top_gaps": [
+  {
+   "contract": "PIIND27JANFUT",
+   "gap_pct": 0.135,
+   "kotak": 1260.2,
+   "upstox": 1261.9,
+   "at": "09:20"
+  },
+  {
+   "contract": "POLICYBZR27JANFUT",
+   "gap_pct": 0.126,
+   "kotak": 1266.6,
+   "upstox": 1265.0,
+   "at": "09:20"
+  },
+  {
+   "contract": "PFC27JANFUT",
+   "gap_pct": 0.016,
+   "kotak": 308.45,
+   "upstox": 308.5,
+   "at": "09:20"
+  },
+  {
+   "contract": "PGEL27JANFUT",
+   "gap_pct": 0.0,
+   "kotak": 520.9,
+   "upstox": 520.9,
+   "at": "09:20"
+  },
+  {
+   "contract": "PHOENIXLTD27JANFUT",
+   "gap_pct": 0.0,
+   "kotak": 2410.5,
+   "upstox": 2410.5,
+   "at": "09:20"
+  },
+  {
+   "contract": "PIDILITIND27JANFUT",
+   "gap_pct": 0.0,
+   "kotak": 1590.7,
+   "upstox": 1590.7,
+   "at": "09:20"
+  },
+  {
+   "contract": "PNB27JANFUT",
+   "gap_pct": 0.0,
+   "kotak": 142.8,
+   "upstox": 142.8,
+   "at": "09:20"
+  },
+  {
+   "contract": "PNBHOUSING27JANFUT",
+   "gap_pct": 0.0,
+   "kotak": 1110.3,
+   "upstox": 1110.3,
+   "at": "09:20"
+  },
+  {
+   "contract": "POLYCAB27JANFUT",
+   "gap_pct": 0.0,
+   "kotak": 7314.0,
+   "upstox": 7314.0,
+   "at": "09:20"
+  },
+  {
+   "contract": "POWERGRID27JANFUT",
+   "gap_pct": 0.0,
+   "kotak": 269.95,
+   "upstox": 269.95,
+   "at": "09:20"
+  }
+ ],
+ "day": {
+  "rounds": 1,
+  "contract_quotes": 10,
+  "ltp_gap_pct_median": 0.0,
+  "same_best_bid_pct": 20.0,
+  "same_best_ask_pct": 10.0,
+  "volume_ratio_median": 1.0,
+  "oi_same_pct": 100.0,
+  "upstox_minus_kotak_quote_time_s_median": -4.0
+ }
+}
