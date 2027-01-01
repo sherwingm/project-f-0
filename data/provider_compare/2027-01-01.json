@@ -778,6 +778,62 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -71.5
+  },
+  {
+   "at": "10:30:06",
+   "contracts": 30,
+   "on_both": 10,
+   "missing_kotak": [
+    "HCLTECH26DEC1420CE",
+    "HCLTECH26DEC1420PE",
+    "HDFCAMC26DEC2680CE",
+    "HDFCAMC26DEC2680PE",
+    "HDFCBANK26DEC840CE",
+    "HDFCBANK26DEC840PE",
+    "HDFCLIFE26DEC585CE",
+    "HDFCLIFE26DEC585PE",
+    "HEROMOTOCO26DEC5350CE",
+    "HEROMOTOCO26DEC5350PE",
+    "HINDALCO26DEC900CE",
+    "HINDALCO26DEC900PE",
+    "HINDPETRO26DEC390CE",
+    "HINDPETRO26DEC390PE",
+    "HINDUNILVR26DEC2120CE",
+    "HINDUNILVR26DEC2120PE",
+    "HINDZINC26DEC520CE",
+    "HINDZINC26DEC520PE",
+    "HYUNDAI26DEC1860CE",
+    "HYUNDAI26DEC1860PE"
+   ],
+   "missing_upstox": [
+    "HCLTECH26DEC1420CE",
+    "HCLTECH26DEC1420PE",
+    "HDFCAMC26DEC2680CE",
+    "HDFCAMC26DEC2680PE",
+    "HDFCBANK26DEC840CE",
+    "HDFCBANK26DEC840PE",
+    "HDFCLIFE26DEC585CE",
+    "HDFCLIFE26DEC585PE",
+    "HEROMOTOCO26DEC5350CE",
+    "HEROMOTOCO26DEC5350PE",
+    "HINDALCO26DEC900CE",
+    "HINDALCO26DEC900PE",
+    "HINDPETRO26DEC390CE",
+    "HINDPETRO26DEC390PE",
+    "HINDUNILVR26DEC2120CE",
+    "HINDUNILVR26DEC2120PE",
+    "HINDZINC26DEC520CE",
+    "HINDZINC26DEC520PE",
+    "HYUNDAI26DEC1860CE",
+    "HYUNDAI26DEC1860PE"
+   ],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.0,
+   "same_best_bid_pct": 90.0,
+   "same_best_ask_pct": 100.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -23.0
   }
  ],
  "top_gaps": [
@@ -923,13 +979,13 @@
   }
  ],
  "day": {
-  "rounds": 14,
-  "contract_quotes": 140,
+  "rounds": 15,
+  "contract_quotes": 150,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 60.0,
   "same_best_ask_pct": 60.0,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -24.75
+  "upstox_minus_kotak_quote_time_s_median": -24.5
  }
 }
