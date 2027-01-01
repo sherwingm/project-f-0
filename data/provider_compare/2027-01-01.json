@@ -444,6 +444,62 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -8.5
+  },
+  {
+   "at": "10:00:04",
+   "contracts": 30,
+   "on_both": 10,
+   "missing_kotak": [
+    "ATHERENERG26DEC2080CE",
+    "ATHERENERG26DEC2080PE",
+    "AUBANK26DEC970CE",
+    "AUBANK26DEC970PE",
+    "AUROPHARMA26DEC1900CE",
+    "AUROPHARMA26DEC1900PE",
+    "AXISBANK26DEC1400CE",
+    "AXISBANK26DEC1400PE",
+    "BAJAJ-AUTO26DEC10700CE",
+    "BAJAJ-AUTO26DEC10700PE",
+    "BAJAJFINSV26DEC1800CE",
+    "BAJAJFINSV26DEC1800PE",
+    "BAJFINANCE26DEC1090CE",
+    "BAJFINANCE26DEC1090PE",
+    "BANDHANBNK26DEC147.5CE",
+    "BANDHANBNK26DEC147.5PE",
+    "BANKBARODA26DEC290CE",
+    "BANKBARODA26DEC290PE",
+    "BANKINDIA26DEC160CE",
+    "BANKINDIA26DEC160PE"
+   ],
+   "missing_upstox": [
+    "ATHERENERG26DEC2080CE",
+    "ATHERENERG26DEC2080PE",
+    "AUBANK26DEC970CE",
+    "AUBANK26DEC970PE",
+    "AUROPHARMA26DEC1900CE",
+    "AUROPHARMA26DEC1900PE",
+    "AXISBANK26DEC1400CE",
+    "AXISBANK26DEC1400PE",
+    "BAJAJ-AUTO26DEC10700CE",
+    "BAJAJ-AUTO26DEC10700PE",
+    "BAJAJFINSV26DEC1800CE",
+    "BAJAJFINSV26DEC1800PE",
+    "BAJFINANCE26DEC1090CE",
+    "BAJFINANCE26DEC1090PE",
+    "BANDHANBNK26DEC147.5CE",
+    "BANDHANBNK26DEC147.5PE",
+    "BANKBARODA26DEC290CE",
+    "BANKBARODA26DEC290PE",
+    "BANKINDIA26DEC160CE",
+    "BANKINDIA26DEC160PE"
+   ],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.0,
+   "same_best_bid_pct": 50.0,
+   "same_best_ask_pct": 50.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -22.5
   }
  ],
  "top_gaps": [
@@ -589,13 +645,13 @@
   }
  ],
  "day": {
-  "rounds": 8,
-  "contract_quotes": 80,
+  "rounds": 9,
+  "contract_quotes": 90,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 60.0,
   "same_best_ask_pct": 60.0,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -27.25
+  "upstox_minus_kotak_quote_time_s_median": -25.0
  }
 }
