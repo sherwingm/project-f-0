@@ -336,6 +336,62 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -64.0
+  },
+  {
+   "at": "09:50:04",
+   "contracts": 30,
+   "on_both": 10,
+   "missing_kotak": [
+    "360ONE26DEC1280CE",
+    "360ONE26DEC1280PE",
+    "ABB26DEC7500CE",
+    "ABB26DEC7500PE",
+    "ABCAPITAL26DEC405CE",
+    "ABCAPITAL26DEC405PE",
+    "ACUTAAS26DEC4300CE",
+    "ACUTAAS26DEC4300PE",
+    "ADANIENSOL26DEC1220CE",
+    "ADANIENSOL26DEC1220PE",
+    "ADANIENT26DEC2200CE",
+    "ADANIENT26DEC2200PE",
+    "ADANIGREEN26DEC1060CE",
+    "ADANIGREEN26DEC1060PE",
+    "ADANIPORTS26DEC1820CE",
+    "ADANIPORTS26DEC1820PE",
+    "ADANIPOWER26DEC185CE",
+    "ADANIPOWER26DEC185PE",
+    "ALKEM26DEC5300CE",
+    "ALKEM26DEC5300PE"
+   ],
+   "missing_upstox": [
+    "360ONE26DEC1280CE",
+    "360ONE26DEC1280PE",
+    "ABB26DEC7500CE",
+    "ABB26DEC7500PE",
+    "ABCAPITAL26DEC405CE",
+    "ABCAPITAL26DEC405PE",
+    "ACUTAAS26DEC4300CE",
+    "ACUTAAS26DEC4300PE",
+    "ADANIENSOL26DEC1220CE",
+    "ADANIENSOL26DEC1220PE",
+    "ADANIENT26DEC2200CE",
+    "ADANIENT26DEC2200PE",
+    "ADANIGREEN26DEC1060CE",
+    "ADANIGREEN26DEC1060PE",
+    "ADANIPORTS26DEC1820CE",
+    "ADANIPORTS26DEC1820PE",
+    "ADANIPOWER26DEC185CE",
+    "ADANIPOWER26DEC185PE",
+    "ALKEM26DEC5300CE",
+    "ALKEM26DEC5300PE"
+   ],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.0,
+   "same_best_bid_pct": 60.0,
+   "same_best_ask_pct": 70.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 90.0,
+   "upstox_minus_kotak_quote_time_s_median": -29.5
   }
  ],
  "top_gaps": [
@@ -481,13 +537,13 @@
   }
  ],
  "day": {
-  "rounds": 6,
-  "contract_quotes": 60,
+  "rounds": 7,
+  "contract_quotes": 70,
   "ltp_gap_pct_median": 0.0,
   "same_best_bid_pct": 60.0,
-  "same_best_ask_pct": 55.0,
+  "same_best_ask_pct": 60.0,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -33.75
+  "upstox_minus_kotak_quote_time_s_median": -29.5
  }
 }
