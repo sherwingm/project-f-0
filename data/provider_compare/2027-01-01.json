@@ -56,6 +56,62 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -4.0
+  },
+  {
+   "at": "09:25:01",
+   "contracts": 30,
+   "on_both": 10,
+   "missing_kotak": [
+    "POWERINDIA26DEC30000CE",
+    "POWERINDIA26DEC30000PE",
+    "PREMIERENE26DEC680CE",
+    "PREMIERENE26DEC680PE",
+    "PRESTIGE26DEC1660CE",
+    "PRESTIGE26DEC1660PE",
+    "RADICO26DEC4300CE",
+    "RADICO26DEC4300PE",
+    "RBLBANK26DEC405CE",
+    "RBLBANK26DEC405PE",
+    "RECLTD26DEC275CE",
+    "RECLTD26DEC275PE",
+    "RELIANCE26DEC1220CE",
+    "RELIANCE26DEC1220PE",
+    "RVNL26DEC172.5CE",
+    "RVNL26DEC172.5PE",
+    "SAGILITY26DEC41CE",
+    "SAGILITY26DEC41PE",
+    "SAIL26DEC145CE",
+    "SAIL26DEC145PE"
+   ],
+   "missing_upstox": [
+    "POWERINDIA26DEC30000CE",
+    "POWERINDIA26DEC30000PE",
+    "PREMIERENE26DEC680CE",
+    "PREMIERENE26DEC680PE",
+    "PRESTIGE26DEC1660CE",
+    "PRESTIGE26DEC1660PE",
+    "RADICO26DEC4300CE",
+    "RADICO26DEC4300PE",
+    "RBLBANK26DEC405CE",
+    "RBLBANK26DEC405PE",
+    "RECLTD26DEC275CE",
+    "RECLTD26DEC275PE",
+    "RELIANCE26DEC1220CE",
+    "RELIANCE26DEC1220PE",
+    "RVNL26DEC172.5CE",
+    "RVNL26DEC172.5PE",
+    "SAGILITY26DEC41CE",
+    "SAGILITY26DEC41PE",
+    "SAIL26DEC145CE",
+    "SAIL26DEC145PE"
+   ],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.049,
+   "same_best_bid_pct": 80.0,
+   "same_best_ask_pct": 40.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 90.0,
+   "upstox_minus_kotak_quote_time_s_median": -24.5
   }
  ],
  "top_gaps": [
@@ -72,6 +128,13 @@
    "kotak": 1266.6,
    "upstox": 1265.0,
    "at": "09:20"
+  },
+  {
+   "contract": "RELIANCE27JANFUT",
+   "gap_pct": 0.049,
+   "kotak": 1229.5,
+   "upstox": 1228.9,
+   "at": "09:25"
   },
   {
    "contract": "PFC27JANFUT",
@@ -128,16 +191,79 @@
    "kotak": 269.95,
    "upstox": 269.95,
    "at": "09:20"
+  },
+  {
+   "contract": "POWERINDIA27JANFUT",
+   "gap_pct": 0.0,
+   "kotak": 30190.0,
+   "upstox": 30190.0,
+   "at": "09:25"
+  },
+  {
+   "contract": "PREMIERENE27JANFUT",
+   "gap_pct": 0.0,
+   "kotak": 685.85,
+   "upstox": 685.85,
+   "at": "09:25"
+  },
+  {
+   "contract": "PRESTIGE27JANFUT",
+   "gap_pct": 0.0,
+   "kotak": 1666.5,
+   "upstox": 1666.5,
+   "at": "09:25"
+  },
+  {
+   "contract": "RADICO27JANFUT",
+   "gap_pct": 0.0,
+   "kotak": 4323.1,
+   "upstox": 4323.1,
+   "at": "09:25"
+  },
+  {
+   "contract": "RBLBANK27JANFUT",
+   "gap_pct": 0.0,
+   "kotak": 407.0,
+   "upstox": 407.0,
+   "at": "09:25"
+  },
+  {
+   "contract": "RECLTD27JANFUT",
+   "gap_pct": 0.0,
+   "kotak": 277.0,
+   "upstox": 277.0,
+   "at": "09:25"
+  },
+  {
+   "contract": "RVNL27JANFUT",
+   "gap_pct": 0.0,
+   "kotak": 172.25,
+   "upstox": 172.25,
+   "at": "09:25"
+  },
+  {
+   "contract": "SAGILITY27JANFUT",
+   "gap_pct": 0.0,
+   "kotak": 40.65,
+   "upstox": 40.65,
+   "at": "09:25"
+  },
+  {
+   "contract": "SAIL27JANFUT",
+   "gap_pct": 0.0,
+   "kotak": 146.0,
+   "upstox": 146.0,
+   "at": "09:25"
   }
  ],
  "day": {
-  "rounds": 1,
-  "contract_quotes": 10,
+  "rounds": 2,
+  "contract_quotes": 20,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 20.0,
-  "same_best_ask_pct": 10.0,
+  "same_best_bid_pct": 50.0,
+  "same_best_ask_pct": 25.0,
   "volume_ratio_median": 1.0,
-  "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -4.0
+  "oi_same_pct": 95.0,
+  "upstox_minus_kotak_quote_time_s_median": -14.25
  }
 }
