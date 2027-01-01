@@ -224,6 +224,62 @@
    "volume_ratio_median": 1.0,
    "oi_same_pct": 100.0,
    "upstox_minus_kotak_quote_time_s_median": -42.5
+  },
+  {
+   "at": "09:40:03",
+   "contracts": 30,
+   "on_both": 10,
+   "missing_kotak": [
+    "TIINDIA26DEC1950CE",
+    "TIINDIA26DEC1950PE",
+    "TITAN26DEC4750CE",
+    "TITAN26DEC4750PE",
+    "TMPV26DEC245CE",
+    "TMPV26DEC245PE",
+    "TORNTPHARM26DEC5100CE",
+    "TORNTPHARM26DEC5100PE",
+    "TRENT26DEC3350CE",
+    "TRENT26DEC3350PE",
+    "TVSMOTOR26DEC4350CE",
+    "TVSMOTOR26DEC4350PE",
+    "UJJIVANSFB26DEC53CE",
+    "UJJIVANSFB26DEC53PE",
+    "ULTRACEMCO26DEC11500CE",
+    "ULTRACEMCO26DEC11500PE",
+    "UNIONBANK26DEC197.5CE",
+    "UNIONBANK26DEC197.5PE",
+    "UNITDSPR26DEC1340CE",
+    "UNITDSPR26DEC1340PE"
+   ],
+   "missing_upstox": [
+    "TIINDIA26DEC1950CE",
+    "TIINDIA26DEC1950PE",
+    "TITAN26DEC4750CE",
+    "TITAN26DEC4750PE",
+    "TMPV26DEC245CE",
+    "TMPV26DEC245PE",
+    "TORNTPHARM26DEC5100CE",
+    "TORNTPHARM26DEC5100PE",
+    "TRENT26DEC3350CE",
+    "TRENT26DEC3350PE",
+    "TVSMOTOR26DEC4350CE",
+    "TVSMOTOR26DEC4350PE",
+    "UJJIVANSFB26DEC53CE",
+    "UJJIVANSFB26DEC53PE",
+    "ULTRACEMCO26DEC11500CE",
+    "ULTRACEMCO26DEC11500PE",
+    "UNIONBANK26DEC197.5CE",
+    "UNIONBANK26DEC197.5PE",
+    "UNITDSPR26DEC1340CE",
+    "UNITDSPR26DEC1340PE"
+   ],
+   "ltp_gap_pct_median": 0.0,
+   "ltp_gap_pct_max": 0.0,
+   "same_best_bid_pct": 60.0,
+   "same_best_ask_pct": 60.0,
+   "volume_ratio_median": 1.0,
+   "oi_same_pct": 100.0,
+   "upstox_minus_kotak_quote_time_s_median": -25.0
   }
  ],
  "top_gaps": [
@@ -369,13 +425,13 @@
   }
  ],
  "day": {
-  "rounds": 4,
-  "contract_quotes": 40,
+  "rounds": 5,
+  "contract_quotes": 50,
   "ltp_gap_pct_median": 0.0,
-  "same_best_bid_pct": 70.0,
-  "same_best_ask_pct": 50.0,
+  "same_best_bid_pct": 60.0,
+  "same_best_ask_pct": 60.0,
   "volume_ratio_median": 1.0,
   "oi_same_pct": 100.0,
-  "upstox_minus_kotak_quote_time_s_median": -33.5
+  "upstox_minus_kotak_quote_time_s_median": -25.0
  }
 }
